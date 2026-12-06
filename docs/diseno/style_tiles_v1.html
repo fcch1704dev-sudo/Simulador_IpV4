@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style tiles v1 · Simulador IPv4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #EFE9E1; font-family: "IBM Plex Mono", ui-monospace, monospace; color: #3B2A1E; padding: 32px; }
+  h1.page { font-size: 22px; margin-bottom: 4px; }
+  p.page { font-size: 13px; color: #7A6552; margin: 0 auto 24px; max-width: 1040px; }
+  h1.page { max-width: 1040px; margin: 0 auto 4px; }
+  .grid { display: grid; gap: 36px; max-width: 1040px; margin: 0 auto; }
+  .tile, .body > * { min-width: 0; }
+
+  /* ---------- tile shell (Airbnb-like: blanco, aire, radios grandes, sombra suave) ---------- */
+  .tile { background: var(--bg); border-radius: 20px; overflow: hidden; box-shadow: 0 6px 24px rgba(59,42,30,.10), 0 1px 2px rgba(59,42,30,.06); font-family: var(--font); color: var(--ink); }
+  .tile header { position: relative; padding: 22px 24px 18px; background: var(--head); color: var(--head-ink); overflow: hidden; }
+  .tile header svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .18; }
+  .tile header .tag { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+  .tile header h2 { font-size: 20px; font-weight: 700; margin-top: 4px; position: relative; }
+  .tile header .name { position: relative; display: inline-block; margin-top: 10px; font-size: 11px; background: rgba(255,255,255,.16); padding: 4px 10px; border-radius: 999px; }
+  .body { padding: 24px 28px 28px; display: grid; gap: 18px; grid-template-columns: 1fr 1fr; align-items: start; }
+  .body > .wide { grid-column: 1 / -1; }
+
+  .swatches { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sw { width: 54px; }
+  .sw i { display: block; height: 38px; border-radius: 10px; border: 1px solid rgba(0,0,0,.06); }
+  .sw small { display: block; font-size: 9.5px; margin-top: 4px; color: var(--muted); }
+
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tabs span { font-size: 12px; padding: 7px 12px; border-radius: 999px; color: var(--muted); border: 1px solid var(--line); background: var(--card); }
+  .tabs span.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+
+  .form { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .field { flex: 1; min-width: 120px; border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; background: var(--card); }
+  .field label { display: block; font-size: 10px; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; }
+  .field b { font-size: 15px; font-weight: 500; }
+  .btn { padding: 12px 18px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 600; font-size: 13px; box-shadow: 0 4px 12px var(--accent-shadow); }
+  .err { font-size: 12px; color: var(--err); background: var(--err-bg); padding: 8px 12px; border-radius: 10px; border-left: 3px solid var(--err); }
+
+  .board { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 14px; }
+  .board .lbl { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-bottom: 6px; }
+  .bits { display: grid; grid-template-columns: repeat(35, minmax(0, 1fr)); gap: 4px; }
+  .bit { aspect-ratio: .8; display: grid; place-items: center; font-size: 14px; font-weight: 600; border-radius: 5px; }
+  .bit.gap { background: none; }
+  .R { background: var(--r); color: var(--r-ink); }
+  .S { background: var(--s); color: var(--s-ink); }
+  .H { background: var(--h); color: var(--h-ink); }
+  .legend { display: flex; gap: 14px; font-size: 11px; margin-top: 10px; color: var(--muted); }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 4px; vertical-align: -2px; margin-right: 5px; }
+
+  .two { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; }
+  .steps { font-size: 12px; display: grid; gap: 8px; }
+  .step { display: grid; grid-template-columns: 22px 1fr; gap: 8px; align-items: start; }
+  .step em { font-style: normal; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; background: var(--chip); color: var(--ink); font-weight: 700; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; font-size: 12px; display: grid; gap: 6px; }
+  .card div { display: flex; justify-content: space-between; gap: 6px; }
+  .card span { color: var(--muted); }
+  .card strong { font-weight: 600; }
+  .card .hl { color: var(--accent); }
+
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 11px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--card); }
+  th { background: var(--th); color: var(--th-ink); font-weight: 600; text-align: left; padding: 7px 8px; }
+  td { padding: 6px 8px; border-top: 1px solid var(--line); }
+  tr.cur td { background: var(--row-hl); }
+  .note { font-size: 11px; color: var(--muted); line-height: 1.5; }
+
+  /* ================= A · Espresso & Arena ================= */
+  .A { --font: "IBM Plex Mono", monospace; --bg:#FFFFFF; --card:#FBF8F4; --line:#EADFD2; --ink:#3B2A1E; --muted:#8A7563;
+       --head:#3B2A1E; --head-ink:#F7EFE5; --accent:#8B5E3C; --accent-shadow:rgba(139,94,60,.30);
+       --r:#4A3426; --r-ink:#F7EFE5; --s:#C8862E; --s-ink:#fff; --h:#E9DCC8; --h-ink:#5A4433;
+       --chip:#EFE3D3; --th:#F3EADF; --th-ink:#3B2A1E; --row-hl:#FBF1E4; --err:#A3412B; --err-bg:#FBEDE8; }
+  /* ================= B · Cobre & Red ================= */
+  .B { --font: "JetBrains Mono", monospace; --bg:#FFFDF9; --card:#FFFFFF; --line:#E8DED0; --ink:#2E2219; --muted:#8C7B6B;
+       --head:linear-gradient(120deg,#6B4A2F,#9C6B43); --head-ink:#FFF7EE; --accent:#B0663A; --accent-shadow:rgba(176,102,58,.30);
+       --r:#2F4A5E; --r-ink:#EAF2F6; --s:#B0663A; --s-ink:#fff; --h:#7E8F5A; --h-ink:#fff;
+       --chip:#F1E6D8; --th:#2E2219; --th-ink:#F6EDE2; --row-hl:#F8EEE3; --err:#A33B2B; --err-bg:#FCECE7; }
+  /* ================= C · Lino & Tinta (tonal) ================= */
+  .C { --font: "Space Mono", monospace; --bg:#F8F4EE; --card:#FFFFFF; --line:#E4D9CB; --ink:#2A1F17; --muted:#857160;
+       --head:#F1E8DC; --head-ink:#2A1F17; --accent:#2A1F17; --accent-shadow:rgba(42,31,23,.25);
+       --r:#2A1F17; --r-ink:#F1E8DC; --s:#B07A47; --s-ink:#fff; --h:#FFFFFF; --h-ink:#6E5A49;
+       --chip:#EFE5D8; --th:#F1E8DC; --th-ink:#2A1F17; --row-hl:#F7EFE4; --err:#9E3B2A; --err-bg:#F9ECE6; }
+  .C .H { box-shadow: inset 0 0 0 1.5px #CDBBA6; }
+  .C header svg { opacity: .35; }
+</style>
+</head>
+<body>
+<h1 class="page">Style tiles v1 · Simulador IPv4 / FLSM</h1>
+<p class="page">Paleta marrón · beige · blanco · tipografía monoespaciada · elegante con tema de redes · inspiración Airbnb (aire, radios grandes, sombras suaves). Mismo contenido en las 3 direcciones: 192.168.1.75 /26.</p>
+
+<div class="grid" id="grid"></div>
+
+<template id="tpl">
+  <article class="tile">
+    <header>
+      <svg viewBox="0 0 400 110" preserveAspectRatio="none" aria-hidden="true">
+        <g stroke="currentColor" stroke-width="1" fill="none">
+          <path d="M20 80 L90 40 L170 70 L250 25 L330 60 L390 30"/><path d="M90 40 L120 100 M250 25 L270 95 M170 70 L200 10"/>
+        </g>
+        <g fill="currentColor"><circle cx="20" cy="80" r="3"/><circle cx="90" cy="40" r="4"/><circle cx="170" cy="70" r="3"/><circle cx="250" cy="25" r="4"/><circle cx="330" cy="60" r="3"/><circle cx="390" cy="30" r="3"/><circle cx="120" cy="100" r="2.5"/><circle cx="270" cy="95" r="2.5"/><circle cx="200" cy="10" r="2.5"/></g>
+      </svg>
+      <div class="tag">Comunicación de Datos I · FLSM</div>
+      <h2>Simulador IPv4</h2>
+      <span class="name"></span>
+    </header>
+    <div class="body">
+      <div class="swatches"></div>
+      <div class="tabs"><span>Conversión</span><span>Clases</span><span class="on">Máscara y red</span><span>Subnetting</span><span>Localizar</span></div>
+      <div class="form">
+        <div class="field"><label>Dirección IP</label><b>192.168.1.75</b></div>
+        <div class="field" style="max-width:110px"><label>Máscara</label><b>/26</b></div>
+        <span class="btn">Calcular</span>
+      </div>
+      <div class="err wide">El octeto 4 (300) es mayor que 255.</div>
+      <div class="board wide">
+        <div class="lbl"><span>Octeto 1</span><span>Octeto 2</span><span>Octeto 3</span><span>Octeto 4</span></div>
+        <div class="bits"></div>
+        <div class="legend"><span><i class="R"></i>Red 24</span><span><i class="S"></i>Subred 2</span><span><i class="H"></i>Host 6</span></div>
+      </div>
+      <div class="two wide">
+        <div class="steps">
+          <div class="step"><em>1</em><div>Clase C: primer octeto 110…</div></div>
+          <div class="step"><em>2</em><div>s = 26 − 24 = 2 · h = 6</div></div>
+          <div class="step"><em>3</em><div>IP AND máscara = red</div></div>
+          <div class="step"><em>4</em><div>Host en 1 = broadcast</div></div>
+        </div>
+        <div class="card">
+          <div><span>Red</span><strong>192.168.1.64</strong></div>
+          <div><span>Broadcast</span><strong>.127</strong></div>
+          <div><span>Rango</span><strong>.65 – .126</strong></div>
+          <div><span>Subred</span><strong class="hl">N.° 2 · índice 1</strong></div>
+        </div>
+      </div>
+      <table class="wide">
+        <tr><th>N.°</th><th>Red</th><th>Primera</th><th>Última</th><th>Broadcast</th></tr>
+        <tr><td>1</td><td>.0</td><td>.1</td><td>.62</td><td>.63</td></tr>
+        <tr class="cur"><td>2</td><td>.64</td><td>.65</td><td>.126</td><td>.127</td></tr>
+        <tr><td>3</td><td>.128</td><td>.129</td><td>.190</td><td>.191</td></tr>
+      </table>
+      <p class="note wide"></p>
+    </div>
+  </article>
+</template>
+
+<script>
+  const BITS = '11000000101010000000000101001011';
+  const tiles = [
+    { cls: 'A', name: 'A · Espresso & Arena', font: 'IBM Plex Mono',
+      sw: [['#FFFFFF','Blanco'],['#FBF8F4','Hueso'],['#EADFD2','Arena'],['#8B5E3C','Nogal'],['#3B2A1E','Espresso']],
+      note: 'Cálido y sobrio. R = espresso, S = ámbar, H = arena clara. Todo en la familia marrón: se distinguen por luminosidad (oscuro / medio / claro), seguro para daltonismo.' },
+    { cls: 'B', name: 'B · Cobre & Red', font: 'JetBrains Mono',
+      sw: [['#FFFDF9','Marfil'],['#E8DED0','Lino'],['#B0663A','Cobre'],['#6B4A2F','Cuero'],['#2E2219','Ébano']],
+      note: 'Más técnico. Base marrón/cobre, pero R = azul pizarra y H = oliva para que R/S/H contrasten más y se parezcan a los colores de tu cuaderno.' },
+    { cls: 'C', name: 'C · Lino & Tinta', font: 'Space Mono',
+      sw: [['#F8F4EE','Lino'],['#FFFFFF','Blanco'],['#E4D9CB','Papel'],['#B07A47','Caramelo'],['#2A1F17','Tinta']],
+      note: 'Minimalista editorial. Cabecera clara, R = tinta casi negra, S = caramelo, H = blanco con borde. El más elegante y "de autor"; el menos colorido.' },
+  ];
+  const grid = document.getElementById('grid'), tpl = document.getElementById('tpl');
+  const dist = i => (i < 24 ? 'R' : i < 26 ? 'S' : 'H');
+  for (const t of tiles) {
+    const n = tpl.content.cloneNode(true), tile = n.querySelector('.tile');
+    tile.classList.add(t.cls);
+    n.querySelector('.name').textContent = t.name + ' · ' + t.font;
+    n.querySelector('.note').textContent = t.note;
+    n.querySelector('.swatches').innerHTML = t.sw.map(([c, l]) => `<div class="sw"><i style="background:${c}"></i><small>${l}<br>${c}</small></div>`).join('');
+    const bits = n.querySelector('.bits');
+    for (let i = 0; i < 32; i++) {
+      bits.insertAdjacentHTML('beforeend', `<span class="bit ${dist(i)}">${BITS[i]}</span>`);
+      if (i % 8 === 7 && i < 31) bits.insertAdjacentHTML('beforeend', '<span class="bit gap"></span>');
+    }
+    grid.appendChild(n);
+  }
+</script>
+</body>
+</html>

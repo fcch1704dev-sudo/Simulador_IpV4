@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Prototipo 2 · Simulador IPv4 FLSM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens de diseño: un solo lugar para cambiar la identidad visual ===== */
+:root {
+  --font: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+  --radius: 16px; --radius-sm: 10px;
+}
+[data-theme="light"] {           /* Modo claro "Arena": beige oscuro, nunca blanco */
+  --bg: #DCCBB0; --bg-deep: #CFBC9E; --surface: #E8DBC5; --surface-2: #E1D2B8;
+  --line: #BFA987; --text: #2B1E15; --muted: #6A5442; --accent: #8B5E3C; --accent-ink: #F3E9D8;
+  --head-a: #3B2A1E; --head-b: #5A3F2C; --shadow: 0 10px 30px rgba(59,42,30,.18);
+  --ok: #4F6B3A; --err: #9B3B2A; --err-bg: #F0D6C8;
+}
+[data-theme="dark"] {            /* Modo oscuro "Espresso" */
+  --bg: #1B140F; --bg-deep: #150F0B; --surface: #271D16; --surface-2: #2F241B;
+  --line: #45352A; --text: #EEE2CF; --muted: #B29C82; --accent: #D49A55; --accent-ink: #1B140F;
+  --head-a: #120D09; --head-b: #2A1E15; --shadow: 0 10px 30px rgba(0,0,0,.45);
+  --ok: #9DBB7A; --err: #F08E74; --err-bg: #3A2019;
+}
+/* El tablero de bits es oscuro en ambos modos: máximo contraste para leer los números */
+:root { --board: #1E1611; --board-line: #3A2C22; --R: #8B5E3C; --S: #E0A04A; --H: #3A2C22;
+        --R-ink: #F6EBDA; --S-ink: #24180F; --H-ink: #E7D6BE; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.55; transition: background .25s, color .25s; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px 48px; }
+
+/* ===== Cabecera ===== */
+header { background: linear-gradient(120deg, var(--head-a), var(--head-b)); color: #F3E9D8; position: relative; overflow: hidden; }
+header .wrap { display: flex; align-items: center; gap: 18px; padding-top: 22px; padding-bottom: 22px; }
+.logo { width: 44px; height: 44px; border-radius: 12px; background: #C8862E; display: grid; place-items: center; font-weight: 700; color: #24180F; }
+header h1 { font-size: 20px; margin: 0; letter-spacing: .5px; }
+header p { margin: 0; font-size: 12px; color: #CDB89A; }
+header .spacer { flex: 1; }
+.nodes { position: absolute; left: 50%; margin-left: -60px; top: 0; opacity: .3; pointer-events: none; }
+.btn { font-family: var(--font); font-size: 13px; border-radius: 999px; padding: 9px 16px; border: 1px solid transparent; cursor: pointer; font-weight: 600; }
+.btn-ghost { background: rgba(243,233,216,.1); color: #F3E9D8; border-color: rgba(243,233,216,.3); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-line { background: transparent; color: var(--text); border-color: var(--line); }
+.btn:disabled { opacity: .4; cursor: default; }
+
+/* ===== Pestañas ===== */
+nav.tabs { display: flex; gap: 8px; padding: 18px 0; overflow-x: auto; }
+.tab { font-family: var(--font); border: 1px solid var(--line); background: var(--surface-2); color: var(--muted); padding: 10px 18px; border-radius: 999px; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.tab b { color: var(--accent); margin-right: 6px; }
+.tab.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+.tab.active b { color: #E0A04A; }
+
+/* ===== Secciones numeradas: cada bloque dice qué es y por qué está ===== */
+.section { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 20px; }
+.section > .sh { display: flex; align-items: baseline; gap: 12px; padding: 16px 22px; border-bottom: 1px solid var(--line); }
+.num { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: inline-grid; place-items: center; font-weight: 700; font-size: 13px; flex: none; align-self: center; }
+.sh h2 { font-size: 15px; margin: 0; }
+.sh small { color: var(--muted); font-size: 12px; }
+.sh .right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.sb { padding: 20px 22px; }
+.grid2 { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,1fr); gap: 20px; align-items: start; }
+
+/* ===== Formulario ===== */
+.form { display: flex; gap: 14px; align-items: end; flex-wrap: wrap; }
+.field label { display: block; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+.field input { font-family: var(--font); font-size: 16px; padding: 11px 14px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--bg); color: var(--text); width: 220px; }
+.field input.small { width: 90px; }
+.field input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.hint { font-size: 12px; color: var(--muted); margin-top: 12px; }
+.alert { margin-top: 14px; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--err-bg); color: var(--err); font-size: 12px; border-left: 4px solid var(--err); }
+
+/* ===== Tablero de 32 bits ===== */
+.board { background: var(--board); border-radius: var(--radius); padding: 18px; color: var(--H-ink); }
+.brow { display: grid; grid-template-columns: 92px repeat(4, minmax(0,1fr)) 150px; gap: 10px; align-items: center; margin-bottom: 8px; }
+.brow .lbl { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #B29C82; }
+.brow .dec { font-size: 13px; text-align: right; color: #F6EBDA; font-weight: 600; }
+.oct { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 3px; }
+.bit { height: 30px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.bit.R { background: var(--R); color: var(--R-ink); }
+.bit.S { background: var(--S); color: var(--S-ink); }
+.bit.H { background: var(--H); color: var(--H-ink); box-shadow: inset 0 0 0 1px #5A4535; }
+.octhead { font-size: 10px; color: #8C765F; text-align: center; letter-spacing: 1px; }
+.legend { display: flex; gap: 18px; margin-top: 12px; font-size: 12px; color: #CDB89A; flex-wrap: wrap; }
+.legend span::before { content: ''; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.legend .lR::before { background: var(--R); } .legend .lS::before { background: var(--S); } .legend .lH::before { background: var(--H); box-shadow: inset 0 0 0 1px #5A4535; }
+.board .sep { height: 1px; background: var(--board-line); margin: 10px 0; }
+
+/* ===== Procedimiento: stepper ===== */
+.progress { display: flex; gap: 6px; margin-bottom: 16px; }
+.progress i { flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
+.progress i.done { background: var(--accent); }
+.step { border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface-2); margin-bottom: 10px; overflow: hidden; }
+.step summary { list-style: none; cursor: pointer; padding: 12px 16px; display: flex; gap: 10px; align-items: center; font-weight: 600; }
+.step summary::-webkit-details-marker { display: none; }
+.step summary .n { font-size: 11px; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 1px 8px; }
+.step summary .chev { margin-left: auto; color: var(--muted); transition: transform .2s; }
+.step[open] summary .chev { transform: rotate(90deg); }
+.step .body { padding: 0 16px 14px; font-size: 13px; }
+.why { color: var(--muted); font-size: 12px; border-left: 3px solid var(--accent); padding-left: 10px; margin: 6px 0 10px; }
+.calc { background: var(--board); color: #EEE2CF; border-radius: 8px; padding: 10px 12px; font-size: 13px; white-space: pre; overflow-x: auto; }
+.calc .k { color: #E0A04A; } .calc .m { color: #8C765F; }
+.stepnav { display: flex; gap: 8px; align-items: center; margin-top: 14px; }
+.stepnav .count { margin-left: auto; color: var(--muted); font-size: 12px; }
+.hidden { display: none !important; }
+
+/* ===== Resultado ===== */
+.result { display: grid; gap: 10px; }
+.rcard { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 14px; display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; }
+.rcard .t { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+.rcard .v { font-size: 18px; font-weight: 700; grid-column: 1; }
+.rcard .f { font-size: 11px; color: var(--muted); grid-column: 1 / -1; }
+.rcard .copy { grid-row: 1 / 3; grid-column: 2; align-self: center; font-size: 11px; padding: 5px 10px; }
+.chip { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; background: var(--accent); color: var(--accent-ink); margin-right: 6px; }
+
+/* ===== Resumen final (estilo calculadora) ===== */
+.summary { background: var(--board); color: #EEE2CF; border-radius: var(--radius); padding: 18px 20px; font-size: 13px; }
+.summary h3 { margin: 0 0 12px; font-size: 13px; color: #E0A04A; letter-spacing: 1px; text-transform: uppercase; }
+.srow { display: grid; grid-template-columns: 96px 1fr; gap: 0 10px; padding: 4px 0; }
+.srow .a { color: #B29C82; } .srow .b { color: #F6EBDA; font-weight: 600; }
+.srow .c { grid-column: 2; font-size: 12px; letter-spacing: .3px; } .srow .c .r { color: #C99B73; } .srow .c .s { color: #E0A04A; } .srow .c .h { color: #8C765F; }
+.summary hr { border: 0; border-top: 1px solid var(--board-line); margin: 8px 0; }
+
+/* ===== Tabla de direcciones ===== */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); padding: 10px 12px; border-bottom: 2px solid var(--line); }
+td { padding: 10px 12px; border-bottom: 1px solid var(--line); }
+tr.hl td { background: var(--surface-2); font-weight: 700; }
+tr.gap td { text-align: center; color: var(--muted); }
+footer { text-align: center; color: var(--muted); font-size: 11px; padding: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <svg class="nodes" width="230" height="88" preserveAspectRatio="none" viewBox="0 0 420 88"><g stroke="#E0A04A" stroke-width="1.2" fill="none"><path d="M20 60 L90 24 L170 52 L250 18 L330 50 L400 26"/><path d="M90 24 L130 80 L170 52 M250 18 L290 80 L330 50"/></g><g fill="#E0A04A"><circle cx="20" cy="60" r="4"/><circle cx="90" cy="24" r="5"/><circle cx="170" cy="52" r="4"/><circle cx="250" cy="18" r="5"/><circle cx="330" cy="50" r="4"/><circle cx="400" cy="26" r="5"/><circle cx="130" cy="80" r="3"/><circle cx="290" cy="80" r="3"/></g></svg>
+  <div class="wrap">
+    <div class="logo">IP</div>
+    <div><h1>Simulador IPv4 · FLSM</h1><p>Direccionamiento y subnetting con procedimiento paso a paso</p></div>
+    <div class="spacer"></div>
+    <button class="btn btn-ghost" id="example">⟲ Cargar ejemplo del banco</button>
+    <button class="btn btn-ghost" id="theme">◐ Modo oscuro</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="tabs">
+    <button class="tab"><b>1</b>Conversión</button>
+    <button class="tab"><b>2</b>Clases</button>
+    <button class="tab active"><b>3</b>Máscara y red</button>
+    <button class="tab"><b>4</b>Subnetting</button>
+    <button class="tab"><b>5</b>Localizar</button>
+  </nav>
+
+  <!-- ① Entrada -->
+  <section class="section">
+    <div class="sh"><span class="num">1</span><h2>Datos de entrada</h2><small>Lo que se quiere analizar</small></div>
+    <div class="sb">
+      <div class="form">
+        <div class="field"><label>Dirección IP</label><input value="192.168.1.75"></div>
+        <div class="field"><label>Máscara (/n o decimal)</label><input class="small" value="/26"></div>
+        <button class="btn btn-primary">Calcular</button>
+        <button class="btn btn-line">Limpiar</button>
+      </div>
+      <div class="hint">Formato: cuatro números de 0 a 255 separados por puntos · máscara entre /0 y /32 o en decimal (255.255.255.192).</div>
+      <div class="alert">⚠ Ejemplo de aviso: «192.168.1.300» no es válida: el octeto 4 (300) supera 255.</div>
+    </div>
+  </section>
+
+  <!-- ② Tablero -->
+  <section class="section">
+    <div class="sh"><span class="num">2</span><h2>Tablero de 32 bits</h2><small>Dónde termina la red y empieza el host</small>
+      <div class="right"><span class="chip">Clase C</span><span class="chip">Privada</span></div></div>
+    <div class="sb"><div class="board" id="board"></div></div>
+  </section>
+
+  <!-- ③ Procedimiento + ④ Resultado -->
+  <div class="grid2">
+    <section class="section">
+      <div class="sh"><span class="num">3</span><h2>Procedimiento</h2><small>Cómo se llega al resultado</small>
+        <div class="right"><button class="btn btn-line" id="toggleAll">Ver todos</button></div></div>
+      <div class="sb">
+        <div class="progress" id="progress"></div>
+        <div id="steps"></div>
+        <div class="summary hidden" id="summary"></div>
+        <div class="stepnav">
+          <button class="btn btn-line" id="prev">← Anterior</button>
+          <button class="btn btn-primary" id="next">Siguiente →</button>
+          <span class="count" id="count"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sh"><span class="num">4</span><h2>Resultado</h2><small>Cada valor con su sustento</small></div>
+      <div class="sb result">
+        <div class="rcard"><span class="t">Dirección de red</span><span class="v">192.168.1.64</span><button class="btn btn-line copy">Copiar</button><span class="f">IP AND máscara (paso 3)</span></div>
+        <div class="rcard"><span class="t">Broadcast</span><span class="v">192.168.1.127</span><button class="btn btn-line copy">Copiar</button><span class="f">Red OR wildcard 0.0.0.63 (paso 4)</span></div>
+        <div class="rcard"><span class="t">Rango utilizable</span><span class="v">.65 – .126</span><button class="btn btn-line copy">Copiar</button><span class="f">Red + 1 hasta broadcast − 1 (paso 5)</span></div>
+        <div class="rcard"><span class="t">Hosts utilizables</span><span class="v">62</span><button class="btn btn-line copy">Copiar</button><span class="f">2⁶ − 2 = 64 − 2 · se restan red y broadcast</span></div>
+        <div class="rcard"><span class="t">Máscara</span><span class="v">255.255.255.192</span><button class="btn btn-line copy">Copiar</button><span class="f">/26 → 26 unos · salto 256 − 192 = 64</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ⑤ Tabla (solo Subnetting) -->
+  <section class="section">
+    <div class="sh"><span class="num">5</span><h2>Tabla de direcciones</h2><small>Visible en la pestaña Subnetting · 4 subredes de 64 (salto 64)</small>
+      <div class="right"><button class="btn btn-line">Ver todas</button></div></div>
+    <div class="sb">
+      <table>
+        <thead><tr><th>N.°</th><th>Subred</th><th>Primera utilizable</th><th>Última utilizable</th><th>Broadcast</th><th>Máscara</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>192.168.1.0</td><td>192.168.1.1</td><td>192.168.1.62</td><td>192.168.1.63</td><td>/26</td></tr>
+          <tr class="hl"><td>2</td><td>192.168.1.64</td><td>192.168.1.65</td><td>192.168.1.126</td><td>192.168.1.127</td><td>/26</td></tr>
+          <tr><td>3</td><td>192.168.1.128</td><td>192.168.1.129</td><td>192.168.1.190</td><td>192.168.1.191</td><td>/26</td></tr>
+          <tr><td>4</td><td>192.168.1.192</td><td>192.168.1.193</td><td>192.168.1.254</td><td>192.168.1.255</td><td>/26</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <footer>Prototipo 2 · datos de ejemplo fijos (192.168.1.75 /26) · la lógica real viene del dominio ya probado</footer>
+</div>
+
+<script>
+/* Solo para el prototipo: datos fijos. En el producto los entrega el dominio. */
+const ip = [192,168,1,75], mask = [255,255,255,192], net = [192,168,1,64];
+const CLASS_BITS = 24, PREFIX = 26;
+const bin = (o) => o.map((n) => n.toString(2).padStart(8, '0'));
+const zone = (i) => (i < CLASS_BITS ? 'R' : i < PREFIX ? 'S' : 'H');
+
+function boardRow(label, octets) {
+  const cells = bin(octets).map((b, o) =>
+    `<div class="oct">${[...b].map((bit, j) => `<div class="bit ${zone(o * 8 + j)}">${bit}</div>`).join('')}</div>`).join('');
+  return `<div class="brow"><span class="lbl">${label}</span>${cells}<span class="dec">${octets.join('.')}</span></div>`;
+}
+document.getElementById('board').innerHTML =
+  `<div class="brow"><span></span>${[1,2,3,4].map((n) => `<div class="octhead">OCTETO ${n}</div>`).join('')}<span></span></div>` +
+  boardRow('IP', ip) + boardRow('Máscara', mask) + '<div class="sep"></div>' + boardRow('Red (AND)', net) +
+  `<div class="legend"><span class="lR">R · red de la clase (24 bits)</span><span class="lS">S · bits prestados a subred (2)</span><span class="lH">H · bits de host (6)</span></div>`;
+
+const STEPS = [
+  { t: 'Pasar la IP a binario', why: 'Las operaciones de red se hacen bit a bit, por eso primero se escribe cada octeto en 8 bits.',
+    c: '<span class="k">192</span> → 11000000\n<span class="k">168</span> → 10101000\n<span class="k">  1</span> → 00000001\n<span class="k"> 75</span> → 01001011  <span class="m">(64+8+2+1)</span>' },
+  { t: 'Escribir la máscara /26', why: 'El prefijo /26 indica cuántos unos tiene la máscara; el resto son ceros.',
+    c: '26 unos + 6 ceros\n11111111.11111111.11111111.11<span class="k">000000</span>\n= <span class="k">255.255.255.192</span>   <span class="m">salto = 256 − 192 = 64</span>' },
+  { t: 'AND → dirección de red', why: 'El AND conserva los bits de red y pone en 0 los de host: así se obtiene la red a la que pertenece la IP.',
+    c: '  01001011   <span class="m">(75)</span>\nAND 11000000   <span class="m">(192)</span>\n= 01000000   → <span class="k">64</span>\nRed: <span class="k">192.168.1.64</span>' },
+  { t: 'Wildcard y OR → broadcast', why: 'Invertir la máscara da la wildcard; el OR pone en 1 todos los bits de host: esa es la última dirección de la subred.',
+    c: 'Wildcard = 0.0.0.<span class="k">63</span>  <span class="m">(00111111)</span>\n  01000000   <span class="m">(64)</span>\nOR  00111111   <span class="m">(63)</span>\n= 01111111   → <span class="k">127</span>\nBroadcast: <span class="k">192.168.1.127</span>' },
+  { t: 'Rango y cantidad de hosts', why: 'La red y el broadcast no se asignan a equipos; lo utilizable es lo que está entre ambos.',
+    c: 'Primera = red + 1      = <span class="k">192.168.1.65</span>\nÚltima  = broadcast − 1 = <span class="k">192.168.1.126</span>\nHosts   = 2^6 − 2 = 64 − 2 = <span class="k">62</span>' },
+];
+
+let current = 0, showAll = false;
+const stepsEl = document.getElementById('steps');
+stepsEl.innerHTML = STEPS.map((s, i) =>
+  `<details class="step" data-i="${i}"><summary><span class="n">Paso ${i + 1}</span>${s.t}<span class="chev">›</span></summary>
+   <div class="body"><div class="why">¿Por qué? ${s.why}</div><div class="calc">${s.c}</div></div></details>`).join('');
+
+const sbits = (o) => bin(o).map((b, k) => [...b].map((x, j) => `<span class="${zone(k * 8 + j).toLowerCase()}">${x}</span>`).join('')).join('.');
+const srow = (a, b, o) => `<div class="srow"><span class="a">${a}</span><span class="b">${b}</span>${o ? `<span class="c">${sbits(o)}</span>` : ''}</div>`;
+document.getElementById('summary').innerHTML = '<h3>Resumen completo</h3>' +
+  srow('Dirección', '192.168.1.75', ip) + srow('Máscara', '255.255.255.192 = 26', mask) + srow('Wildcard', '0.0.0.63', [0,0,0,63]) + '<hr>' +
+  srow('Red', '192.168.1.64/26', net) + srow('Primera', '192.168.1.65', [192,168,1,65]) + srow('Última', '192.168.1.126', [192,168,1,126]) +
+  srow('Broadcast', '192.168.1.127', [192,168,1,127]) + srow('Hosts/red', '62') + srow('Tipo', 'Clase C · Privada');
+
+/* Stepper: muestra un paso a la vez; tras el último aparece el resumen. "Ver todos" despliega todo. */
+function render() {
+  const total = STEPS.length, atSummary = current === total;
+  document.querySelectorAll('.step').forEach((d, i) => {
+    d.classList.toggle('hidden', !showAll && (atSummary || i !== current));
+    d.open = showAll || i === current;
+  });
+  document.getElementById('summary').classList.toggle('hidden', !(atSummary || showAll));
+  document.getElementById('progress').innerHTML = Array.from({ length: total + 1 }, (_, i) => `<i class="${i <= current || showAll ? 'done' : ''}"></i>`).join('');
+  document.getElementById('prev').disabled = showAll || current === 0;
+  document.getElementById('next').disabled = showAll || atSummary;
+  document.getElementById('next').textContent = current === total - 1 ? 'Ver resumen →' : 'Siguiente →';
+  document.getElementById('count').textContent = showAll ? 'Todos los pasos' : atSummary ? 'Resumen' : `Paso ${current + 1} de ${total}`;
+  document.getElementById('toggleAll').textContent = showAll ? 'Paso a paso' : 'Ver todos';
+}
+document.getElementById('next').onclick = () => { current++; render(); };
+document.getElementById('prev').onclick = () => { current--; render(); };
+document.getElementById('toggleAll').onclick = () => { showAll = !showAll; render(); };
+
+const themeBtn = document.getElementById('theme');
+function setTheme(t) { document.documentElement.dataset.theme = t; themeBtn.textContent = t === 'dark' ? '◑ Modo claro' : '◐ Modo oscuro'; }
+themeBtn.onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+
+/* Para capturas: #dark abre en oscuro, #resumen abre en el resumen, #todos con todo desplegado */
+if (location.hash.includes('dark')) setTheme('dark');
+if (location.hash.includes('resumen')) current = STEPS.length;
+if (location.hash.includes('todos')) showAll = true;
+render();
+</script>
+</body>
+</html>

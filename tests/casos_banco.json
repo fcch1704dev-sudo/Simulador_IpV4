@@ -1,0 +1,7905 @@
+[
+ {
+  "n": 1,
+  "tipo": "dec2bin",
+  "entrada": [
+   "192.168.1.10"
+  ],
+  "esperado": {
+   "binario": "11000000.10101000.00000001.00001010"
+  }
+ },
+ {
+  "n": 2,
+  "tipo": "dec2bin",
+  "entrada": [
+   "192.168.100.254"
+  ],
+  "esperado": {
+   "binario": "11000000.10101000.01100100.11111110"
+  }
+ },
+ {
+  "n": 3,
+  "tipo": "dec2bin",
+  "entrada": [
+   "172.16.25.130"
+  ],
+  "esperado": {
+   "binario": "10101100.00010000.00011001.10000010"
+  }
+ },
+ {
+  "n": 4,
+  "tipo": "dec2bin",
+  "entrada": [
+   "172.31.200.75"
+  ],
+  "esperado": {
+   "binario": "10101100.00011111.11001000.01001011"
+  }
+ },
+ {
+  "n": 5,
+  "tipo": "dec2bin",
+  "entrada": [
+   "10.20.30.40"
+  ],
+  "esperado": {
+   "binario": "00001010.00010100.00011110.00101000"
+  }
+ },
+ {
+  "n": 6,
+  "tipo": "dec2bin",
+  "entrada": [
+   "10.128.64.32"
+  ],
+  "esperado": {
+   "binario": "00001010.10000000.01000000.00100000"
+  }
+ },
+ {
+  "n": 7,
+  "tipo": "dec2bin",
+  "entrada": [
+   "8.8.4.4"
+  ],
+  "esperado": {
+   "binario": "00001000.00001000.00000100.00000100"
+  }
+ },
+ {
+  "n": 8,
+  "tipo": "dec2bin",
+  "entrada": [
+   "200.45.150.225"
+  ],
+  "esperado": {
+   "binario": "11001000.00101101.10010110.11100001"
+  }
+ },
+ {
+  "n": 9,
+  "tipo": "dec2bin",
+  "entrada": [
+   "150.100.50.25"
+  ],
+  "esperado": {
+   "binario": "10010110.01100100.00110010.00011001"
+  }
+ },
+ {
+  "n": 10,
+  "tipo": "dec2bin",
+  "entrada": [
+   "223.255.128.127"
+  ],
+  "esperado": {
+   "binario": "11011111.11111111.10000000.01111111"
+  }
+ },
+ {
+  "n": 11,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11000000.10101000.00000001.00010100"
+  ],
+  "esperado": {
+   "decimal": "192.168.1.20"
+  }
+ },
+ {
+  "n": 12,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10101100.00010000.00100000.01100100"
+  ],
+  "esperado": {
+   "decimal": "172.16.32.100"
+  }
+ },
+ {
+  "n": 13,
+  "tipo": "bin2dec",
+  "entrada": [
+   "00001010.00000001.00000010.00000011"
+  ],
+  "esperado": {
+   "decimal": "10.1.2.3"
+  }
+ },
+ {
+  "n": 14,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11001000.01100100.00110010.00011001"
+  ],
+  "esperado": {
+   "decimal": "200.100.50.25"
+  }
+ },
+ {
+  "n": 15,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10010110.00110010.01100100.11001000"
+  ],
+  "esperado": {
+   "decimal": "150.50.100.200"
+  }
+ },
+ {
+  "n": 16,
+  "tipo": "bin2dec",
+  "entrada": [
+   "00001000.00001000.00001000.00001000"
+  ],
+  "esperado": {
+   "decimal": "8.8.8.8"
+  }
+ },
+ {
+  "n": 17,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11000000.10101000.11111111.11111110"
+  ],
+  "esperado": {
+   "decimal": "192.168.255.254"
+  }
+ },
+ {
+  "n": 18,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10101100.00011111.10000000.01000000"
+  ],
+  "esperado": {
+   "decimal": "172.31.128.64"
+  }
+ },
+ {
+  "n": 19,
+  "tipo": "bin2dec",
+  "entrada": [
+   "01100100.00101000.00010100.00001010"
+  ],
+  "esperado": {
+   "decimal": "100.40.20.10"
+  }
+ },
+ {
+  "n": 20,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11011111.11001000.01100100.00110010"
+  ],
+  "esperado": {
+   "decimal": "223.200.100.50"
+  }
+ },
+ {
+  "n": 21,
+  "tipo": "clase",
+  "entrada": [
+   "10.25.30.45"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Privada",
+   "red": "10.0.0.0"
+  }
+ },
+ {
+  "n": 22,
+  "tipo": "clase",
+  "entrada": [
+   "11.20.50.100"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "11.0.0.0"
+  }
+ },
+ {
+  "n": 23,
+  "tipo": "clase",
+  "entrada": [
+   "172.16.50.25"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.16.0.0"
+  }
+ },
+ {
+  "n": 24,
+  "tipo": "clase",
+  "entrada": [
+   "172.31.100.200"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.31.0.0"
+  }
+ },
+ {
+  "n": 25,
+  "tipo": "clase",
+  "entrada": [
+   "172.32.10.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "172.32.0.0"
+  }
+ },
+ {
+  "n": 26,
+  "tipo": "clase",
+  "entrada": [
+   "192.168.25.150"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Privada",
+   "red": "192.168.25.0"
+  }
+ },
+ {
+  "n": 27,
+  "tipo": "clase",
+  "entrada": [
+   "192.169.10.100"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.169.10.0"
+  }
+ },
+ {
+  "n": 28,
+  "tipo": "clase",
+  "entrada": [
+   "8.8.8.8"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "8.0.0.0"
+  }
+ },
+ {
+  "n": 29,
+  "tipo": "clase",
+  "entrada": [
+   "150.25.100.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "150.25.0.0"
+  }
+ },
+ {
+  "n": 30,
+  "tipo": "clase",
+  "entrada": [
+   "200.100.50.25"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "200.100.50.0"
+  }
+ },
+ {
+  "n": 31,
+  "tipo": "clase",
+  "entrada": [
+   "126.200.150.100"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "126.0.0.0"
+  }
+ },
+ {
+  "n": 32,
+  "tipo": "clase",
+  "entrada": [
+   "128.15.20.30"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "128.15.0.0"
+  }
+ },
+ {
+  "n": 33,
+  "tipo": "clase",
+  "entrada": [
+   "191.200.100.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "191.200.0.0"
+  }
+ },
+ {
+  "n": 34,
+  "tipo": "clase",
+  "entrada": [
+   "192.167.50.20"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.167.50.0"
+  }
+ },
+ {
+  "n": 35,
+  "tipo": "clase",
+  "entrada": [
+   "223.100.200.150"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "223.100.200.0"
+  }
+ },
+ {
+  "n": 36,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.10.0",
+   "/25"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.128",
+   "prefijo": 25,
+   "subredes": 2,
+   "utilizables": 126,
+   "salto": 128,
+   "octeto": 4
+  }
+ },
+ {
+  "n": 37,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.20.0",
+   "/26"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.192",
+   "prefijo": 26,
+   "subredes": 4,
+   "utilizables": 62,
+   "salto": 64,
+   "octeto": 4
+  }
+ },
+ {
+  "n": 38,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.30.0",
+   "/27"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.224",
+   "prefijo": 27,
+   "subredes": 8,
+   "utilizables": 30,
+   "salto": 32,
+   "octeto": 4
+  }
+ },
+ {
+  "n": 39,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.40.0",
+   "255.255.255.240"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.240",
+   "prefijo": 28,
+   "subredes": 16,
+   "utilizables": 14,
+   "salto": 16,
+   "octeto": 4
+  }
+ },
+ {
+  "n": 40,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.50.0",
+   "255.255.255.248"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.248",
+   "prefijo": 29,
+   "subredes": 32,
+   "utilizables": 6,
+   "salto": 8,
+   "octeto": 4
+  }
+ },
+ {
+  "n": 41,
+  "tipo": "mascara",
+  "entrada": [
+   "172.16.0.0",
+   "/17"
+  ],
+  "esperado": {
+   "mascara": "255.255.128.0",
+   "prefijo": 17,
+   "subredes": 2,
+   "utilizables": 32766,
+   "salto": 128,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 42,
+  "tipo": "mascara",
+  "entrada": [
+   "172.20.0.0",
+   "/19"
+  ],
+  "esperado": {
+   "mascara": "255.255.224.0",
+   "prefijo": 19,
+   "subredes": 8,
+   "utilizables": 8190,
+   "salto": 32,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 43,
+  "tipo": "mascara",
+  "entrada": [
+   "172.25.0.0",
+   "255.255.240.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 16,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 44,
+  "tipo": "mascara",
+  "entrada": [
+   "150.50.0.0",
+   "255.255.252.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.252.0",
+   "prefijo": 22,
+   "subredes": 64,
+   "utilizables": 1022,
+   "salto": 4,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 45,
+  "tipo": "mascara",
+  "entrada": [
+   "180.100.0.0",
+   "/23"
+  ],
+  "esperado": {
+   "mascara": "255.255.254.0",
+   "prefijo": 23,
+   "subredes": 128,
+   "utilizables": 510,
+   "salto": 2,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 46,
+  "tipo": "mascara",
+  "entrada": [
+   "10.0.0.0",
+   "/10"
+  ],
+  "esperado": {
+   "mascara": "255.192.0.0",
+   "prefijo": 10,
+   "subredes": 4,
+   "utilizables": 4194302,
+   "salto": 64,
+   "octeto": 2
+  }
+ },
+ {
+  "n": 47,
+  "tipo": "mascara",
+  "entrada": [
+   "20.0.0.0",
+   "/12"
+  ],
+  "esperado": {
+   "mascara": "255.240.0.0",
+   "prefijo": 12,
+   "subredes": 16,
+   "utilizables": 1048574,
+   "salto": 16,
+   "octeto": 2
+  }
+ },
+ {
+  "n": 48,
+  "tipo": "mascara",
+  "entrada": [
+   "30.0.0.0",
+   "255.248.0.0"
+  ],
+  "esperado": {
+   "mascara": "255.248.0.0",
+   "prefijo": 13,
+   "subredes": 32,
+   "utilizables": 524286,
+   "salto": 8,
+   "octeto": 2
+  }
+ },
+ {
+  "n": 49,
+  "tipo": "mascara",
+  "entrada": [
+   "40.0.0.0",
+   "255.255.0.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.0.0",
+   "prefijo": 16,
+   "subredes": 256,
+   "utilizables": 65534,
+   "salto": 1,
+   "octeto": 2
+  }
+ },
+ {
+  "n": 50,
+  "tipo": "mascara",
+  "entrada": [
+   "50.0.0.0",
+   "/20"
+  ],
+  "esperado": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 4096,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  }
+ },
+ {
+  "n": 51,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.1.75",
+   "/26"
+  ],
+  "esperado": {
+   "red": "192.168.1.64",
+   "broadcast": "192.168.1.127",
+   "primera": "192.168.1.65",
+   "ultima": "192.168.1.126"
+  }
+ },
+ {
+  "n": 52,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.10.145",
+   "/27"
+  ],
+  "esperado": {
+   "red": "192.168.10.128",
+   "broadcast": "192.168.10.159",
+   "primera": "192.168.10.129",
+   "ultima": "192.168.10.158"
+  }
+ },
+ {
+  "n": 53,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.20.190",
+   "/28"
+  ],
+  "esperado": {
+   "red": "192.168.20.176",
+   "broadcast": "192.168.20.191",
+   "primera": "192.168.20.177",
+   "ultima": "192.168.20.190"
+  }
+ },
+ {
+  "n": 54,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.30.220",
+   "/29"
+  ],
+  "esperado": {
+   "red": "192.168.30.216",
+   "broadcast": "192.168.30.223",
+   "primera": "192.168.30.217",
+   "ultima": "192.168.30.222"
+  }
+ },
+ {
+  "n": 55,
+  "tipo": "analizar",
+  "entrada": [
+   "200.50.100.110",
+   "/25"
+  ],
+  "esperado": {
+   "red": "200.50.100.0",
+   "broadcast": "200.50.100.127",
+   "primera": "200.50.100.1",
+   "ultima": "200.50.100.126"
+  }
+ },
+ {
+  "n": 56,
+  "tipo": "analizar",
+  "entrada": [
+   "172.16.150.25",
+   "/17"
+  ],
+  "esperado": {
+   "red": "172.16.128.0",
+   "broadcast": "172.16.255.255",
+   "primera": "172.16.128.1",
+   "ultima": "172.16.255.254"
+  }
+ },
+ {
+  "n": 57,
+  "tipo": "analizar",
+  "entrada": [
+   "172.20.75.130",
+   "/18"
+  ],
+  "esperado": {
+   "red": "172.20.64.0",
+   "broadcast": "172.20.127.255",
+   "primera": "172.20.64.1",
+   "ultima": "172.20.127.254"
+  }
+ },
+ {
+  "n": 58,
+  "tipo": "analizar",
+  "entrada": [
+   "172.25.100.200",
+   "/20"
+  ],
+  "esperado": {
+   "red": "172.25.96.0",
+   "broadcast": "172.25.111.255",
+   "primera": "172.25.96.1",
+   "ultima": "172.25.111.254"
+  }
+ },
+ {
+  "n": 59,
+  "tipo": "analizar",
+  "entrada": [
+   "150.50.45.180",
+   "/22"
+  ],
+  "esperado": {
+   "red": "150.50.44.0",
+   "broadcast": "150.50.47.255",
+   "primera": "150.50.44.1",
+   "ultima": "150.50.47.254"
+  }
+ },
+ {
+  "n": 60,
+  "tipo": "analizar",
+  "entrada": [
+   "180.100.125.150",
+   "/23"
+  ],
+  "esperado": {
+   "red": "180.100.124.0",
+   "broadcast": "180.100.125.255",
+   "primera": "180.100.124.1",
+   "ultima": "180.100.125.254"
+  }
+ },
+ {
+  "n": 61,
+  "tipo": "analizar",
+  "entrada": [
+   "10.150.25.100",
+   "/10"
+  ],
+  "esperado": {
+   "red": "10.128.0.0",
+   "broadcast": "10.191.255.255",
+   "primera": "10.128.0.1",
+   "ultima": "10.191.255.254"
+  }
+ },
+ {
+  "n": 62,
+  "tipo": "analizar",
+  "entrada": [
+   "10.75.150.200",
+   "/12"
+  ],
+  "esperado": {
+   "red": "10.64.0.0",
+   "broadcast": "10.79.255.255",
+   "primera": "10.64.0.1",
+   "ultima": "10.79.255.254"
+  }
+ },
+ {
+  "n": 63,
+  "tipo": "analizar",
+  "entrada": [
+   "20.45.200.150",
+   "/13"
+  ],
+  "esperado": {
+   "red": "20.40.0.0",
+   "broadcast": "20.47.255.255",
+   "primera": "20.40.0.1",
+   "ultima": "20.47.255.254"
+  }
+ },
+ {
+  "n": 64,
+  "tipo": "analizar",
+  "entrada": [
+   "50.125.200.175",
+   "/18"
+  ],
+  "esperado": {
+   "red": "50.125.192.0",
+   "broadcast": "50.125.255.255",
+   "primera": "50.125.192.1",
+   "ultima": "50.125.255.254"
+  }
+ },
+ {
+  "n": 65,
+  "tipo": "analizar",
+  "entrada": [
+   "100.50.125.200",
+   "/21"
+  ],
+  "esperado": {
+   "red": "100.50.120.0",
+   "broadcast": "100.50.127.255",
+   "primera": "100.50.120.1",
+   "ultima": "100.50.127.254"
+  }
+ },
+ {
+  "n": 66,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.1.0",
+   2
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.1.0",
+     "primera": "192.168.1.1",
+     "ultima": "192.168.1.126",
+     "broadcast": "192.168.1.127",
+     "mascara": "255.255.255.128"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.1.128",
+     "primera": "192.168.1.129",
+     "ultima": "192.168.1.254",
+     "broadcast": "192.168.1.255",
+     "mascara": "255.255.255.128"
+    }
+   ]
+  }
+ },
+ {
+  "n": 67,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.10.0",
+   4
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.10.0",
+     "primera": "192.168.10.1",
+     "ultima": "192.168.10.62",
+     "broadcast": "192.168.10.63",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.10.64",
+     "primera": "192.168.10.65",
+     "ultima": "192.168.10.126",
+     "broadcast": "192.168.10.127",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.10.128",
+     "primera": "192.168.10.129",
+     "ultima": "192.168.10.190",
+     "broadcast": "192.168.10.191",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.10.192",
+     "primera": "192.168.10.193",
+     "ultima": "192.168.10.254",
+     "broadcast": "192.168.10.255",
+     "mascara": "255.255.255.192"
+    }
+   ]
+  }
+ },
+ {
+  "n": 68,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.20.0",
+   6
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.20.0",
+     "primera": "192.168.20.1",
+     "ultima": "192.168.20.30",
+     "broadcast": "192.168.20.31",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.20.32",
+     "primera": "192.168.20.33",
+     "ultima": "192.168.20.62",
+     "broadcast": "192.168.20.63",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.20.64",
+     "primera": "192.168.20.65",
+     "ultima": "192.168.20.94",
+     "broadcast": "192.168.20.95",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.20.96",
+     "primera": "192.168.20.97",
+     "ultima": "192.168.20.126",
+     "broadcast": "192.168.20.127",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.20.128",
+     "primera": "192.168.20.129",
+     "ultima": "192.168.20.158",
+     "broadcast": "192.168.20.159",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "192.168.20.192",
+     "primera": "192.168.20.193",
+     "ultima": "192.168.20.222",
+     "broadcast": "192.168.20.223",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "192.168.20.224",
+     "primera": "192.168.20.225",
+     "ultima": "192.168.20.254",
+     "broadcast": "192.168.20.255",
+     "mascara": "255.255.255.224"
+    }
+   ]
+  }
+ },
+ {
+  "n": 69,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.30.0",
+   12
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.30.0",
+     "primera": "192.168.30.1",
+     "ultima": "192.168.30.14",
+     "broadcast": "192.168.30.15",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.30.16",
+     "primera": "192.168.30.17",
+     "ultima": "192.168.30.30",
+     "broadcast": "192.168.30.31",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.30.32",
+     "primera": "192.168.30.33",
+     "ultima": "192.168.30.46",
+     "broadcast": "192.168.30.47",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.30.48",
+     "primera": "192.168.30.49",
+     "ultima": "192.168.30.62",
+     "broadcast": "192.168.30.63",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.30.64",
+     "primera": "192.168.30.65",
+     "ultima": "192.168.30.78",
+     "broadcast": "192.168.30.79",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "192.168.30.224",
+     "primera": "192.168.30.225",
+     "ultima": "192.168.30.238",
+     "broadcast": "192.168.30.239",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "192.168.30.240",
+     "primera": "192.168.30.241",
+     "ultima": "192.168.30.254",
+     "broadcast": "192.168.30.255",
+     "mascara": "255.255.255.240"
+    }
+   ]
+  }
+ },
+ {
+  "n": 70,
+  "tipo": "subredes",
+  "entrada": [
+   "200.100.50.0",
+   25
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "200.100.50.0",
+     "primera": "200.100.50.1",
+     "ultima": "200.100.50.6",
+     "broadcast": "200.100.50.7",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "200.100.50.8",
+     "primera": "200.100.50.9",
+     "ultima": "200.100.50.14",
+     "broadcast": "200.100.50.15",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "200.100.50.16",
+     "primera": "200.100.50.17",
+     "ultima": "200.100.50.22",
+     "broadcast": "200.100.50.23",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "200.100.50.24",
+     "primera": "200.100.50.25",
+     "ultima": "200.100.50.30",
+     "broadcast": "200.100.50.31",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "200.100.50.32",
+     "primera": "200.100.50.33",
+     "ultima": "200.100.50.38",
+     "broadcast": "200.100.50.39",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "200.100.50.240",
+     "primera": "200.100.50.241",
+     "ultima": "200.100.50.246",
+     "broadcast": "200.100.50.247",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "200.100.50.248",
+     "primera": "200.100.50.249",
+     "ultima": "200.100.50.254",
+     "broadcast": "200.100.50.255",
+     "mascara": "255.255.255.248"
+    }
+   ]
+  }
+ },
+ {
+  "n": 71,
+  "tipo": "subredes",
+  "entrada": [
+   "172.16.0.0",
+   5
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.16.0.0",
+     "primera": "172.16.0.1",
+     "ultima": "172.16.31.254",
+     "broadcast": "172.16.31.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.16.32.0",
+     "primera": "172.16.32.1",
+     "ultima": "172.16.63.254",
+     "broadcast": "172.16.63.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.16.64.0",
+     "primera": "172.16.64.1",
+     "ultima": "172.16.95.254",
+     "broadcast": "172.16.95.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.16.96.0",
+     "primera": "172.16.96.1",
+     "ultima": "172.16.127.254",
+     "broadcast": "172.16.127.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.16.128.0",
+     "primera": "172.16.128.1",
+     "ultima": "172.16.159.254",
+     "broadcast": "172.16.159.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "172.16.192.0",
+     "primera": "172.16.192.1",
+     "ultima": "172.16.223.254",
+     "broadcast": "172.16.223.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "172.16.224.0",
+     "primera": "172.16.224.1",
+     "ultima": "172.16.255.254",
+     "broadcast": "172.16.255.255",
+     "mascara": "255.255.224.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 72,
+  "tipo": "subredes",
+  "entrada": [
+   "172.20.0.0",
+   12
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.20.0.0",
+     "primera": "172.20.0.1",
+     "ultima": "172.20.15.254",
+     "broadcast": "172.20.15.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.20.16.0",
+     "primera": "172.20.16.1",
+     "ultima": "172.20.31.254",
+     "broadcast": "172.20.31.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.20.32.0",
+     "primera": "172.20.32.1",
+     "ultima": "172.20.47.254",
+     "broadcast": "172.20.47.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.20.48.0",
+     "primera": "172.20.48.1",
+     "ultima": "172.20.63.254",
+     "broadcast": "172.20.63.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.20.64.0",
+     "primera": "172.20.64.1",
+     "ultima": "172.20.79.254",
+     "broadcast": "172.20.79.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "172.20.224.0",
+     "primera": "172.20.224.1",
+     "ultima": "172.20.239.254",
+     "broadcast": "172.20.239.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "172.20.240.0",
+     "primera": "172.20.240.1",
+     "ultima": "172.20.255.254",
+     "broadcast": "172.20.255.255",
+     "mascara": "255.255.240.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 73,
+  "tipo": "subredes",
+  "entrada": [
+   "172.25.0.0",
+   30
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.25.0.0",
+     "primera": "172.25.0.1",
+     "ultima": "172.25.7.254",
+     "broadcast": "172.25.7.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.25.8.0",
+     "primera": "172.25.8.1",
+     "ultima": "172.25.15.254",
+     "broadcast": "172.25.15.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.25.16.0",
+     "primera": "172.25.16.1",
+     "ultima": "172.25.23.254",
+     "broadcast": "172.25.23.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.25.24.0",
+     "primera": "172.25.24.1",
+     "ultima": "172.25.31.254",
+     "broadcast": "172.25.31.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.25.32.0",
+     "primera": "172.25.32.1",
+     "ultima": "172.25.39.254",
+     "broadcast": "172.25.39.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "172.25.240.0",
+     "primera": "172.25.240.1",
+     "ultima": "172.25.247.254",
+     "broadcast": "172.25.247.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "172.25.248.0",
+     "primera": "172.25.248.1",
+     "ultima": "172.25.255.254",
+     "broadcast": "172.25.255.255",
+     "mascara": "255.255.248.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 74,
+  "tipo": "subredes",
+  "entrada": [
+   "150.100.0.0",
+   60
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "150.100.0.0",
+     "primera": "150.100.0.1",
+     "ultima": "150.100.3.254",
+     "broadcast": "150.100.3.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "150.100.4.0",
+     "primera": "150.100.4.1",
+     "ultima": "150.100.7.254",
+     "broadcast": "150.100.7.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "150.100.8.0",
+     "primera": "150.100.8.1",
+     "ultima": "150.100.11.254",
+     "broadcast": "150.100.11.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "150.100.12.0",
+     "primera": "150.100.12.1",
+     "ultima": "150.100.15.254",
+     "broadcast": "150.100.15.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "150.100.16.0",
+     "primera": "150.100.16.1",
+     "ultima": "150.100.19.254",
+     "broadcast": "150.100.19.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 63,
+     "indice": 62,
+     "red": "150.100.248.0",
+     "primera": "150.100.248.1",
+     "ultima": "150.100.251.254",
+     "broadcast": "150.100.251.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 64,
+     "indice": 63,
+     "red": "150.100.252.0",
+     "primera": "150.100.252.1",
+     "ultima": "150.100.255.254",
+     "broadcast": "150.100.255.255",
+     "mascara": "255.255.252.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 75,
+  "tipo": "subredes",
+  "entrada": [
+   "180.50.0.0",
+   120
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "180.50.0.0",
+     "primera": "180.50.0.1",
+     "ultima": "180.50.1.254",
+     "broadcast": "180.50.1.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "180.50.2.0",
+     "primera": "180.50.2.1",
+     "ultima": "180.50.3.254",
+     "broadcast": "180.50.3.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "180.50.4.0",
+     "primera": "180.50.4.1",
+     "ultima": "180.50.5.254",
+     "broadcast": "180.50.5.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "180.50.6.0",
+     "primera": "180.50.6.1",
+     "ultima": "180.50.7.254",
+     "broadcast": "180.50.7.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "180.50.8.0",
+     "primera": "180.50.8.1",
+     "ultima": "180.50.9.254",
+     "broadcast": "180.50.9.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 127,
+     "indice": 126,
+     "red": "180.50.252.0",
+     "primera": "180.50.252.1",
+     "ultima": "180.50.253.254",
+     "broadcast": "180.50.253.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 128,
+     "indice": 127,
+     "red": "180.50.254.0",
+     "primera": "180.50.254.1",
+     "ultima": "180.50.255.254",
+     "broadcast": "180.50.255.255",
+     "mascara": "255.255.254.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 76,
+  "tipo": "subredes",
+  "entrada": [
+   "10.0.0.0",
+   10
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "10.0.0.0",
+     "primera": "10.0.0.1",
+     "ultima": "10.15.255.254",
+     "broadcast": "10.15.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "10.16.0.0",
+     "primera": "10.16.0.1",
+     "ultima": "10.31.255.254",
+     "broadcast": "10.31.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "10.32.0.0",
+     "primera": "10.32.0.1",
+     "ultima": "10.47.255.254",
+     "broadcast": "10.47.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "10.48.0.0",
+     "primera": "10.48.0.1",
+     "ultima": "10.63.255.254",
+     "broadcast": "10.63.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "10.64.0.0",
+     "primera": "10.64.0.1",
+     "ultima": "10.79.255.254",
+     "broadcast": "10.79.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "10.224.0.0",
+     "primera": "10.224.0.1",
+     "ultima": "10.239.255.254",
+     "broadcast": "10.239.255.255",
+     "mascara": "255.240.0.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "10.240.0.0",
+     "primera": "10.240.0.1",
+     "ultima": "10.255.255.254",
+     "broadcast": "10.255.255.255",
+     "mascara": "255.240.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 77,
+  "tipo": "subredes",
+  "entrada": [
+   "20.0.0.0",
+   25
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "20.0.0.0",
+     "primera": "20.0.0.1",
+     "ultima": "20.7.255.254",
+     "broadcast": "20.7.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "20.8.0.0",
+     "primera": "20.8.0.1",
+     "ultima": "20.15.255.254",
+     "broadcast": "20.15.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "20.16.0.0",
+     "primera": "20.16.0.1",
+     "ultima": "20.23.255.254",
+     "broadcast": "20.23.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "20.24.0.0",
+     "primera": "20.24.0.1",
+     "ultima": "20.31.255.254",
+     "broadcast": "20.31.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "20.32.0.0",
+     "primera": "20.32.0.1",
+     "ultima": "20.39.255.254",
+     "broadcast": "20.39.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "20.240.0.0",
+     "primera": "20.240.0.1",
+     "ultima": "20.247.255.254",
+     "broadcast": "20.247.255.255",
+     "mascara": "255.248.0.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "20.248.0.0",
+     "primera": "20.248.0.1",
+     "ultima": "20.255.255.254",
+     "broadcast": "20.255.255.255",
+     "mascara": "255.248.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 78,
+  "tipo": "subredes",
+  "entrada": [
+   "30.0.0.0",
+   100
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "30.0.0.0",
+     "primera": "30.0.0.1",
+     "ultima": "30.1.255.254",
+     "broadcast": "30.1.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "30.2.0.0",
+     "primera": "30.2.0.1",
+     "ultima": "30.3.255.254",
+     "broadcast": "30.3.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "30.4.0.0",
+     "primera": "30.4.0.1",
+     "ultima": "30.5.255.254",
+     "broadcast": "30.5.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "30.6.0.0",
+     "primera": "30.6.0.1",
+     "ultima": "30.7.255.254",
+     "broadcast": "30.7.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "30.8.0.0",
+     "primera": "30.8.0.1",
+     "ultima": "30.9.255.254",
+     "broadcast": "30.9.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 127,
+     "indice": 126,
+     "red": "30.252.0.0",
+     "primera": "30.252.0.1",
+     "ultima": "30.253.255.254",
+     "broadcast": "30.253.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 128,
+     "indice": 127,
+     "red": "30.254.0.0",
+     "primera": "30.254.0.1",
+     "ultima": "30.255.255.254",
+     "broadcast": "30.255.255.255",
+     "mascara": "255.254.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 79,
+  "tipo": "subredes",
+  "entrada": [
+   "40.0.0.0",
+   250
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "40.0.0.0",
+     "primera": "40.0.0.1",
+     "ultima": "40.0.255.254",
+     "broadcast": "40.0.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "40.1.0.0",
+     "primera": "40.1.0.1",
+     "ultima": "40.1.255.254",
+     "broadcast": "40.1.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "40.2.0.0",
+     "primera": "40.2.0.1",
+     "ultima": "40.2.255.254",
+     "broadcast": "40.2.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "40.3.0.0",
+     "primera": "40.3.0.1",
+     "ultima": "40.3.255.254",
+     "broadcast": "40.3.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "40.4.0.0",
+     "primera": "40.4.0.1",
+     "ultima": "40.4.255.254",
+     "broadcast": "40.4.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 255,
+     "indice": 254,
+     "red": "40.254.0.0",
+     "primera": "40.254.0.1",
+     "ultima": "40.254.255.254",
+     "broadcast": "40.254.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 256,
+     "indice": 255,
+     "red": "40.255.0.0",
+     "primera": "40.255.0.1",
+     "ultima": "40.255.255.254",
+     "broadcast": "40.255.255.255",
+     "mascara": "255.255.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 80,
+  "tipo": "subredes",
+  "entrada": [
+   "50.0.0.0",
+   500
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "50.0.0.0",
+     "primera": "50.0.0.1",
+     "ultima": "50.0.127.254",
+     "broadcast": "50.0.127.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "50.0.128.0",
+     "primera": "50.0.128.1",
+     "ultima": "50.0.255.254",
+     "broadcast": "50.0.255.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "50.1.0.0",
+     "primera": "50.1.0.1",
+     "ultima": "50.1.127.254",
+     "broadcast": "50.1.127.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "50.1.128.0",
+     "primera": "50.1.128.1",
+     "ultima": "50.1.255.254",
+     "broadcast": "50.1.255.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "50.2.0.0",
+     "primera": "50.2.0.1",
+     "ultima": "50.2.127.254",
+     "broadcast": "50.2.127.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 511,
+     "indice": 510,
+     "red": "50.255.0.0",
+     "primera": "50.255.0.1",
+     "ultima": "50.255.127.254",
+     "broadcast": "50.255.127.255",
+     "mascara": "255.255.128.0"
+    },
+    {
+     "ordinal": 512,
+     "indice": 511,
+     "red": "50.255.128.0",
+     "primera": "50.255.128.1",
+     "ultima": "50.255.255.254",
+     "broadcast": "50.255.255.255",
+     "mascara": "255.255.128.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 81,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.10.0",
+   14
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.10.0",
+     "primera": "192.168.10.1",
+     "ultima": "192.168.10.14",
+     "broadcast": "192.168.10.15",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.10.16",
+     "primera": "192.168.10.17",
+     "ultima": "192.168.10.30",
+     "broadcast": "192.168.10.31",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.10.32",
+     "primera": "192.168.10.33",
+     "ultima": "192.168.10.46",
+     "broadcast": "192.168.10.47",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.10.48",
+     "primera": "192.168.10.49",
+     "ultima": "192.168.10.62",
+     "broadcast": "192.168.10.63",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.10.64",
+     "primera": "192.168.10.65",
+     "ultima": "192.168.10.78",
+     "broadcast": "192.168.10.79",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "192.168.10.224",
+     "primera": "192.168.10.225",
+     "ultima": "192.168.10.238",
+     "broadcast": "192.168.10.239",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "192.168.10.240",
+     "primera": "192.168.10.241",
+     "ultima": "192.168.10.254",
+     "broadcast": "192.168.10.255",
+     "mascara": "255.255.255.240"
+    }
+   ]
+  }
+ },
+ {
+  "n": 82,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.20.0",
+   25
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.20.0",
+     "primera": "192.168.20.1",
+     "ultima": "192.168.20.30",
+     "broadcast": "192.168.20.31",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.20.32",
+     "primera": "192.168.20.33",
+     "ultima": "192.168.20.62",
+     "broadcast": "192.168.20.63",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.20.64",
+     "primera": "192.168.20.65",
+     "ultima": "192.168.20.94",
+     "broadcast": "192.168.20.95",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.20.96",
+     "primera": "192.168.20.97",
+     "ultima": "192.168.20.126",
+     "broadcast": "192.168.20.127",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.20.128",
+     "primera": "192.168.20.129",
+     "ultima": "192.168.20.158",
+     "broadcast": "192.168.20.159",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "192.168.20.192",
+     "primera": "192.168.20.193",
+     "ultima": "192.168.20.222",
+     "broadcast": "192.168.20.223",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "192.168.20.224",
+     "primera": "192.168.20.225",
+     "ultima": "192.168.20.254",
+     "broadcast": "192.168.20.255",
+     "mascara": "255.255.255.224"
+    }
+   ]
+  }
+ },
+ {
+  "n": 83,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.30.0",
+   50
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.30.0",
+     "primera": "192.168.30.1",
+     "ultima": "192.168.30.62",
+     "broadcast": "192.168.30.63",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.30.64",
+     "primera": "192.168.30.65",
+     "ultima": "192.168.30.126",
+     "broadcast": "192.168.30.127",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.30.128",
+     "primera": "192.168.30.129",
+     "ultima": "192.168.30.190",
+     "broadcast": "192.168.30.191",
+     "mascara": "255.255.255.192"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.30.192",
+     "primera": "192.168.30.193",
+     "ultima": "192.168.30.254",
+     "broadcast": "192.168.30.255",
+     "mascara": "255.255.255.192"
+    }
+   ]
+  }
+ },
+ {
+  "n": 84,
+  "tipo": "hosts",
+  "entrada": [
+   "200.50.100.0",
+   100
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "200.50.100.0",
+     "primera": "200.50.100.1",
+     "ultima": "200.50.100.126",
+     "broadcast": "200.50.100.127",
+     "mascara": "255.255.255.128"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "200.50.100.128",
+     "primera": "200.50.100.129",
+     "ultima": "200.50.100.254",
+     "broadcast": "200.50.100.255",
+     "mascara": "255.255.255.128"
+    }
+   ]
+  }
+ },
+ {
+  "n": 85,
+  "tipo": "hosts",
+  "entrada": [
+   "172.16.0.0",
+   200
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.16.0.0",
+     "primera": "172.16.0.1",
+     "ultima": "172.16.0.254",
+     "broadcast": "172.16.0.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.16.1.0",
+     "primera": "172.16.1.1",
+     "ultima": "172.16.1.254",
+     "broadcast": "172.16.1.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.16.2.0",
+     "primera": "172.16.2.1",
+     "ultima": "172.16.2.254",
+     "broadcast": "172.16.2.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.16.3.0",
+     "primera": "172.16.3.1",
+     "ultima": "172.16.3.254",
+     "broadcast": "172.16.3.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.16.4.0",
+     "primera": "172.16.4.1",
+     "ultima": "172.16.4.254",
+     "broadcast": "172.16.4.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 255,
+     "indice": 254,
+     "red": "172.16.254.0",
+     "primera": "172.16.254.1",
+     "ultima": "172.16.254.254",
+     "broadcast": "172.16.254.255",
+     "mascara": "255.255.255.0"
+    },
+    {
+     "ordinal": 256,
+     "indice": 255,
+     "red": "172.16.255.0",
+     "primera": "172.16.255.1",
+     "ultima": "172.16.255.254",
+     "broadcast": "172.16.255.255",
+     "mascara": "255.255.255.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 86,
+  "tipo": "hosts",
+  "entrada": [
+   "172.20.0.0",
+   500
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.20.0.0",
+     "primera": "172.20.0.1",
+     "ultima": "172.20.1.254",
+     "broadcast": "172.20.1.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.20.2.0",
+     "primera": "172.20.2.1",
+     "ultima": "172.20.3.254",
+     "broadcast": "172.20.3.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.20.4.0",
+     "primera": "172.20.4.1",
+     "ultima": "172.20.5.254",
+     "broadcast": "172.20.5.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.20.6.0",
+     "primera": "172.20.6.1",
+     "ultima": "172.20.7.254",
+     "broadcast": "172.20.7.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.20.8.0",
+     "primera": "172.20.8.1",
+     "ultima": "172.20.9.254",
+     "broadcast": "172.20.9.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 127,
+     "indice": 126,
+     "red": "172.20.252.0",
+     "primera": "172.20.252.1",
+     "ultima": "172.20.253.254",
+     "broadcast": "172.20.253.255",
+     "mascara": "255.255.254.0"
+    },
+    {
+     "ordinal": 128,
+     "indice": 127,
+     "red": "172.20.254.0",
+     "primera": "172.20.254.1",
+     "ultima": "172.20.255.254",
+     "broadcast": "172.20.255.255",
+     "mascara": "255.255.254.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 87,
+  "tipo": "hosts",
+  "entrada": [
+   "150.100.0.0",
+   1000
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "150.100.0.0",
+     "primera": "150.100.0.1",
+     "ultima": "150.100.3.254",
+     "broadcast": "150.100.3.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "150.100.4.0",
+     "primera": "150.100.4.1",
+     "ultima": "150.100.7.254",
+     "broadcast": "150.100.7.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "150.100.8.0",
+     "primera": "150.100.8.1",
+     "ultima": "150.100.11.254",
+     "broadcast": "150.100.11.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "150.100.12.0",
+     "primera": "150.100.12.1",
+     "ultima": "150.100.15.254",
+     "broadcast": "150.100.15.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "150.100.16.0",
+     "primera": "150.100.16.1",
+     "ultima": "150.100.19.254",
+     "broadcast": "150.100.19.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 63,
+     "indice": 62,
+     "red": "150.100.248.0",
+     "primera": "150.100.248.1",
+     "ultima": "150.100.251.254",
+     "broadcast": "150.100.251.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 64,
+     "indice": 63,
+     "red": "150.100.252.0",
+     "primera": "150.100.252.1",
+     "ultima": "150.100.255.254",
+     "broadcast": "150.100.255.255",
+     "mascara": "255.255.252.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 88,
+  "tipo": "hosts",
+  "entrada": [
+   "10.0.0.0",
+   2000
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "10.0.0.0",
+     "primera": "10.0.0.1",
+     "ultima": "10.0.7.254",
+     "broadcast": "10.0.7.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "10.0.8.0",
+     "primera": "10.0.8.1",
+     "ultima": "10.0.15.254",
+     "broadcast": "10.0.15.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "10.0.16.0",
+     "primera": "10.0.16.1",
+     "ultima": "10.0.23.254",
+     "broadcast": "10.0.23.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "10.0.24.0",
+     "primera": "10.0.24.1",
+     "ultima": "10.0.31.254",
+     "broadcast": "10.0.31.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "10.0.32.0",
+     "primera": "10.0.32.1",
+     "ultima": "10.0.39.254",
+     "broadcast": "10.0.39.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 8191,
+     "indice": 8190,
+     "red": "10.255.240.0",
+     "primera": "10.255.240.1",
+     "ultima": "10.255.247.254",
+     "broadcast": "10.255.247.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 8192,
+     "indice": 8191,
+     "red": "10.255.248.0",
+     "primera": "10.255.248.1",
+     "ultima": "10.255.255.254",
+     "broadcast": "10.255.255.255",
+     "mascara": "255.255.248.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 89,
+  "tipo": "hosts",
+  "entrada": [
+   "20.0.0.0",
+   5000
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "20.0.0.0",
+     "primera": "20.0.0.1",
+     "ultima": "20.0.31.254",
+     "broadcast": "20.0.31.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "20.0.32.0",
+     "primera": "20.0.32.1",
+     "ultima": "20.0.63.254",
+     "broadcast": "20.0.63.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "20.0.64.0",
+     "primera": "20.0.64.1",
+     "ultima": "20.0.95.254",
+     "broadcast": "20.0.95.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "20.0.96.0",
+     "primera": "20.0.96.1",
+     "ultima": "20.0.127.254",
+     "broadcast": "20.0.127.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "20.0.128.0",
+     "primera": "20.0.128.1",
+     "ultima": "20.0.159.254",
+     "broadcast": "20.0.159.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 2047,
+     "indice": 2046,
+     "red": "20.255.192.0",
+     "primera": "20.255.192.1",
+     "ultima": "20.255.223.254",
+     "broadcast": "20.255.223.255",
+     "mascara": "255.255.224.0"
+    },
+    {
+     "ordinal": 2048,
+     "indice": 2047,
+     "red": "20.255.224.0",
+     "primera": "20.255.224.1",
+     "ultima": "20.255.255.254",
+     "broadcast": "20.255.255.255",
+     "mascara": "255.255.224.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 90,
+  "tipo": "hosts",
+  "entrada": [
+   "30.0.0.0",
+   10000
+  ],
+  "esperado": {
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "30.0.0.0",
+     "primera": "30.0.0.1",
+     "ultima": "30.0.63.254",
+     "broadcast": "30.0.63.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "30.0.64.0",
+     "primera": "30.0.64.1",
+     "ultima": "30.0.127.254",
+     "broadcast": "30.0.127.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "30.0.128.0",
+     "primera": "30.0.128.1",
+     "ultima": "30.0.191.254",
+     "broadcast": "30.0.191.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "30.0.192.0",
+     "primera": "30.0.192.1",
+     "ultima": "30.0.255.254",
+     "broadcast": "30.0.255.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "30.1.0.0",
+     "primera": "30.1.0.1",
+     "ultima": "30.1.63.254",
+     "broadcast": "30.1.63.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 1023,
+     "indice": 1022,
+     "red": "30.255.128.0",
+     "primera": "30.255.128.1",
+     "ultima": "30.255.191.254",
+     "broadcast": "30.255.191.255",
+     "mascara": "255.255.192.0"
+    },
+    {
+     "ordinal": 1024,
+     "indice": 1023,
+     "red": "30.255.192.0",
+     "primera": "30.255.192.1",
+     "ultima": "30.255.255.254",
+     "broadcast": "30.255.255.255",
+     "mascara": "255.255.192.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 91,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.10.0",
+   6,
+   25
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.10.0",
+     "primera": "192.168.10.1",
+     "ultima": "192.168.10.30",
+     "broadcast": "192.168.10.31",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.10.32",
+     "primera": "192.168.10.33",
+     "ultima": "192.168.10.62",
+     "broadcast": "192.168.10.63",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.10.64",
+     "primera": "192.168.10.65",
+     "ultima": "192.168.10.94",
+     "broadcast": "192.168.10.95",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.10.96",
+     "primera": "192.168.10.97",
+     "ultima": "192.168.10.126",
+     "broadcast": "192.168.10.127",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.10.128",
+     "primera": "192.168.10.129",
+     "ultima": "192.168.10.158",
+     "broadcast": "192.168.10.159",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "192.168.10.160",
+     "primera": "192.168.10.161",
+     "ultima": "192.168.10.190",
+     "broadcast": "192.168.10.191",
+     "mascara": "255.255.255.224"
+    }
+   ]
+  }
+ },
+ {
+  "n": 92,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.20.0",
+   8,
+   30
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.20.0",
+     "primera": "192.168.20.1",
+     "ultima": "192.168.20.30",
+     "broadcast": "192.168.20.31",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.20.32",
+     "primera": "192.168.20.33",
+     "ultima": "192.168.20.62",
+     "broadcast": "192.168.20.63",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.20.64",
+     "primera": "192.168.20.65",
+     "ultima": "192.168.20.94",
+     "broadcast": "192.168.20.95",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.20.96",
+     "primera": "192.168.20.97",
+     "ultima": "192.168.20.126",
+     "broadcast": "192.168.20.127",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.20.128",
+     "primera": "192.168.20.129",
+     "ultima": "192.168.20.158",
+     "broadcast": "192.168.20.159",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "192.168.20.160",
+     "primera": "192.168.20.161",
+     "ultima": "192.168.20.190",
+     "broadcast": "192.168.20.191",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "192.168.20.192",
+     "primera": "192.168.20.193",
+     "ultima": "192.168.20.222",
+     "broadcast": "192.168.20.223",
+     "mascara": "255.255.255.224"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "192.168.20.224",
+     "primera": "192.168.20.225",
+     "ultima": "192.168.20.254",
+     "broadcast": "192.168.20.255",
+     "mascara": "255.255.255.224"
+    }
+   ]
+  }
+ },
+ {
+  "n": 93,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.30.0",
+   12,
+   14
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "192.168.30.0",
+     "primera": "192.168.30.1",
+     "ultima": "192.168.30.14",
+     "broadcast": "192.168.30.15",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "192.168.30.16",
+     "primera": "192.168.30.17",
+     "ultima": "192.168.30.30",
+     "broadcast": "192.168.30.31",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "192.168.30.32",
+     "primera": "192.168.30.33",
+     "ultima": "192.168.30.46",
+     "broadcast": "192.168.30.47",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "192.168.30.48",
+     "primera": "192.168.30.49",
+     "ultima": "192.168.30.62",
+     "broadcast": "192.168.30.63",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "192.168.30.64",
+     "primera": "192.168.30.65",
+     "ultima": "192.168.30.78",
+     "broadcast": "192.168.30.79",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "192.168.30.80",
+     "primera": "192.168.30.81",
+     "ultima": "192.168.30.94",
+     "broadcast": "192.168.30.95",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "192.168.30.96",
+     "primera": "192.168.30.97",
+     "ultima": "192.168.30.110",
+     "broadcast": "192.168.30.111",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "192.168.30.112",
+     "primera": "192.168.30.113",
+     "ultima": "192.168.30.126",
+     "broadcast": "192.168.30.127",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "192.168.30.128",
+     "primera": "192.168.30.129",
+     "ultima": "192.168.30.142",
+     "broadcast": "192.168.30.143",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "192.168.30.144",
+     "primera": "192.168.30.145",
+     "ultima": "192.168.30.158",
+     "broadcast": "192.168.30.159",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "192.168.30.160",
+     "primera": "192.168.30.161",
+     "ultima": "192.168.30.174",
+     "broadcast": "192.168.30.175",
+     "mascara": "255.255.255.240"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "192.168.30.176",
+     "primera": "192.168.30.177",
+     "ultima": "192.168.30.190",
+     "broadcast": "192.168.30.191",
+     "mascara": "255.255.255.240"
+    }
+   ]
+  }
+ },
+ {
+  "n": 94,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.40.0",
+   10,
+   25
+  ],
+  "esperado": {
+   "viable": false,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.16.0.0",
+     "primera": "172.16.0.1",
+     "ultima": "172.16.15.254",
+     "broadcast": "172.16.15.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.16.16.0",
+     "primera": "172.16.16.1",
+     "ultima": "172.16.31.254",
+     "broadcast": "172.16.31.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.16.32.0",
+     "primera": "172.16.32.1",
+     "ultima": "172.16.47.254",
+     "broadcast": "172.16.47.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.16.48.0",
+     "primera": "172.16.48.1",
+     "ultima": "172.16.63.254",
+     "broadcast": "172.16.63.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.16.64.0",
+     "primera": "172.16.64.1",
+     "ultima": "172.16.79.254",
+     "broadcast": "172.16.79.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "172.16.80.0",
+     "primera": "172.16.80.1",
+     "ultima": "172.16.95.254",
+     "broadcast": "172.16.95.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "172.16.96.0",
+     "primera": "172.16.96.1",
+     "ultima": "172.16.111.254",
+     "broadcast": "172.16.111.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "172.16.112.0",
+     "primera": "172.16.112.1",
+     "ultima": "172.16.127.254",
+     "broadcast": "172.16.127.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "172.16.128.0",
+     "primera": "172.16.128.1",
+     "ultima": "172.16.143.254",
+     "broadcast": "172.16.143.255",
+     "mascara": "255.255.240.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "172.16.144.0",
+     "primera": "172.16.144.1",
+     "ultima": "172.16.159.254",
+     "broadcast": "172.16.159.255",
+     "mascara": "255.255.240.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 95,
+  "tipo": "combinado",
+  "entrada": [
+   "200.50.100.0",
+   20,
+   6
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "200.50.100.0",
+     "primera": "200.50.100.1",
+     "ultima": "200.50.100.6",
+     "broadcast": "200.50.100.7",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "200.50.100.8",
+     "primera": "200.50.100.9",
+     "ultima": "200.50.100.14",
+     "broadcast": "200.50.100.15",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "200.50.100.16",
+     "primera": "200.50.100.17",
+     "ultima": "200.50.100.22",
+     "broadcast": "200.50.100.23",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "200.50.100.24",
+     "primera": "200.50.100.25",
+     "ultima": "200.50.100.30",
+     "broadcast": "200.50.100.31",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "200.50.100.32",
+     "primera": "200.50.100.33",
+     "ultima": "200.50.100.38",
+     "broadcast": "200.50.100.39",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "200.50.100.40",
+     "primera": "200.50.100.41",
+     "ultima": "200.50.100.46",
+     "broadcast": "200.50.100.47",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "200.50.100.48",
+     "primera": "200.50.100.49",
+     "ultima": "200.50.100.54",
+     "broadcast": "200.50.100.55",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "200.50.100.56",
+     "primera": "200.50.100.57",
+     "ultima": "200.50.100.62",
+     "broadcast": "200.50.100.63",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "200.50.100.64",
+     "primera": "200.50.100.65",
+     "ultima": "200.50.100.70",
+     "broadcast": "200.50.100.71",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "200.50.100.72",
+     "primera": "200.50.100.73",
+     "ultima": "200.50.100.78",
+     "broadcast": "200.50.100.79",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "200.50.100.80",
+     "primera": "200.50.100.81",
+     "ultima": "200.50.100.86",
+     "broadcast": "200.50.100.87",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "200.50.100.88",
+     "primera": "200.50.100.89",
+     "ultima": "200.50.100.94",
+     "broadcast": "200.50.100.95",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "200.50.100.96",
+     "primera": "200.50.100.97",
+     "ultima": "200.50.100.102",
+     "broadcast": "200.50.100.103",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "200.50.100.104",
+     "primera": "200.50.100.105",
+     "ultima": "200.50.100.110",
+     "broadcast": "200.50.100.111",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "200.50.100.112",
+     "primera": "200.50.100.113",
+     "ultima": "200.50.100.118",
+     "broadcast": "200.50.100.119",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "200.50.100.120",
+     "primera": "200.50.100.121",
+     "ultima": "200.50.100.126",
+     "broadcast": "200.50.100.127",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "200.50.100.128",
+     "primera": "200.50.100.129",
+     "ultima": "200.50.100.134",
+     "broadcast": "200.50.100.135",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "200.50.100.136",
+     "primera": "200.50.100.137",
+     "ultima": "200.50.100.142",
+     "broadcast": "200.50.100.143",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "200.50.100.144",
+     "primera": "200.50.100.145",
+     "ultima": "200.50.100.150",
+     "broadcast": "200.50.100.151",
+     "mascara": "255.255.255.248"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "200.50.100.152",
+     "primera": "200.50.100.153",
+     "ultima": "200.50.100.158",
+     "broadcast": "200.50.100.159",
+     "mascara": "255.255.255.248"
+    }
+   ]
+  }
+ },
+ {
+  "n": 96,
+  "tipo": "combinado",
+  "entrada": [
+   "172.16.0.0",
+   25,
+   1000
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "172.16.0.0",
+     "primera": "172.16.0.1",
+     "ultima": "172.16.7.254",
+     "broadcast": "172.16.7.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "172.16.8.0",
+     "primera": "172.16.8.1",
+     "ultima": "172.16.15.254",
+     "broadcast": "172.16.15.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "172.16.16.0",
+     "primera": "172.16.16.1",
+     "ultima": "172.16.23.254",
+     "broadcast": "172.16.23.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "172.16.24.0",
+     "primera": "172.16.24.1",
+     "ultima": "172.16.31.254",
+     "broadcast": "172.16.31.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "172.16.32.0",
+     "primera": "172.16.32.1",
+     "ultima": "172.16.39.254",
+     "broadcast": "172.16.39.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "172.16.40.0",
+     "primera": "172.16.40.1",
+     "ultima": "172.16.47.254",
+     "broadcast": "172.16.47.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "172.16.48.0",
+     "primera": "172.16.48.1",
+     "ultima": "172.16.55.254",
+     "broadcast": "172.16.55.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "172.16.56.0",
+     "primera": "172.16.56.1",
+     "ultima": "172.16.63.254",
+     "broadcast": "172.16.63.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "172.16.64.0",
+     "primera": "172.16.64.1",
+     "ultima": "172.16.71.254",
+     "broadcast": "172.16.71.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "172.16.72.0",
+     "primera": "172.16.72.1",
+     "ultima": "172.16.79.254",
+     "broadcast": "172.16.79.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "172.16.80.0",
+     "primera": "172.16.80.1",
+     "ultima": "172.16.87.254",
+     "broadcast": "172.16.87.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "172.16.88.0",
+     "primera": "172.16.88.1",
+     "ultima": "172.16.95.254",
+     "broadcast": "172.16.95.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "172.16.96.0",
+     "primera": "172.16.96.1",
+     "ultima": "172.16.103.254",
+     "broadcast": "172.16.103.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "172.16.104.0",
+     "primera": "172.16.104.1",
+     "ultima": "172.16.111.254",
+     "broadcast": "172.16.111.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "172.16.112.0",
+     "primera": "172.16.112.1",
+     "ultima": "172.16.119.254",
+     "broadcast": "172.16.119.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "172.16.120.0",
+     "primera": "172.16.120.1",
+     "ultima": "172.16.127.254",
+     "broadcast": "172.16.127.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "172.16.128.0",
+     "primera": "172.16.128.1",
+     "ultima": "172.16.135.254",
+     "broadcast": "172.16.135.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "172.16.136.0",
+     "primera": "172.16.136.1",
+     "ultima": "172.16.143.254",
+     "broadcast": "172.16.143.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "172.16.144.0",
+     "primera": "172.16.144.1",
+     "ultima": "172.16.151.254",
+     "broadcast": "172.16.151.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "172.16.152.0",
+     "primera": "172.16.152.1",
+     "ultima": "172.16.159.254",
+     "broadcast": "172.16.159.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 21,
+     "indice": 20,
+     "red": "172.16.160.0",
+     "primera": "172.16.160.1",
+     "ultima": "172.16.167.254",
+     "broadcast": "172.16.167.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 22,
+     "indice": 21,
+     "red": "172.16.168.0",
+     "primera": "172.16.168.1",
+     "ultima": "172.16.175.254",
+     "broadcast": "172.16.175.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 23,
+     "indice": 22,
+     "red": "172.16.176.0",
+     "primera": "172.16.176.1",
+     "ultima": "172.16.183.254",
+     "broadcast": "172.16.183.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 24,
+     "indice": 23,
+     "red": "172.16.184.0",
+     "primera": "172.16.184.1",
+     "ultima": "172.16.191.254",
+     "broadcast": "172.16.191.255",
+     "mascara": "255.255.248.0"
+    },
+    {
+     "ordinal": 25,
+     "indice": 24,
+     "red": "172.16.192.0",
+     "primera": "172.16.192.1",
+     "ultima": "172.16.199.254",
+     "broadcast": "172.16.199.255",
+     "mascara": "255.255.248.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 97,
+  "tipo": "combinado",
+  "entrada": [
+   "150.100.0.0",
+   40,
+   500
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "150.100.0.0",
+     "primera": "150.100.0.1",
+     "ultima": "150.100.3.254",
+     "broadcast": "150.100.3.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "150.100.4.0",
+     "primera": "150.100.4.1",
+     "ultima": "150.100.7.254",
+     "broadcast": "150.100.7.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "150.100.8.0",
+     "primera": "150.100.8.1",
+     "ultima": "150.100.11.254",
+     "broadcast": "150.100.11.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "150.100.12.0",
+     "primera": "150.100.12.1",
+     "ultima": "150.100.15.254",
+     "broadcast": "150.100.15.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "150.100.16.0",
+     "primera": "150.100.16.1",
+     "ultima": "150.100.19.254",
+     "broadcast": "150.100.19.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "150.100.20.0",
+     "primera": "150.100.20.1",
+     "ultima": "150.100.23.254",
+     "broadcast": "150.100.23.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "150.100.24.0",
+     "primera": "150.100.24.1",
+     "ultima": "150.100.27.254",
+     "broadcast": "150.100.27.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "150.100.28.0",
+     "primera": "150.100.28.1",
+     "ultima": "150.100.31.254",
+     "broadcast": "150.100.31.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "150.100.32.0",
+     "primera": "150.100.32.1",
+     "ultima": "150.100.35.254",
+     "broadcast": "150.100.35.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "150.100.36.0",
+     "primera": "150.100.36.1",
+     "ultima": "150.100.39.254",
+     "broadcast": "150.100.39.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "150.100.40.0",
+     "primera": "150.100.40.1",
+     "ultima": "150.100.43.254",
+     "broadcast": "150.100.43.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "150.100.44.0",
+     "primera": "150.100.44.1",
+     "ultima": "150.100.47.254",
+     "broadcast": "150.100.47.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "150.100.48.0",
+     "primera": "150.100.48.1",
+     "ultima": "150.100.51.254",
+     "broadcast": "150.100.51.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "150.100.52.0",
+     "primera": "150.100.52.1",
+     "ultima": "150.100.55.254",
+     "broadcast": "150.100.55.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "150.100.56.0",
+     "primera": "150.100.56.1",
+     "ultima": "150.100.59.254",
+     "broadcast": "150.100.59.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "150.100.60.0",
+     "primera": "150.100.60.1",
+     "ultima": "150.100.63.254",
+     "broadcast": "150.100.63.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "150.100.64.0",
+     "primera": "150.100.64.1",
+     "ultima": "150.100.67.254",
+     "broadcast": "150.100.67.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "150.100.68.0",
+     "primera": "150.100.68.1",
+     "ultima": "150.100.71.254",
+     "broadcast": "150.100.71.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "150.100.72.0",
+     "primera": "150.100.72.1",
+     "ultima": "150.100.75.254",
+     "broadcast": "150.100.75.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "150.100.76.0",
+     "primera": "150.100.76.1",
+     "ultima": "150.100.79.254",
+     "broadcast": "150.100.79.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 21,
+     "indice": 20,
+     "red": "150.100.80.0",
+     "primera": "150.100.80.1",
+     "ultima": "150.100.83.254",
+     "broadcast": "150.100.83.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 22,
+     "indice": 21,
+     "red": "150.100.84.0",
+     "primera": "150.100.84.1",
+     "ultima": "150.100.87.254",
+     "broadcast": "150.100.87.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 23,
+     "indice": 22,
+     "red": "150.100.88.0",
+     "primera": "150.100.88.1",
+     "ultima": "150.100.91.254",
+     "broadcast": "150.100.91.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 24,
+     "indice": 23,
+     "red": "150.100.92.0",
+     "primera": "150.100.92.1",
+     "ultima": "150.100.95.254",
+     "broadcast": "150.100.95.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 25,
+     "indice": 24,
+     "red": "150.100.96.0",
+     "primera": "150.100.96.1",
+     "ultima": "150.100.99.254",
+     "broadcast": "150.100.99.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 26,
+     "indice": 25,
+     "red": "150.100.100.0",
+     "primera": "150.100.100.1",
+     "ultima": "150.100.103.254",
+     "broadcast": "150.100.103.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 27,
+     "indice": 26,
+     "red": "150.100.104.0",
+     "primera": "150.100.104.1",
+     "ultima": "150.100.107.254",
+     "broadcast": "150.100.107.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 28,
+     "indice": 27,
+     "red": "150.100.108.0",
+     "primera": "150.100.108.1",
+     "ultima": "150.100.111.254",
+     "broadcast": "150.100.111.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 29,
+     "indice": 28,
+     "red": "150.100.112.0",
+     "primera": "150.100.112.1",
+     "ultima": "150.100.115.254",
+     "broadcast": "150.100.115.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 30,
+     "indice": 29,
+     "red": "150.100.116.0",
+     "primera": "150.100.116.1",
+     "ultima": "150.100.119.254",
+     "broadcast": "150.100.119.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "150.100.120.0",
+     "primera": "150.100.120.1",
+     "ultima": "150.100.123.254",
+     "broadcast": "150.100.123.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "150.100.124.0",
+     "primera": "150.100.124.1",
+     "ultima": "150.100.127.254",
+     "broadcast": "150.100.127.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 33,
+     "indice": 32,
+     "red": "150.100.128.0",
+     "primera": "150.100.128.1",
+     "ultima": "150.100.131.254",
+     "broadcast": "150.100.131.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 34,
+     "indice": 33,
+     "red": "150.100.132.0",
+     "primera": "150.100.132.1",
+     "ultima": "150.100.135.254",
+     "broadcast": "150.100.135.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 35,
+     "indice": 34,
+     "red": "150.100.136.0",
+     "primera": "150.100.136.1",
+     "ultima": "150.100.139.254",
+     "broadcast": "150.100.139.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 36,
+     "indice": 35,
+     "red": "150.100.140.0",
+     "primera": "150.100.140.1",
+     "ultima": "150.100.143.254",
+     "broadcast": "150.100.143.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 37,
+     "indice": 36,
+     "red": "150.100.144.0",
+     "primera": "150.100.144.1",
+     "ultima": "150.100.147.254",
+     "broadcast": "150.100.147.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 38,
+     "indice": 37,
+     "red": "150.100.148.0",
+     "primera": "150.100.148.1",
+     "ultima": "150.100.151.254",
+     "broadcast": "150.100.151.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 39,
+     "indice": 38,
+     "red": "150.100.152.0",
+     "primera": "150.100.152.1",
+     "ultima": "150.100.155.254",
+     "broadcast": "150.100.155.255",
+     "mascara": "255.255.252.0"
+    },
+    {
+     "ordinal": 40,
+     "indice": 39,
+     "red": "150.100.156.0",
+     "primera": "150.100.156.1",
+     "ultima": "150.100.159.254",
+     "broadcast": "150.100.159.255",
+     "mascara": "255.255.252.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 98,
+  "tipo": "combinado",
+  "entrada": [
+   "10.0.0.0",
+   100,
+   10000
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "10.0.0.0",
+     "primera": "10.0.0.1",
+     "ultima": "10.1.255.254",
+     "broadcast": "10.1.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "10.2.0.0",
+     "primera": "10.2.0.1",
+     "ultima": "10.3.255.254",
+     "broadcast": "10.3.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "10.4.0.0",
+     "primera": "10.4.0.1",
+     "ultima": "10.5.255.254",
+     "broadcast": "10.5.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "10.6.0.0",
+     "primera": "10.6.0.1",
+     "ultima": "10.7.255.254",
+     "broadcast": "10.7.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "10.8.0.0",
+     "primera": "10.8.0.1",
+     "ultima": "10.9.255.254",
+     "broadcast": "10.9.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "10.10.0.0",
+     "primera": "10.10.0.1",
+     "ultima": "10.11.255.254",
+     "broadcast": "10.11.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "10.12.0.0",
+     "primera": "10.12.0.1",
+     "ultima": "10.13.255.254",
+     "broadcast": "10.13.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "10.14.0.0",
+     "primera": "10.14.0.1",
+     "ultima": "10.15.255.254",
+     "broadcast": "10.15.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "10.16.0.0",
+     "primera": "10.16.0.1",
+     "ultima": "10.17.255.254",
+     "broadcast": "10.17.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "10.18.0.0",
+     "primera": "10.18.0.1",
+     "ultima": "10.19.255.254",
+     "broadcast": "10.19.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "10.20.0.0",
+     "primera": "10.20.0.1",
+     "ultima": "10.21.255.254",
+     "broadcast": "10.21.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "10.22.0.0",
+     "primera": "10.22.0.1",
+     "ultima": "10.23.255.254",
+     "broadcast": "10.23.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "10.24.0.0",
+     "primera": "10.24.0.1",
+     "ultima": "10.25.255.254",
+     "broadcast": "10.25.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "10.26.0.0",
+     "primera": "10.26.0.1",
+     "ultima": "10.27.255.254",
+     "broadcast": "10.27.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "10.28.0.0",
+     "primera": "10.28.0.1",
+     "ultima": "10.29.255.254",
+     "broadcast": "10.29.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "10.30.0.0",
+     "primera": "10.30.0.1",
+     "ultima": "10.31.255.254",
+     "broadcast": "10.31.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "10.32.0.0",
+     "primera": "10.32.0.1",
+     "ultima": "10.33.255.254",
+     "broadcast": "10.33.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "10.34.0.0",
+     "primera": "10.34.0.1",
+     "ultima": "10.35.255.254",
+     "broadcast": "10.35.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "10.36.0.0",
+     "primera": "10.36.0.1",
+     "ultima": "10.37.255.254",
+     "broadcast": "10.37.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "10.38.0.0",
+     "primera": "10.38.0.1",
+     "ultima": "10.39.255.254",
+     "broadcast": "10.39.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 21,
+     "indice": 20,
+     "red": "10.40.0.0",
+     "primera": "10.40.0.1",
+     "ultima": "10.41.255.254",
+     "broadcast": "10.41.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 22,
+     "indice": 21,
+     "red": "10.42.0.0",
+     "primera": "10.42.0.1",
+     "ultima": "10.43.255.254",
+     "broadcast": "10.43.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 23,
+     "indice": 22,
+     "red": "10.44.0.0",
+     "primera": "10.44.0.1",
+     "ultima": "10.45.255.254",
+     "broadcast": "10.45.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 24,
+     "indice": 23,
+     "red": "10.46.0.0",
+     "primera": "10.46.0.1",
+     "ultima": "10.47.255.254",
+     "broadcast": "10.47.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 25,
+     "indice": 24,
+     "red": "10.48.0.0",
+     "primera": "10.48.0.1",
+     "ultima": "10.49.255.254",
+     "broadcast": "10.49.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 26,
+     "indice": 25,
+     "red": "10.50.0.0",
+     "primera": "10.50.0.1",
+     "ultima": "10.51.255.254",
+     "broadcast": "10.51.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 27,
+     "indice": 26,
+     "red": "10.52.0.0",
+     "primera": "10.52.0.1",
+     "ultima": "10.53.255.254",
+     "broadcast": "10.53.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 28,
+     "indice": 27,
+     "red": "10.54.0.0",
+     "primera": "10.54.0.1",
+     "ultima": "10.55.255.254",
+     "broadcast": "10.55.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 29,
+     "indice": 28,
+     "red": "10.56.0.0",
+     "primera": "10.56.0.1",
+     "ultima": "10.57.255.254",
+     "broadcast": "10.57.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 30,
+     "indice": 29,
+     "red": "10.58.0.0",
+     "primera": "10.58.0.1",
+     "ultima": "10.59.255.254",
+     "broadcast": "10.59.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "10.60.0.0",
+     "primera": "10.60.0.1",
+     "ultima": "10.61.255.254",
+     "broadcast": "10.61.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "10.62.0.0",
+     "primera": "10.62.0.1",
+     "ultima": "10.63.255.254",
+     "broadcast": "10.63.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 33,
+     "indice": 32,
+     "red": "10.64.0.0",
+     "primera": "10.64.0.1",
+     "ultima": "10.65.255.254",
+     "broadcast": "10.65.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 34,
+     "indice": 33,
+     "red": "10.66.0.0",
+     "primera": "10.66.0.1",
+     "ultima": "10.67.255.254",
+     "broadcast": "10.67.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 35,
+     "indice": 34,
+     "red": "10.68.0.0",
+     "primera": "10.68.0.1",
+     "ultima": "10.69.255.254",
+     "broadcast": "10.69.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 36,
+     "indice": 35,
+     "red": "10.70.0.0",
+     "primera": "10.70.0.1",
+     "ultima": "10.71.255.254",
+     "broadcast": "10.71.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 37,
+     "indice": 36,
+     "red": "10.72.0.0",
+     "primera": "10.72.0.1",
+     "ultima": "10.73.255.254",
+     "broadcast": "10.73.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 38,
+     "indice": 37,
+     "red": "10.74.0.0",
+     "primera": "10.74.0.1",
+     "ultima": "10.75.255.254",
+     "broadcast": "10.75.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 39,
+     "indice": 38,
+     "red": "10.76.0.0",
+     "primera": "10.76.0.1",
+     "ultima": "10.77.255.254",
+     "broadcast": "10.77.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 40,
+     "indice": 39,
+     "red": "10.78.0.0",
+     "primera": "10.78.0.1",
+     "ultima": "10.79.255.254",
+     "broadcast": "10.79.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 41,
+     "indice": 40,
+     "red": "10.80.0.0",
+     "primera": "10.80.0.1",
+     "ultima": "10.81.255.254",
+     "broadcast": "10.81.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 42,
+     "indice": 41,
+     "red": "10.82.0.0",
+     "primera": "10.82.0.1",
+     "ultima": "10.83.255.254",
+     "broadcast": "10.83.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 43,
+     "indice": 42,
+     "red": "10.84.0.0",
+     "primera": "10.84.0.1",
+     "ultima": "10.85.255.254",
+     "broadcast": "10.85.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 44,
+     "indice": 43,
+     "red": "10.86.0.0",
+     "primera": "10.86.0.1",
+     "ultima": "10.87.255.254",
+     "broadcast": "10.87.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 45,
+     "indice": 44,
+     "red": "10.88.0.0",
+     "primera": "10.88.0.1",
+     "ultima": "10.89.255.254",
+     "broadcast": "10.89.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 46,
+     "indice": 45,
+     "red": "10.90.0.0",
+     "primera": "10.90.0.1",
+     "ultima": "10.91.255.254",
+     "broadcast": "10.91.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 47,
+     "indice": 46,
+     "red": "10.92.0.0",
+     "primera": "10.92.0.1",
+     "ultima": "10.93.255.254",
+     "broadcast": "10.93.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 48,
+     "indice": 47,
+     "red": "10.94.0.0",
+     "primera": "10.94.0.1",
+     "ultima": "10.95.255.254",
+     "broadcast": "10.95.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 49,
+     "indice": 48,
+     "red": "10.96.0.0",
+     "primera": "10.96.0.1",
+     "ultima": "10.97.255.254",
+     "broadcast": "10.97.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 50,
+     "indice": 49,
+     "red": "10.98.0.0",
+     "primera": "10.98.0.1",
+     "ultima": "10.99.255.254",
+     "broadcast": "10.99.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 51,
+     "indice": 50,
+     "red": "10.100.0.0",
+     "primera": "10.100.0.1",
+     "ultima": "10.101.255.254",
+     "broadcast": "10.101.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 52,
+     "indice": 51,
+     "red": "10.102.0.0",
+     "primera": "10.102.0.1",
+     "ultima": "10.103.255.254",
+     "broadcast": "10.103.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 53,
+     "indice": 52,
+     "red": "10.104.0.0",
+     "primera": "10.104.0.1",
+     "ultima": "10.105.255.254",
+     "broadcast": "10.105.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 54,
+     "indice": 53,
+     "red": "10.106.0.0",
+     "primera": "10.106.0.1",
+     "ultima": "10.107.255.254",
+     "broadcast": "10.107.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 55,
+     "indice": 54,
+     "red": "10.108.0.0",
+     "primera": "10.108.0.1",
+     "ultima": "10.109.255.254",
+     "broadcast": "10.109.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 56,
+     "indice": 55,
+     "red": "10.110.0.0",
+     "primera": "10.110.0.1",
+     "ultima": "10.111.255.254",
+     "broadcast": "10.111.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 57,
+     "indice": 56,
+     "red": "10.112.0.0",
+     "primera": "10.112.0.1",
+     "ultima": "10.113.255.254",
+     "broadcast": "10.113.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 58,
+     "indice": 57,
+     "red": "10.114.0.0",
+     "primera": "10.114.0.1",
+     "ultima": "10.115.255.254",
+     "broadcast": "10.115.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 59,
+     "indice": 58,
+     "red": "10.116.0.0",
+     "primera": "10.116.0.1",
+     "ultima": "10.117.255.254",
+     "broadcast": "10.117.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 60,
+     "indice": 59,
+     "red": "10.118.0.0",
+     "primera": "10.118.0.1",
+     "ultima": "10.119.255.254",
+     "broadcast": "10.119.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 61,
+     "indice": 60,
+     "red": "10.120.0.0",
+     "primera": "10.120.0.1",
+     "ultima": "10.121.255.254",
+     "broadcast": "10.121.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 62,
+     "indice": 61,
+     "red": "10.122.0.0",
+     "primera": "10.122.0.1",
+     "ultima": "10.123.255.254",
+     "broadcast": "10.123.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 63,
+     "indice": 62,
+     "red": "10.124.0.0",
+     "primera": "10.124.0.1",
+     "ultima": "10.125.255.254",
+     "broadcast": "10.125.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 64,
+     "indice": 63,
+     "red": "10.126.0.0",
+     "primera": "10.126.0.1",
+     "ultima": "10.127.255.254",
+     "broadcast": "10.127.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 65,
+     "indice": 64,
+     "red": "10.128.0.0",
+     "primera": "10.128.0.1",
+     "ultima": "10.129.255.254",
+     "broadcast": "10.129.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 66,
+     "indice": 65,
+     "red": "10.130.0.0",
+     "primera": "10.130.0.1",
+     "ultima": "10.131.255.254",
+     "broadcast": "10.131.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 67,
+     "indice": 66,
+     "red": "10.132.0.0",
+     "primera": "10.132.0.1",
+     "ultima": "10.133.255.254",
+     "broadcast": "10.133.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 68,
+     "indice": 67,
+     "red": "10.134.0.0",
+     "primera": "10.134.0.1",
+     "ultima": "10.135.255.254",
+     "broadcast": "10.135.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 69,
+     "indice": 68,
+     "red": "10.136.0.0",
+     "primera": "10.136.0.1",
+     "ultima": "10.137.255.254",
+     "broadcast": "10.137.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 70,
+     "indice": 69,
+     "red": "10.138.0.0",
+     "primera": "10.138.0.1",
+     "ultima": "10.139.255.254",
+     "broadcast": "10.139.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 71,
+     "indice": 70,
+     "red": "10.140.0.0",
+     "primera": "10.140.0.1",
+     "ultima": "10.141.255.254",
+     "broadcast": "10.141.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 72,
+     "indice": 71,
+     "red": "10.142.0.0",
+     "primera": "10.142.0.1",
+     "ultima": "10.143.255.254",
+     "broadcast": "10.143.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 73,
+     "indice": 72,
+     "red": "10.144.0.0",
+     "primera": "10.144.0.1",
+     "ultima": "10.145.255.254",
+     "broadcast": "10.145.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 74,
+     "indice": 73,
+     "red": "10.146.0.0",
+     "primera": "10.146.0.1",
+     "ultima": "10.147.255.254",
+     "broadcast": "10.147.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 75,
+     "indice": 74,
+     "red": "10.148.0.0",
+     "primera": "10.148.0.1",
+     "ultima": "10.149.255.254",
+     "broadcast": "10.149.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 76,
+     "indice": 75,
+     "red": "10.150.0.0",
+     "primera": "10.150.0.1",
+     "ultima": "10.151.255.254",
+     "broadcast": "10.151.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 77,
+     "indice": 76,
+     "red": "10.152.0.0",
+     "primera": "10.152.0.1",
+     "ultima": "10.153.255.254",
+     "broadcast": "10.153.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 78,
+     "indice": 77,
+     "red": "10.154.0.0",
+     "primera": "10.154.0.1",
+     "ultima": "10.155.255.254",
+     "broadcast": "10.155.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 79,
+     "indice": 78,
+     "red": "10.156.0.0",
+     "primera": "10.156.0.1",
+     "ultima": "10.157.255.254",
+     "broadcast": "10.157.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 80,
+     "indice": 79,
+     "red": "10.158.0.0",
+     "primera": "10.158.0.1",
+     "ultima": "10.159.255.254",
+     "broadcast": "10.159.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 81,
+     "indice": 80,
+     "red": "10.160.0.0",
+     "primera": "10.160.0.1",
+     "ultima": "10.161.255.254",
+     "broadcast": "10.161.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 82,
+     "indice": 81,
+     "red": "10.162.0.0",
+     "primera": "10.162.0.1",
+     "ultima": "10.163.255.254",
+     "broadcast": "10.163.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 83,
+     "indice": 82,
+     "red": "10.164.0.0",
+     "primera": "10.164.0.1",
+     "ultima": "10.165.255.254",
+     "broadcast": "10.165.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 84,
+     "indice": 83,
+     "red": "10.166.0.0",
+     "primera": "10.166.0.1",
+     "ultima": "10.167.255.254",
+     "broadcast": "10.167.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 85,
+     "indice": 84,
+     "red": "10.168.0.0",
+     "primera": "10.168.0.1",
+     "ultima": "10.169.255.254",
+     "broadcast": "10.169.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 86,
+     "indice": 85,
+     "red": "10.170.0.0",
+     "primera": "10.170.0.1",
+     "ultima": "10.171.255.254",
+     "broadcast": "10.171.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 87,
+     "indice": 86,
+     "red": "10.172.0.0",
+     "primera": "10.172.0.1",
+     "ultima": "10.173.255.254",
+     "broadcast": "10.173.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 88,
+     "indice": 87,
+     "red": "10.174.0.0",
+     "primera": "10.174.0.1",
+     "ultima": "10.175.255.254",
+     "broadcast": "10.175.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 89,
+     "indice": 88,
+     "red": "10.176.0.0",
+     "primera": "10.176.0.1",
+     "ultima": "10.177.255.254",
+     "broadcast": "10.177.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 90,
+     "indice": 89,
+     "red": "10.178.0.0",
+     "primera": "10.178.0.1",
+     "ultima": "10.179.255.254",
+     "broadcast": "10.179.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 91,
+     "indice": 90,
+     "red": "10.180.0.0",
+     "primera": "10.180.0.1",
+     "ultima": "10.181.255.254",
+     "broadcast": "10.181.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 92,
+     "indice": 91,
+     "red": "10.182.0.0",
+     "primera": "10.182.0.1",
+     "ultima": "10.183.255.254",
+     "broadcast": "10.183.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 93,
+     "indice": 92,
+     "red": "10.184.0.0",
+     "primera": "10.184.0.1",
+     "ultima": "10.185.255.254",
+     "broadcast": "10.185.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 94,
+     "indice": 93,
+     "red": "10.186.0.0",
+     "primera": "10.186.0.1",
+     "ultima": "10.187.255.254",
+     "broadcast": "10.187.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 95,
+     "indice": 94,
+     "red": "10.188.0.0",
+     "primera": "10.188.0.1",
+     "ultima": "10.189.255.254",
+     "broadcast": "10.189.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 96,
+     "indice": 95,
+     "red": "10.190.0.0",
+     "primera": "10.190.0.1",
+     "ultima": "10.191.255.254",
+     "broadcast": "10.191.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 97,
+     "indice": 96,
+     "red": "10.192.0.0",
+     "primera": "10.192.0.1",
+     "ultima": "10.193.255.254",
+     "broadcast": "10.193.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 98,
+     "indice": 97,
+     "red": "10.194.0.0",
+     "primera": "10.194.0.1",
+     "ultima": "10.195.255.254",
+     "broadcast": "10.195.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 99,
+     "indice": 98,
+     "red": "10.196.0.0",
+     "primera": "10.196.0.1",
+     "ultima": "10.197.255.254",
+     "broadcast": "10.197.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 100,
+     "indice": 99,
+     "red": "10.198.0.0",
+     "primera": "10.198.0.1",
+     "ultima": "10.199.255.254",
+     "broadcast": "10.199.255.255",
+     "mascara": "255.254.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 99,
+  "tipo": "combinado",
+  "entrada": [
+   "50.0.0.0",
+   250,
+   5000
+  ],
+  "esperado": {
+   "viable": true,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "50.0.0.0",
+     "primera": "50.0.0.1",
+     "ultima": "50.0.255.254",
+     "broadcast": "50.0.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "50.1.0.0",
+     "primera": "50.1.0.1",
+     "ultima": "50.1.255.254",
+     "broadcast": "50.1.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "50.2.0.0",
+     "primera": "50.2.0.1",
+     "ultima": "50.2.255.254",
+     "broadcast": "50.2.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "50.3.0.0",
+     "primera": "50.3.0.1",
+     "ultima": "50.3.255.254",
+     "broadcast": "50.3.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "50.4.0.0",
+     "primera": "50.4.0.1",
+     "ultima": "50.4.255.254",
+     "broadcast": "50.4.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "50.5.0.0",
+     "primera": "50.5.0.1",
+     "ultima": "50.5.255.254",
+     "broadcast": "50.5.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "50.6.0.0",
+     "primera": "50.6.0.1",
+     "ultima": "50.6.255.254",
+     "broadcast": "50.6.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "50.7.0.0",
+     "primera": "50.7.0.1",
+     "ultima": "50.7.255.254",
+     "broadcast": "50.7.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "50.8.0.0",
+     "primera": "50.8.0.1",
+     "ultima": "50.8.255.254",
+     "broadcast": "50.8.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "50.9.0.0",
+     "primera": "50.9.0.1",
+     "ultima": "50.9.255.254",
+     "broadcast": "50.9.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "50.10.0.0",
+     "primera": "50.10.0.1",
+     "ultima": "50.10.255.254",
+     "broadcast": "50.10.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "50.11.0.0",
+     "primera": "50.11.0.1",
+     "ultima": "50.11.255.254",
+     "broadcast": "50.11.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "50.12.0.0",
+     "primera": "50.12.0.1",
+     "ultima": "50.12.255.254",
+     "broadcast": "50.12.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "50.13.0.0",
+     "primera": "50.13.0.1",
+     "ultima": "50.13.255.254",
+     "broadcast": "50.13.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "50.14.0.0",
+     "primera": "50.14.0.1",
+     "ultima": "50.14.255.254",
+     "broadcast": "50.14.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "50.15.0.0",
+     "primera": "50.15.0.1",
+     "ultima": "50.15.255.254",
+     "broadcast": "50.15.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "50.16.0.0",
+     "primera": "50.16.0.1",
+     "ultima": "50.16.255.254",
+     "broadcast": "50.16.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "50.17.0.0",
+     "primera": "50.17.0.1",
+     "ultima": "50.17.255.254",
+     "broadcast": "50.17.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "50.18.0.0",
+     "primera": "50.18.0.1",
+     "ultima": "50.18.255.254",
+     "broadcast": "50.18.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "50.19.0.0",
+     "primera": "50.19.0.1",
+     "ultima": "50.19.255.254",
+     "broadcast": "50.19.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 21,
+     "indice": 20,
+     "red": "50.20.0.0",
+     "primera": "50.20.0.1",
+     "ultima": "50.20.255.254",
+     "broadcast": "50.20.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 22,
+     "indice": 21,
+     "red": "50.21.0.0",
+     "primera": "50.21.0.1",
+     "ultima": "50.21.255.254",
+     "broadcast": "50.21.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 23,
+     "indice": 22,
+     "red": "50.22.0.0",
+     "primera": "50.22.0.1",
+     "ultima": "50.22.255.254",
+     "broadcast": "50.22.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 24,
+     "indice": 23,
+     "red": "50.23.0.0",
+     "primera": "50.23.0.1",
+     "ultima": "50.23.255.254",
+     "broadcast": "50.23.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 25,
+     "indice": 24,
+     "red": "50.24.0.0",
+     "primera": "50.24.0.1",
+     "ultima": "50.24.255.254",
+     "broadcast": "50.24.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 26,
+     "indice": 25,
+     "red": "50.25.0.0",
+     "primera": "50.25.0.1",
+     "ultima": "50.25.255.254",
+     "broadcast": "50.25.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 27,
+     "indice": 26,
+     "red": "50.26.0.0",
+     "primera": "50.26.0.1",
+     "ultima": "50.26.255.254",
+     "broadcast": "50.26.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 28,
+     "indice": 27,
+     "red": "50.27.0.0",
+     "primera": "50.27.0.1",
+     "ultima": "50.27.255.254",
+     "broadcast": "50.27.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 29,
+     "indice": 28,
+     "red": "50.28.0.0",
+     "primera": "50.28.0.1",
+     "ultima": "50.28.255.254",
+     "broadcast": "50.28.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 30,
+     "indice": 29,
+     "red": "50.29.0.0",
+     "primera": "50.29.0.1",
+     "ultima": "50.29.255.254",
+     "broadcast": "50.29.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "50.30.0.0",
+     "primera": "50.30.0.1",
+     "ultima": "50.30.255.254",
+     "broadcast": "50.30.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "50.31.0.0",
+     "primera": "50.31.0.1",
+     "ultima": "50.31.255.254",
+     "broadcast": "50.31.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 33,
+     "indice": 32,
+     "red": "50.32.0.0",
+     "primera": "50.32.0.1",
+     "ultima": "50.32.255.254",
+     "broadcast": "50.32.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 34,
+     "indice": 33,
+     "red": "50.33.0.0",
+     "primera": "50.33.0.1",
+     "ultima": "50.33.255.254",
+     "broadcast": "50.33.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 35,
+     "indice": 34,
+     "red": "50.34.0.0",
+     "primera": "50.34.0.1",
+     "ultima": "50.34.255.254",
+     "broadcast": "50.34.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 36,
+     "indice": 35,
+     "red": "50.35.0.0",
+     "primera": "50.35.0.1",
+     "ultima": "50.35.255.254",
+     "broadcast": "50.35.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 37,
+     "indice": 36,
+     "red": "50.36.0.0",
+     "primera": "50.36.0.1",
+     "ultima": "50.36.255.254",
+     "broadcast": "50.36.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 38,
+     "indice": 37,
+     "red": "50.37.0.0",
+     "primera": "50.37.0.1",
+     "ultima": "50.37.255.254",
+     "broadcast": "50.37.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 39,
+     "indice": 38,
+     "red": "50.38.0.0",
+     "primera": "50.38.0.1",
+     "ultima": "50.38.255.254",
+     "broadcast": "50.38.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 40,
+     "indice": 39,
+     "red": "50.39.0.0",
+     "primera": "50.39.0.1",
+     "ultima": "50.39.255.254",
+     "broadcast": "50.39.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 41,
+     "indice": 40,
+     "red": "50.40.0.0",
+     "primera": "50.40.0.1",
+     "ultima": "50.40.255.254",
+     "broadcast": "50.40.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 42,
+     "indice": 41,
+     "red": "50.41.0.0",
+     "primera": "50.41.0.1",
+     "ultima": "50.41.255.254",
+     "broadcast": "50.41.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 43,
+     "indice": 42,
+     "red": "50.42.0.0",
+     "primera": "50.42.0.1",
+     "ultima": "50.42.255.254",
+     "broadcast": "50.42.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 44,
+     "indice": 43,
+     "red": "50.43.0.0",
+     "primera": "50.43.0.1",
+     "ultima": "50.43.255.254",
+     "broadcast": "50.43.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 45,
+     "indice": 44,
+     "red": "50.44.0.0",
+     "primera": "50.44.0.1",
+     "ultima": "50.44.255.254",
+     "broadcast": "50.44.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 46,
+     "indice": 45,
+     "red": "50.45.0.0",
+     "primera": "50.45.0.1",
+     "ultima": "50.45.255.254",
+     "broadcast": "50.45.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 47,
+     "indice": 46,
+     "red": "50.46.0.0",
+     "primera": "50.46.0.1",
+     "ultima": "50.46.255.254",
+     "broadcast": "50.46.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 48,
+     "indice": 47,
+     "red": "50.47.0.0",
+     "primera": "50.47.0.1",
+     "ultima": "50.47.255.254",
+     "broadcast": "50.47.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 49,
+     "indice": 48,
+     "red": "50.48.0.0",
+     "primera": "50.48.0.1",
+     "ultima": "50.48.255.254",
+     "broadcast": "50.48.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 50,
+     "indice": 49,
+     "red": "50.49.0.0",
+     "primera": "50.49.0.1",
+     "ultima": "50.49.255.254",
+     "broadcast": "50.49.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 51,
+     "indice": 50,
+     "red": "50.50.0.0",
+     "primera": "50.50.0.1",
+     "ultima": "50.50.255.254",
+     "broadcast": "50.50.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 52,
+     "indice": 51,
+     "red": "50.51.0.0",
+     "primera": "50.51.0.1",
+     "ultima": "50.51.255.254",
+     "broadcast": "50.51.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 53,
+     "indice": 52,
+     "red": "50.52.0.0",
+     "primera": "50.52.0.1",
+     "ultima": "50.52.255.254",
+     "broadcast": "50.52.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 54,
+     "indice": 53,
+     "red": "50.53.0.0",
+     "primera": "50.53.0.1",
+     "ultima": "50.53.255.254",
+     "broadcast": "50.53.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 55,
+     "indice": 54,
+     "red": "50.54.0.0",
+     "primera": "50.54.0.1",
+     "ultima": "50.54.255.254",
+     "broadcast": "50.54.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 56,
+     "indice": 55,
+     "red": "50.55.0.0",
+     "primera": "50.55.0.1",
+     "ultima": "50.55.255.254",
+     "broadcast": "50.55.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 57,
+     "indice": 56,
+     "red": "50.56.0.0",
+     "primera": "50.56.0.1",
+     "ultima": "50.56.255.254",
+     "broadcast": "50.56.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 58,
+     "indice": 57,
+     "red": "50.57.0.0",
+     "primera": "50.57.0.1",
+     "ultima": "50.57.255.254",
+     "broadcast": "50.57.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 59,
+     "indice": 58,
+     "red": "50.58.0.0",
+     "primera": "50.58.0.1",
+     "ultima": "50.58.255.254",
+     "broadcast": "50.58.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 60,
+     "indice": 59,
+     "red": "50.59.0.0",
+     "primera": "50.59.0.1",
+     "ultima": "50.59.255.254",
+     "broadcast": "50.59.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 61,
+     "indice": 60,
+     "red": "50.60.0.0",
+     "primera": "50.60.0.1",
+     "ultima": "50.60.255.254",
+     "broadcast": "50.60.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 62,
+     "indice": 61,
+     "red": "50.61.0.0",
+     "primera": "50.61.0.1",
+     "ultima": "50.61.255.254",
+     "broadcast": "50.61.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 63,
+     "indice": 62,
+     "red": "50.62.0.0",
+     "primera": "50.62.0.1",
+     "ultima": "50.62.255.254",
+     "broadcast": "50.62.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 64,
+     "indice": 63,
+     "red": "50.63.0.0",
+     "primera": "50.63.0.1",
+     "ultima": "50.63.255.254",
+     "broadcast": "50.63.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 65,
+     "indice": 64,
+     "red": "50.64.0.0",
+     "primera": "50.64.0.1",
+     "ultima": "50.64.255.254",
+     "broadcast": "50.64.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 66,
+     "indice": 65,
+     "red": "50.65.0.0",
+     "primera": "50.65.0.1",
+     "ultima": "50.65.255.254",
+     "broadcast": "50.65.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 67,
+     "indice": 66,
+     "red": "50.66.0.0",
+     "primera": "50.66.0.1",
+     "ultima": "50.66.255.254",
+     "broadcast": "50.66.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 68,
+     "indice": 67,
+     "red": "50.67.0.0",
+     "primera": "50.67.0.1",
+     "ultima": "50.67.255.254",
+     "broadcast": "50.67.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 69,
+     "indice": 68,
+     "red": "50.68.0.0",
+     "primera": "50.68.0.1",
+     "ultima": "50.68.255.254",
+     "broadcast": "50.68.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 70,
+     "indice": 69,
+     "red": "50.69.0.0",
+     "primera": "50.69.0.1",
+     "ultima": "50.69.255.254",
+     "broadcast": "50.69.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 71,
+     "indice": 70,
+     "red": "50.70.0.0",
+     "primera": "50.70.0.1",
+     "ultima": "50.70.255.254",
+     "broadcast": "50.70.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 72,
+     "indice": 71,
+     "red": "50.71.0.0",
+     "primera": "50.71.0.1",
+     "ultima": "50.71.255.254",
+     "broadcast": "50.71.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 73,
+     "indice": 72,
+     "red": "50.72.0.0",
+     "primera": "50.72.0.1",
+     "ultima": "50.72.255.254",
+     "broadcast": "50.72.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 74,
+     "indice": 73,
+     "red": "50.73.0.0",
+     "primera": "50.73.0.1",
+     "ultima": "50.73.255.254",
+     "broadcast": "50.73.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 75,
+     "indice": 74,
+     "red": "50.74.0.0",
+     "primera": "50.74.0.1",
+     "ultima": "50.74.255.254",
+     "broadcast": "50.74.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 76,
+     "indice": 75,
+     "red": "50.75.0.0",
+     "primera": "50.75.0.1",
+     "ultima": "50.75.255.254",
+     "broadcast": "50.75.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 77,
+     "indice": 76,
+     "red": "50.76.0.0",
+     "primera": "50.76.0.1",
+     "ultima": "50.76.255.254",
+     "broadcast": "50.76.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 78,
+     "indice": 77,
+     "red": "50.77.0.0",
+     "primera": "50.77.0.1",
+     "ultima": "50.77.255.254",
+     "broadcast": "50.77.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 79,
+     "indice": 78,
+     "red": "50.78.0.0",
+     "primera": "50.78.0.1",
+     "ultima": "50.78.255.254",
+     "broadcast": "50.78.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 80,
+     "indice": 79,
+     "red": "50.79.0.0",
+     "primera": "50.79.0.1",
+     "ultima": "50.79.255.254",
+     "broadcast": "50.79.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 81,
+     "indice": 80,
+     "red": "50.80.0.0",
+     "primera": "50.80.0.1",
+     "ultima": "50.80.255.254",
+     "broadcast": "50.80.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 82,
+     "indice": 81,
+     "red": "50.81.0.0",
+     "primera": "50.81.0.1",
+     "ultima": "50.81.255.254",
+     "broadcast": "50.81.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 83,
+     "indice": 82,
+     "red": "50.82.0.0",
+     "primera": "50.82.0.1",
+     "ultima": "50.82.255.254",
+     "broadcast": "50.82.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 84,
+     "indice": 83,
+     "red": "50.83.0.0",
+     "primera": "50.83.0.1",
+     "ultima": "50.83.255.254",
+     "broadcast": "50.83.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 85,
+     "indice": 84,
+     "red": "50.84.0.0",
+     "primera": "50.84.0.1",
+     "ultima": "50.84.255.254",
+     "broadcast": "50.84.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 86,
+     "indice": 85,
+     "red": "50.85.0.0",
+     "primera": "50.85.0.1",
+     "ultima": "50.85.255.254",
+     "broadcast": "50.85.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 87,
+     "indice": 86,
+     "red": "50.86.0.0",
+     "primera": "50.86.0.1",
+     "ultima": "50.86.255.254",
+     "broadcast": "50.86.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 88,
+     "indice": 87,
+     "red": "50.87.0.0",
+     "primera": "50.87.0.1",
+     "ultima": "50.87.255.254",
+     "broadcast": "50.87.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 89,
+     "indice": 88,
+     "red": "50.88.0.0",
+     "primera": "50.88.0.1",
+     "ultima": "50.88.255.254",
+     "broadcast": "50.88.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 90,
+     "indice": 89,
+     "red": "50.89.0.0",
+     "primera": "50.89.0.1",
+     "ultima": "50.89.255.254",
+     "broadcast": "50.89.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 91,
+     "indice": 90,
+     "red": "50.90.0.0",
+     "primera": "50.90.0.1",
+     "ultima": "50.90.255.254",
+     "broadcast": "50.90.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 92,
+     "indice": 91,
+     "red": "50.91.0.0",
+     "primera": "50.91.0.1",
+     "ultima": "50.91.255.254",
+     "broadcast": "50.91.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 93,
+     "indice": 92,
+     "red": "50.92.0.0",
+     "primera": "50.92.0.1",
+     "ultima": "50.92.255.254",
+     "broadcast": "50.92.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 94,
+     "indice": 93,
+     "red": "50.93.0.0",
+     "primera": "50.93.0.1",
+     "ultima": "50.93.255.254",
+     "broadcast": "50.93.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 95,
+     "indice": 94,
+     "red": "50.94.0.0",
+     "primera": "50.94.0.1",
+     "ultima": "50.94.255.254",
+     "broadcast": "50.94.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 96,
+     "indice": 95,
+     "red": "50.95.0.0",
+     "primera": "50.95.0.1",
+     "ultima": "50.95.255.254",
+     "broadcast": "50.95.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 97,
+     "indice": 96,
+     "red": "50.96.0.0",
+     "primera": "50.96.0.1",
+     "ultima": "50.96.255.254",
+     "broadcast": "50.96.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 98,
+     "indice": 97,
+     "red": "50.97.0.0",
+     "primera": "50.97.0.1",
+     "ultima": "50.97.255.254",
+     "broadcast": "50.97.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 99,
+     "indice": 98,
+     "red": "50.98.0.0",
+     "primera": "50.98.0.1",
+     "ultima": "50.98.255.254",
+     "broadcast": "50.98.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 100,
+     "indice": 99,
+     "red": "50.99.0.0",
+     "primera": "50.99.0.1",
+     "ultima": "50.99.255.254",
+     "broadcast": "50.99.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 101,
+     "indice": 100,
+     "red": "50.100.0.0",
+     "primera": "50.100.0.1",
+     "ultima": "50.100.255.254",
+     "broadcast": "50.100.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 102,
+     "indice": 101,
+     "red": "50.101.0.0",
+     "primera": "50.101.0.1",
+     "ultima": "50.101.255.254",
+     "broadcast": "50.101.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 103,
+     "indice": 102,
+     "red": "50.102.0.0",
+     "primera": "50.102.0.1",
+     "ultima": "50.102.255.254",
+     "broadcast": "50.102.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 104,
+     "indice": 103,
+     "red": "50.103.0.0",
+     "primera": "50.103.0.1",
+     "ultima": "50.103.255.254",
+     "broadcast": "50.103.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 105,
+     "indice": 104,
+     "red": "50.104.0.0",
+     "primera": "50.104.0.1",
+     "ultima": "50.104.255.254",
+     "broadcast": "50.104.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 106,
+     "indice": 105,
+     "red": "50.105.0.0",
+     "primera": "50.105.0.1",
+     "ultima": "50.105.255.254",
+     "broadcast": "50.105.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 107,
+     "indice": 106,
+     "red": "50.106.0.0",
+     "primera": "50.106.0.1",
+     "ultima": "50.106.255.254",
+     "broadcast": "50.106.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 108,
+     "indice": 107,
+     "red": "50.107.0.0",
+     "primera": "50.107.0.1",
+     "ultima": "50.107.255.254",
+     "broadcast": "50.107.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 109,
+     "indice": 108,
+     "red": "50.108.0.0",
+     "primera": "50.108.0.1",
+     "ultima": "50.108.255.254",
+     "broadcast": "50.108.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 110,
+     "indice": 109,
+     "red": "50.109.0.0",
+     "primera": "50.109.0.1",
+     "ultima": "50.109.255.254",
+     "broadcast": "50.109.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 111,
+     "indice": 110,
+     "red": "50.110.0.0",
+     "primera": "50.110.0.1",
+     "ultima": "50.110.255.254",
+     "broadcast": "50.110.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 112,
+     "indice": 111,
+     "red": "50.111.0.0",
+     "primera": "50.111.0.1",
+     "ultima": "50.111.255.254",
+     "broadcast": "50.111.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 113,
+     "indice": 112,
+     "red": "50.112.0.0",
+     "primera": "50.112.0.1",
+     "ultima": "50.112.255.254",
+     "broadcast": "50.112.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 114,
+     "indice": 113,
+     "red": "50.113.0.0",
+     "primera": "50.113.0.1",
+     "ultima": "50.113.255.254",
+     "broadcast": "50.113.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 115,
+     "indice": 114,
+     "red": "50.114.0.0",
+     "primera": "50.114.0.1",
+     "ultima": "50.114.255.254",
+     "broadcast": "50.114.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 116,
+     "indice": 115,
+     "red": "50.115.0.0",
+     "primera": "50.115.0.1",
+     "ultima": "50.115.255.254",
+     "broadcast": "50.115.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 117,
+     "indice": 116,
+     "red": "50.116.0.0",
+     "primera": "50.116.0.1",
+     "ultima": "50.116.255.254",
+     "broadcast": "50.116.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 118,
+     "indice": 117,
+     "red": "50.117.0.0",
+     "primera": "50.117.0.1",
+     "ultima": "50.117.255.254",
+     "broadcast": "50.117.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 119,
+     "indice": 118,
+     "red": "50.118.0.0",
+     "primera": "50.118.0.1",
+     "ultima": "50.118.255.254",
+     "broadcast": "50.118.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 120,
+     "indice": 119,
+     "red": "50.119.0.0",
+     "primera": "50.119.0.1",
+     "ultima": "50.119.255.254",
+     "broadcast": "50.119.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 121,
+     "indice": 120,
+     "red": "50.120.0.0",
+     "primera": "50.120.0.1",
+     "ultima": "50.120.255.254",
+     "broadcast": "50.120.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 122,
+     "indice": 121,
+     "red": "50.121.0.0",
+     "primera": "50.121.0.1",
+     "ultima": "50.121.255.254",
+     "broadcast": "50.121.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 123,
+     "indice": 122,
+     "red": "50.122.0.0",
+     "primera": "50.122.0.1",
+     "ultima": "50.122.255.254",
+     "broadcast": "50.122.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 124,
+     "indice": 123,
+     "red": "50.123.0.0",
+     "primera": "50.123.0.1",
+     "ultima": "50.123.255.254",
+     "broadcast": "50.123.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 125,
+     "indice": 124,
+     "red": "50.124.0.0",
+     "primera": "50.124.0.1",
+     "ultima": "50.124.255.254",
+     "broadcast": "50.124.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 126,
+     "indice": 125,
+     "red": "50.125.0.0",
+     "primera": "50.125.0.1",
+     "ultima": "50.125.255.254",
+     "broadcast": "50.125.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 127,
+     "indice": 126,
+     "red": "50.126.0.0",
+     "primera": "50.126.0.1",
+     "ultima": "50.126.255.254",
+     "broadcast": "50.126.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 128,
+     "indice": 127,
+     "red": "50.127.0.0",
+     "primera": "50.127.0.1",
+     "ultima": "50.127.255.254",
+     "broadcast": "50.127.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 129,
+     "indice": 128,
+     "red": "50.128.0.0",
+     "primera": "50.128.0.1",
+     "ultima": "50.128.255.254",
+     "broadcast": "50.128.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 130,
+     "indice": 129,
+     "red": "50.129.0.0",
+     "primera": "50.129.0.1",
+     "ultima": "50.129.255.254",
+     "broadcast": "50.129.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 131,
+     "indice": 130,
+     "red": "50.130.0.0",
+     "primera": "50.130.0.1",
+     "ultima": "50.130.255.254",
+     "broadcast": "50.130.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 132,
+     "indice": 131,
+     "red": "50.131.0.0",
+     "primera": "50.131.0.1",
+     "ultima": "50.131.255.254",
+     "broadcast": "50.131.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 133,
+     "indice": 132,
+     "red": "50.132.0.0",
+     "primera": "50.132.0.1",
+     "ultima": "50.132.255.254",
+     "broadcast": "50.132.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 134,
+     "indice": 133,
+     "red": "50.133.0.0",
+     "primera": "50.133.0.1",
+     "ultima": "50.133.255.254",
+     "broadcast": "50.133.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 135,
+     "indice": 134,
+     "red": "50.134.0.0",
+     "primera": "50.134.0.1",
+     "ultima": "50.134.255.254",
+     "broadcast": "50.134.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 136,
+     "indice": 135,
+     "red": "50.135.0.0",
+     "primera": "50.135.0.1",
+     "ultima": "50.135.255.254",
+     "broadcast": "50.135.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 137,
+     "indice": 136,
+     "red": "50.136.0.0",
+     "primera": "50.136.0.1",
+     "ultima": "50.136.255.254",
+     "broadcast": "50.136.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 138,
+     "indice": 137,
+     "red": "50.137.0.0",
+     "primera": "50.137.0.1",
+     "ultima": "50.137.255.254",
+     "broadcast": "50.137.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 139,
+     "indice": 138,
+     "red": "50.138.0.0",
+     "primera": "50.138.0.1",
+     "ultima": "50.138.255.254",
+     "broadcast": "50.138.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 140,
+     "indice": 139,
+     "red": "50.139.0.0",
+     "primera": "50.139.0.1",
+     "ultima": "50.139.255.254",
+     "broadcast": "50.139.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 141,
+     "indice": 140,
+     "red": "50.140.0.0",
+     "primera": "50.140.0.1",
+     "ultima": "50.140.255.254",
+     "broadcast": "50.140.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 142,
+     "indice": 141,
+     "red": "50.141.0.0",
+     "primera": "50.141.0.1",
+     "ultima": "50.141.255.254",
+     "broadcast": "50.141.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 143,
+     "indice": 142,
+     "red": "50.142.0.0",
+     "primera": "50.142.0.1",
+     "ultima": "50.142.255.254",
+     "broadcast": "50.142.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 144,
+     "indice": 143,
+     "red": "50.143.0.0",
+     "primera": "50.143.0.1",
+     "ultima": "50.143.255.254",
+     "broadcast": "50.143.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 145,
+     "indice": 144,
+     "red": "50.144.0.0",
+     "primera": "50.144.0.1",
+     "ultima": "50.144.255.254",
+     "broadcast": "50.144.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 146,
+     "indice": 145,
+     "red": "50.145.0.0",
+     "primera": "50.145.0.1",
+     "ultima": "50.145.255.254",
+     "broadcast": "50.145.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 147,
+     "indice": 146,
+     "red": "50.146.0.0",
+     "primera": "50.146.0.1",
+     "ultima": "50.146.255.254",
+     "broadcast": "50.146.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 148,
+     "indice": 147,
+     "red": "50.147.0.0",
+     "primera": "50.147.0.1",
+     "ultima": "50.147.255.254",
+     "broadcast": "50.147.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 149,
+     "indice": 148,
+     "red": "50.148.0.0",
+     "primera": "50.148.0.1",
+     "ultima": "50.148.255.254",
+     "broadcast": "50.148.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 150,
+     "indice": 149,
+     "red": "50.149.0.0",
+     "primera": "50.149.0.1",
+     "ultima": "50.149.255.254",
+     "broadcast": "50.149.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 151,
+     "indice": 150,
+     "red": "50.150.0.0",
+     "primera": "50.150.0.1",
+     "ultima": "50.150.255.254",
+     "broadcast": "50.150.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 152,
+     "indice": 151,
+     "red": "50.151.0.0",
+     "primera": "50.151.0.1",
+     "ultima": "50.151.255.254",
+     "broadcast": "50.151.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 153,
+     "indice": 152,
+     "red": "50.152.0.0",
+     "primera": "50.152.0.1",
+     "ultima": "50.152.255.254",
+     "broadcast": "50.152.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 154,
+     "indice": 153,
+     "red": "50.153.0.0",
+     "primera": "50.153.0.1",
+     "ultima": "50.153.255.254",
+     "broadcast": "50.153.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 155,
+     "indice": 154,
+     "red": "50.154.0.0",
+     "primera": "50.154.0.1",
+     "ultima": "50.154.255.254",
+     "broadcast": "50.154.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 156,
+     "indice": 155,
+     "red": "50.155.0.0",
+     "primera": "50.155.0.1",
+     "ultima": "50.155.255.254",
+     "broadcast": "50.155.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 157,
+     "indice": 156,
+     "red": "50.156.0.0",
+     "primera": "50.156.0.1",
+     "ultima": "50.156.255.254",
+     "broadcast": "50.156.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 158,
+     "indice": 157,
+     "red": "50.157.0.0",
+     "primera": "50.157.0.1",
+     "ultima": "50.157.255.254",
+     "broadcast": "50.157.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 159,
+     "indice": 158,
+     "red": "50.158.0.0",
+     "primera": "50.158.0.1",
+     "ultima": "50.158.255.254",
+     "broadcast": "50.158.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 160,
+     "indice": 159,
+     "red": "50.159.0.0",
+     "primera": "50.159.0.1",
+     "ultima": "50.159.255.254",
+     "broadcast": "50.159.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 161,
+     "indice": 160,
+     "red": "50.160.0.0",
+     "primera": "50.160.0.1",
+     "ultima": "50.160.255.254",
+     "broadcast": "50.160.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 162,
+     "indice": 161,
+     "red": "50.161.0.0",
+     "primera": "50.161.0.1",
+     "ultima": "50.161.255.254",
+     "broadcast": "50.161.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 163,
+     "indice": 162,
+     "red": "50.162.0.0",
+     "primera": "50.162.0.1",
+     "ultima": "50.162.255.254",
+     "broadcast": "50.162.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 164,
+     "indice": 163,
+     "red": "50.163.0.0",
+     "primera": "50.163.0.1",
+     "ultima": "50.163.255.254",
+     "broadcast": "50.163.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 165,
+     "indice": 164,
+     "red": "50.164.0.0",
+     "primera": "50.164.0.1",
+     "ultima": "50.164.255.254",
+     "broadcast": "50.164.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 166,
+     "indice": 165,
+     "red": "50.165.0.0",
+     "primera": "50.165.0.1",
+     "ultima": "50.165.255.254",
+     "broadcast": "50.165.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 167,
+     "indice": 166,
+     "red": "50.166.0.0",
+     "primera": "50.166.0.1",
+     "ultima": "50.166.255.254",
+     "broadcast": "50.166.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 168,
+     "indice": 167,
+     "red": "50.167.0.0",
+     "primera": "50.167.0.1",
+     "ultima": "50.167.255.254",
+     "broadcast": "50.167.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 169,
+     "indice": 168,
+     "red": "50.168.0.0",
+     "primera": "50.168.0.1",
+     "ultima": "50.168.255.254",
+     "broadcast": "50.168.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 170,
+     "indice": 169,
+     "red": "50.169.0.0",
+     "primera": "50.169.0.1",
+     "ultima": "50.169.255.254",
+     "broadcast": "50.169.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 171,
+     "indice": 170,
+     "red": "50.170.0.0",
+     "primera": "50.170.0.1",
+     "ultima": "50.170.255.254",
+     "broadcast": "50.170.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 172,
+     "indice": 171,
+     "red": "50.171.0.0",
+     "primera": "50.171.0.1",
+     "ultima": "50.171.255.254",
+     "broadcast": "50.171.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 173,
+     "indice": 172,
+     "red": "50.172.0.0",
+     "primera": "50.172.0.1",
+     "ultima": "50.172.255.254",
+     "broadcast": "50.172.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 174,
+     "indice": 173,
+     "red": "50.173.0.0",
+     "primera": "50.173.0.1",
+     "ultima": "50.173.255.254",
+     "broadcast": "50.173.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 175,
+     "indice": 174,
+     "red": "50.174.0.0",
+     "primera": "50.174.0.1",
+     "ultima": "50.174.255.254",
+     "broadcast": "50.174.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 176,
+     "indice": 175,
+     "red": "50.175.0.0",
+     "primera": "50.175.0.1",
+     "ultima": "50.175.255.254",
+     "broadcast": "50.175.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 177,
+     "indice": 176,
+     "red": "50.176.0.0",
+     "primera": "50.176.0.1",
+     "ultima": "50.176.255.254",
+     "broadcast": "50.176.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 178,
+     "indice": 177,
+     "red": "50.177.0.0",
+     "primera": "50.177.0.1",
+     "ultima": "50.177.255.254",
+     "broadcast": "50.177.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 179,
+     "indice": 178,
+     "red": "50.178.0.0",
+     "primera": "50.178.0.1",
+     "ultima": "50.178.255.254",
+     "broadcast": "50.178.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 180,
+     "indice": 179,
+     "red": "50.179.0.0",
+     "primera": "50.179.0.1",
+     "ultima": "50.179.255.254",
+     "broadcast": "50.179.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 181,
+     "indice": 180,
+     "red": "50.180.0.0",
+     "primera": "50.180.0.1",
+     "ultima": "50.180.255.254",
+     "broadcast": "50.180.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 182,
+     "indice": 181,
+     "red": "50.181.0.0",
+     "primera": "50.181.0.1",
+     "ultima": "50.181.255.254",
+     "broadcast": "50.181.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 183,
+     "indice": 182,
+     "red": "50.182.0.0",
+     "primera": "50.182.0.1",
+     "ultima": "50.182.255.254",
+     "broadcast": "50.182.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 184,
+     "indice": 183,
+     "red": "50.183.0.0",
+     "primera": "50.183.0.1",
+     "ultima": "50.183.255.254",
+     "broadcast": "50.183.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 185,
+     "indice": 184,
+     "red": "50.184.0.0",
+     "primera": "50.184.0.1",
+     "ultima": "50.184.255.254",
+     "broadcast": "50.184.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 186,
+     "indice": 185,
+     "red": "50.185.0.0",
+     "primera": "50.185.0.1",
+     "ultima": "50.185.255.254",
+     "broadcast": "50.185.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 187,
+     "indice": 186,
+     "red": "50.186.0.0",
+     "primera": "50.186.0.1",
+     "ultima": "50.186.255.254",
+     "broadcast": "50.186.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 188,
+     "indice": 187,
+     "red": "50.187.0.0",
+     "primera": "50.187.0.1",
+     "ultima": "50.187.255.254",
+     "broadcast": "50.187.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 189,
+     "indice": 188,
+     "red": "50.188.0.0",
+     "primera": "50.188.0.1",
+     "ultima": "50.188.255.254",
+     "broadcast": "50.188.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 190,
+     "indice": 189,
+     "red": "50.189.0.0",
+     "primera": "50.189.0.1",
+     "ultima": "50.189.255.254",
+     "broadcast": "50.189.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 191,
+     "indice": 190,
+     "red": "50.190.0.0",
+     "primera": "50.190.0.1",
+     "ultima": "50.190.255.254",
+     "broadcast": "50.190.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 192,
+     "indice": 191,
+     "red": "50.191.0.0",
+     "primera": "50.191.0.1",
+     "ultima": "50.191.255.254",
+     "broadcast": "50.191.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 193,
+     "indice": 192,
+     "red": "50.192.0.0",
+     "primera": "50.192.0.1",
+     "ultima": "50.192.255.254",
+     "broadcast": "50.192.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 194,
+     "indice": 193,
+     "red": "50.193.0.0",
+     "primera": "50.193.0.1",
+     "ultima": "50.193.255.254",
+     "broadcast": "50.193.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 195,
+     "indice": 194,
+     "red": "50.194.0.0",
+     "primera": "50.194.0.1",
+     "ultima": "50.194.255.254",
+     "broadcast": "50.194.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 196,
+     "indice": 195,
+     "red": "50.195.0.0",
+     "primera": "50.195.0.1",
+     "ultima": "50.195.255.254",
+     "broadcast": "50.195.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 197,
+     "indice": 196,
+     "red": "50.196.0.0",
+     "primera": "50.196.0.1",
+     "ultima": "50.196.255.254",
+     "broadcast": "50.196.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 198,
+     "indice": 197,
+     "red": "50.197.0.0",
+     "primera": "50.197.0.1",
+     "ultima": "50.197.255.254",
+     "broadcast": "50.197.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 199,
+     "indice": 198,
+     "red": "50.198.0.0",
+     "primera": "50.198.0.1",
+     "ultima": "50.198.255.254",
+     "broadcast": "50.198.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 200,
+     "indice": 199,
+     "red": "50.199.0.0",
+     "primera": "50.199.0.1",
+     "ultima": "50.199.255.254",
+     "broadcast": "50.199.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 201,
+     "indice": 200,
+     "red": "50.200.0.0",
+     "primera": "50.200.0.1",
+     "ultima": "50.200.255.254",
+     "broadcast": "50.200.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 202,
+     "indice": 201,
+     "red": "50.201.0.0",
+     "primera": "50.201.0.1",
+     "ultima": "50.201.255.254",
+     "broadcast": "50.201.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 203,
+     "indice": 202,
+     "red": "50.202.0.0",
+     "primera": "50.202.0.1",
+     "ultima": "50.202.255.254",
+     "broadcast": "50.202.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 204,
+     "indice": 203,
+     "red": "50.203.0.0",
+     "primera": "50.203.0.1",
+     "ultima": "50.203.255.254",
+     "broadcast": "50.203.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 205,
+     "indice": 204,
+     "red": "50.204.0.0",
+     "primera": "50.204.0.1",
+     "ultima": "50.204.255.254",
+     "broadcast": "50.204.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 206,
+     "indice": 205,
+     "red": "50.205.0.0",
+     "primera": "50.205.0.1",
+     "ultima": "50.205.255.254",
+     "broadcast": "50.205.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 207,
+     "indice": 206,
+     "red": "50.206.0.0",
+     "primera": "50.206.0.1",
+     "ultima": "50.206.255.254",
+     "broadcast": "50.206.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 208,
+     "indice": 207,
+     "red": "50.207.0.0",
+     "primera": "50.207.0.1",
+     "ultima": "50.207.255.254",
+     "broadcast": "50.207.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 209,
+     "indice": 208,
+     "red": "50.208.0.0",
+     "primera": "50.208.0.1",
+     "ultima": "50.208.255.254",
+     "broadcast": "50.208.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 210,
+     "indice": 209,
+     "red": "50.209.0.0",
+     "primera": "50.209.0.1",
+     "ultima": "50.209.255.254",
+     "broadcast": "50.209.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 211,
+     "indice": 210,
+     "red": "50.210.0.0",
+     "primera": "50.210.0.1",
+     "ultima": "50.210.255.254",
+     "broadcast": "50.210.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 212,
+     "indice": 211,
+     "red": "50.211.0.0",
+     "primera": "50.211.0.1",
+     "ultima": "50.211.255.254",
+     "broadcast": "50.211.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 213,
+     "indice": 212,
+     "red": "50.212.0.0",
+     "primera": "50.212.0.1",
+     "ultima": "50.212.255.254",
+     "broadcast": "50.212.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 214,
+     "indice": 213,
+     "red": "50.213.0.0",
+     "primera": "50.213.0.1",
+     "ultima": "50.213.255.254",
+     "broadcast": "50.213.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 215,
+     "indice": 214,
+     "red": "50.214.0.0",
+     "primera": "50.214.0.1",
+     "ultima": "50.214.255.254",
+     "broadcast": "50.214.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 216,
+     "indice": 215,
+     "red": "50.215.0.0",
+     "primera": "50.215.0.1",
+     "ultima": "50.215.255.254",
+     "broadcast": "50.215.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 217,
+     "indice": 216,
+     "red": "50.216.0.0",
+     "primera": "50.216.0.1",
+     "ultima": "50.216.255.254",
+     "broadcast": "50.216.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 218,
+     "indice": 217,
+     "red": "50.217.0.0",
+     "primera": "50.217.0.1",
+     "ultima": "50.217.255.254",
+     "broadcast": "50.217.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 219,
+     "indice": 218,
+     "red": "50.218.0.0",
+     "primera": "50.218.0.1",
+     "ultima": "50.218.255.254",
+     "broadcast": "50.218.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 220,
+     "indice": 219,
+     "red": "50.219.0.0",
+     "primera": "50.219.0.1",
+     "ultima": "50.219.255.254",
+     "broadcast": "50.219.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 221,
+     "indice": 220,
+     "red": "50.220.0.0",
+     "primera": "50.220.0.1",
+     "ultima": "50.220.255.254",
+     "broadcast": "50.220.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 222,
+     "indice": 221,
+     "red": "50.221.0.0",
+     "primera": "50.221.0.1",
+     "ultima": "50.221.255.254",
+     "broadcast": "50.221.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 223,
+     "indice": 222,
+     "red": "50.222.0.0",
+     "primera": "50.222.0.1",
+     "ultima": "50.222.255.254",
+     "broadcast": "50.222.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 224,
+     "indice": 223,
+     "red": "50.223.0.0",
+     "primera": "50.223.0.1",
+     "ultima": "50.223.255.254",
+     "broadcast": "50.223.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 225,
+     "indice": 224,
+     "red": "50.224.0.0",
+     "primera": "50.224.0.1",
+     "ultima": "50.224.255.254",
+     "broadcast": "50.224.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 226,
+     "indice": 225,
+     "red": "50.225.0.0",
+     "primera": "50.225.0.1",
+     "ultima": "50.225.255.254",
+     "broadcast": "50.225.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 227,
+     "indice": 226,
+     "red": "50.226.0.0",
+     "primera": "50.226.0.1",
+     "ultima": "50.226.255.254",
+     "broadcast": "50.226.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 228,
+     "indice": 227,
+     "red": "50.227.0.0",
+     "primera": "50.227.0.1",
+     "ultima": "50.227.255.254",
+     "broadcast": "50.227.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 229,
+     "indice": 228,
+     "red": "50.228.0.0",
+     "primera": "50.228.0.1",
+     "ultima": "50.228.255.254",
+     "broadcast": "50.228.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 230,
+     "indice": 229,
+     "red": "50.229.0.0",
+     "primera": "50.229.0.1",
+     "ultima": "50.229.255.254",
+     "broadcast": "50.229.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 231,
+     "indice": 230,
+     "red": "50.230.0.0",
+     "primera": "50.230.0.1",
+     "ultima": "50.230.255.254",
+     "broadcast": "50.230.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 232,
+     "indice": 231,
+     "red": "50.231.0.0",
+     "primera": "50.231.0.1",
+     "ultima": "50.231.255.254",
+     "broadcast": "50.231.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 233,
+     "indice": 232,
+     "red": "50.232.0.0",
+     "primera": "50.232.0.1",
+     "ultima": "50.232.255.254",
+     "broadcast": "50.232.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 234,
+     "indice": 233,
+     "red": "50.233.0.0",
+     "primera": "50.233.0.1",
+     "ultima": "50.233.255.254",
+     "broadcast": "50.233.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 235,
+     "indice": 234,
+     "red": "50.234.0.0",
+     "primera": "50.234.0.1",
+     "ultima": "50.234.255.254",
+     "broadcast": "50.234.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 236,
+     "indice": 235,
+     "red": "50.235.0.0",
+     "primera": "50.235.0.1",
+     "ultima": "50.235.255.254",
+     "broadcast": "50.235.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 237,
+     "indice": 236,
+     "red": "50.236.0.0",
+     "primera": "50.236.0.1",
+     "ultima": "50.236.255.254",
+     "broadcast": "50.236.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 238,
+     "indice": 237,
+     "red": "50.237.0.0",
+     "primera": "50.237.0.1",
+     "ultima": "50.237.255.254",
+     "broadcast": "50.237.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 239,
+     "indice": 238,
+     "red": "50.238.0.0",
+     "primera": "50.238.0.1",
+     "ultima": "50.238.255.254",
+     "broadcast": "50.238.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 240,
+     "indice": 239,
+     "red": "50.239.0.0",
+     "primera": "50.239.0.1",
+     "ultima": "50.239.255.254",
+     "broadcast": "50.239.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 241,
+     "indice": 240,
+     "red": "50.240.0.0",
+     "primera": "50.240.0.1",
+     "ultima": "50.240.255.254",
+     "broadcast": "50.240.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 242,
+     "indice": 241,
+     "red": "50.241.0.0",
+     "primera": "50.241.0.1",
+     "ultima": "50.241.255.254",
+     "broadcast": "50.241.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 243,
+     "indice": 242,
+     "red": "50.242.0.0",
+     "primera": "50.242.0.1",
+     "ultima": "50.242.255.254",
+     "broadcast": "50.242.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 244,
+     "indice": 243,
+     "red": "50.243.0.0",
+     "primera": "50.243.0.1",
+     "ultima": "50.243.255.254",
+     "broadcast": "50.243.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 245,
+     "indice": 244,
+     "red": "50.244.0.0",
+     "primera": "50.244.0.1",
+     "ultima": "50.244.255.254",
+     "broadcast": "50.244.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 246,
+     "indice": 245,
+     "red": "50.245.0.0",
+     "primera": "50.245.0.1",
+     "ultima": "50.245.255.254",
+     "broadcast": "50.245.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 247,
+     "indice": 246,
+     "red": "50.246.0.0",
+     "primera": "50.246.0.1",
+     "ultima": "50.246.255.254",
+     "broadcast": "50.246.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 248,
+     "indice": 247,
+     "red": "50.247.0.0",
+     "primera": "50.247.0.1",
+     "ultima": "50.247.255.254",
+     "broadcast": "50.247.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 249,
+     "indice": 248,
+     "red": "50.248.0.0",
+     "primera": "50.248.0.1",
+     "ultima": "50.248.255.254",
+     "broadcast": "50.248.255.255",
+     "mascara": "255.255.0.0"
+    },
+    {
+     "ordinal": 250,
+     "indice": 249,
+     "red": "50.249.0.0",
+     "primera": "50.249.0.1",
+     "ultima": "50.249.255.254",
+     "broadcast": "50.249.255.255",
+     "mascara": "255.255.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": 100,
+  "tipo": "combinado",
+  "entrada": [
+   "172.30.0.0",
+   100,
+   1000
+  ],
+  "esperado": {
+   "viable": false,
+   "tabla": [
+    {
+     "ordinal": 1,
+     "indice": 0,
+     "red": "10.0.0.0",
+     "primera": "10.0.0.1",
+     "ultima": "10.1.255.254",
+     "broadcast": "10.1.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 2,
+     "indice": 1,
+     "red": "10.2.0.0",
+     "primera": "10.2.0.1",
+     "ultima": "10.3.255.254",
+     "broadcast": "10.3.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 3,
+     "indice": 2,
+     "red": "10.4.0.0",
+     "primera": "10.4.0.1",
+     "ultima": "10.5.255.254",
+     "broadcast": "10.5.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 4,
+     "indice": 3,
+     "red": "10.6.0.0",
+     "primera": "10.6.0.1",
+     "ultima": "10.7.255.254",
+     "broadcast": "10.7.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 5,
+     "indice": 4,
+     "red": "10.8.0.0",
+     "primera": "10.8.0.1",
+     "ultima": "10.9.255.254",
+     "broadcast": "10.9.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 6,
+     "indice": 5,
+     "red": "10.10.0.0",
+     "primera": "10.10.0.1",
+     "ultima": "10.11.255.254",
+     "broadcast": "10.11.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 7,
+     "indice": 6,
+     "red": "10.12.0.0",
+     "primera": "10.12.0.1",
+     "ultima": "10.13.255.254",
+     "broadcast": "10.13.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 8,
+     "indice": 7,
+     "red": "10.14.0.0",
+     "primera": "10.14.0.1",
+     "ultima": "10.15.255.254",
+     "broadcast": "10.15.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 9,
+     "indice": 8,
+     "red": "10.16.0.0",
+     "primera": "10.16.0.1",
+     "ultima": "10.17.255.254",
+     "broadcast": "10.17.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 10,
+     "indice": 9,
+     "red": "10.18.0.0",
+     "primera": "10.18.0.1",
+     "ultima": "10.19.255.254",
+     "broadcast": "10.19.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 11,
+     "indice": 10,
+     "red": "10.20.0.0",
+     "primera": "10.20.0.1",
+     "ultima": "10.21.255.254",
+     "broadcast": "10.21.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 12,
+     "indice": 11,
+     "red": "10.22.0.0",
+     "primera": "10.22.0.1",
+     "ultima": "10.23.255.254",
+     "broadcast": "10.23.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 13,
+     "indice": 12,
+     "red": "10.24.0.0",
+     "primera": "10.24.0.1",
+     "ultima": "10.25.255.254",
+     "broadcast": "10.25.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 14,
+     "indice": 13,
+     "red": "10.26.0.0",
+     "primera": "10.26.0.1",
+     "ultima": "10.27.255.254",
+     "broadcast": "10.27.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 15,
+     "indice": 14,
+     "red": "10.28.0.0",
+     "primera": "10.28.0.1",
+     "ultima": "10.29.255.254",
+     "broadcast": "10.29.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 16,
+     "indice": 15,
+     "red": "10.30.0.0",
+     "primera": "10.30.0.1",
+     "ultima": "10.31.255.254",
+     "broadcast": "10.31.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 17,
+     "indice": 16,
+     "red": "10.32.0.0",
+     "primera": "10.32.0.1",
+     "ultima": "10.33.255.254",
+     "broadcast": "10.33.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 18,
+     "indice": 17,
+     "red": "10.34.0.0",
+     "primera": "10.34.0.1",
+     "ultima": "10.35.255.254",
+     "broadcast": "10.35.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 19,
+     "indice": 18,
+     "red": "10.36.0.0",
+     "primera": "10.36.0.1",
+     "ultima": "10.37.255.254",
+     "broadcast": "10.37.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 20,
+     "indice": 19,
+     "red": "10.38.0.0",
+     "primera": "10.38.0.1",
+     "ultima": "10.39.255.254",
+     "broadcast": "10.39.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 21,
+     "indice": 20,
+     "red": "10.40.0.0",
+     "primera": "10.40.0.1",
+     "ultima": "10.41.255.254",
+     "broadcast": "10.41.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 22,
+     "indice": 21,
+     "red": "10.42.0.0",
+     "primera": "10.42.0.1",
+     "ultima": "10.43.255.254",
+     "broadcast": "10.43.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 23,
+     "indice": 22,
+     "red": "10.44.0.0",
+     "primera": "10.44.0.1",
+     "ultima": "10.45.255.254",
+     "broadcast": "10.45.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 24,
+     "indice": 23,
+     "red": "10.46.0.0",
+     "primera": "10.46.0.1",
+     "ultima": "10.47.255.254",
+     "broadcast": "10.47.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 25,
+     "indice": 24,
+     "red": "10.48.0.0",
+     "primera": "10.48.0.1",
+     "ultima": "10.49.255.254",
+     "broadcast": "10.49.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 26,
+     "indice": 25,
+     "red": "10.50.0.0",
+     "primera": "10.50.0.1",
+     "ultima": "10.51.255.254",
+     "broadcast": "10.51.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 27,
+     "indice": 26,
+     "red": "10.52.0.0",
+     "primera": "10.52.0.1",
+     "ultima": "10.53.255.254",
+     "broadcast": "10.53.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 28,
+     "indice": 27,
+     "red": "10.54.0.0",
+     "primera": "10.54.0.1",
+     "ultima": "10.55.255.254",
+     "broadcast": "10.55.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 29,
+     "indice": 28,
+     "red": "10.56.0.0",
+     "primera": "10.56.0.1",
+     "ultima": "10.57.255.254",
+     "broadcast": "10.57.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 30,
+     "indice": 29,
+     "red": "10.58.0.0",
+     "primera": "10.58.0.1",
+     "ultima": "10.59.255.254",
+     "broadcast": "10.59.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 31,
+     "indice": 30,
+     "red": "10.60.0.0",
+     "primera": "10.60.0.1",
+     "ultima": "10.61.255.254",
+     "broadcast": "10.61.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 32,
+     "indice": 31,
+     "red": "10.62.0.0",
+     "primera": "10.62.0.1",
+     "ultima": "10.63.255.254",
+     "broadcast": "10.63.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 33,
+     "indice": 32,
+     "red": "10.64.0.0",
+     "primera": "10.64.0.1",
+     "ultima": "10.65.255.254",
+     "broadcast": "10.65.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 34,
+     "indice": 33,
+     "red": "10.66.0.0",
+     "primera": "10.66.0.1",
+     "ultima": "10.67.255.254",
+     "broadcast": "10.67.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 35,
+     "indice": 34,
+     "red": "10.68.0.0",
+     "primera": "10.68.0.1",
+     "ultima": "10.69.255.254",
+     "broadcast": "10.69.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 36,
+     "indice": 35,
+     "red": "10.70.0.0",
+     "primera": "10.70.0.1",
+     "ultima": "10.71.255.254",
+     "broadcast": "10.71.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 37,
+     "indice": 36,
+     "red": "10.72.0.0",
+     "primera": "10.72.0.1",
+     "ultima": "10.73.255.254",
+     "broadcast": "10.73.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 38,
+     "indice": 37,
+     "red": "10.74.0.0",
+     "primera": "10.74.0.1",
+     "ultima": "10.75.255.254",
+     "broadcast": "10.75.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 39,
+     "indice": 38,
+     "red": "10.76.0.0",
+     "primera": "10.76.0.1",
+     "ultima": "10.77.255.254",
+     "broadcast": "10.77.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 40,
+     "indice": 39,
+     "red": "10.78.0.0",
+     "primera": "10.78.0.1",
+     "ultima": "10.79.255.254",
+     "broadcast": "10.79.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 41,
+     "indice": 40,
+     "red": "10.80.0.0",
+     "primera": "10.80.0.1",
+     "ultima": "10.81.255.254",
+     "broadcast": "10.81.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 42,
+     "indice": 41,
+     "red": "10.82.0.0",
+     "primera": "10.82.0.1",
+     "ultima": "10.83.255.254",
+     "broadcast": "10.83.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 43,
+     "indice": 42,
+     "red": "10.84.0.0",
+     "primera": "10.84.0.1",
+     "ultima": "10.85.255.254",
+     "broadcast": "10.85.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 44,
+     "indice": 43,
+     "red": "10.86.0.0",
+     "primera": "10.86.0.1",
+     "ultima": "10.87.255.254",
+     "broadcast": "10.87.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 45,
+     "indice": 44,
+     "red": "10.88.0.0",
+     "primera": "10.88.0.1",
+     "ultima": "10.89.255.254",
+     "broadcast": "10.89.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 46,
+     "indice": 45,
+     "red": "10.90.0.0",
+     "primera": "10.90.0.1",
+     "ultima": "10.91.255.254",
+     "broadcast": "10.91.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 47,
+     "indice": 46,
+     "red": "10.92.0.0",
+     "primera": "10.92.0.1",
+     "ultima": "10.93.255.254",
+     "broadcast": "10.93.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 48,
+     "indice": 47,
+     "red": "10.94.0.0",
+     "primera": "10.94.0.1",
+     "ultima": "10.95.255.254",
+     "broadcast": "10.95.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 49,
+     "indice": 48,
+     "red": "10.96.0.0",
+     "primera": "10.96.0.1",
+     "ultima": "10.97.255.254",
+     "broadcast": "10.97.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 50,
+     "indice": 49,
+     "red": "10.98.0.0",
+     "primera": "10.98.0.1",
+     "ultima": "10.99.255.254",
+     "broadcast": "10.99.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 51,
+     "indice": 50,
+     "red": "10.100.0.0",
+     "primera": "10.100.0.1",
+     "ultima": "10.101.255.254",
+     "broadcast": "10.101.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 52,
+     "indice": 51,
+     "red": "10.102.0.0",
+     "primera": "10.102.0.1",
+     "ultima": "10.103.255.254",
+     "broadcast": "10.103.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 53,
+     "indice": 52,
+     "red": "10.104.0.0",
+     "primera": "10.104.0.1",
+     "ultima": "10.105.255.254",
+     "broadcast": "10.105.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 54,
+     "indice": 53,
+     "red": "10.106.0.0",
+     "primera": "10.106.0.1",
+     "ultima": "10.107.255.254",
+     "broadcast": "10.107.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 55,
+     "indice": 54,
+     "red": "10.108.0.0",
+     "primera": "10.108.0.1",
+     "ultima": "10.109.255.254",
+     "broadcast": "10.109.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 56,
+     "indice": 55,
+     "red": "10.110.0.0",
+     "primera": "10.110.0.1",
+     "ultima": "10.111.255.254",
+     "broadcast": "10.111.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 57,
+     "indice": 56,
+     "red": "10.112.0.0",
+     "primera": "10.112.0.1",
+     "ultima": "10.113.255.254",
+     "broadcast": "10.113.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 58,
+     "indice": 57,
+     "red": "10.114.0.0",
+     "primera": "10.114.0.1",
+     "ultima": "10.115.255.254",
+     "broadcast": "10.115.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 59,
+     "indice": 58,
+     "red": "10.116.0.0",
+     "primera": "10.116.0.1",
+     "ultima": "10.117.255.254",
+     "broadcast": "10.117.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 60,
+     "indice": 59,
+     "red": "10.118.0.0",
+     "primera": "10.118.0.1",
+     "ultima": "10.119.255.254",
+     "broadcast": "10.119.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 61,
+     "indice": 60,
+     "red": "10.120.0.0",
+     "primera": "10.120.0.1",
+     "ultima": "10.121.255.254",
+     "broadcast": "10.121.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 62,
+     "indice": 61,
+     "red": "10.122.0.0",
+     "primera": "10.122.0.1",
+     "ultima": "10.123.255.254",
+     "broadcast": "10.123.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 63,
+     "indice": 62,
+     "red": "10.124.0.0",
+     "primera": "10.124.0.1",
+     "ultima": "10.125.255.254",
+     "broadcast": "10.125.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 64,
+     "indice": 63,
+     "red": "10.126.0.0",
+     "primera": "10.126.0.1",
+     "ultima": "10.127.255.254",
+     "broadcast": "10.127.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 65,
+     "indice": 64,
+     "red": "10.128.0.0",
+     "primera": "10.128.0.1",
+     "ultima": "10.129.255.254",
+     "broadcast": "10.129.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 66,
+     "indice": 65,
+     "red": "10.130.0.0",
+     "primera": "10.130.0.1",
+     "ultima": "10.131.255.254",
+     "broadcast": "10.131.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 67,
+     "indice": 66,
+     "red": "10.132.0.0",
+     "primera": "10.132.0.1",
+     "ultima": "10.133.255.254",
+     "broadcast": "10.133.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 68,
+     "indice": 67,
+     "red": "10.134.0.0",
+     "primera": "10.134.0.1",
+     "ultima": "10.135.255.254",
+     "broadcast": "10.135.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 69,
+     "indice": 68,
+     "red": "10.136.0.0",
+     "primera": "10.136.0.1",
+     "ultima": "10.137.255.254",
+     "broadcast": "10.137.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 70,
+     "indice": 69,
+     "red": "10.138.0.0",
+     "primera": "10.138.0.1",
+     "ultima": "10.139.255.254",
+     "broadcast": "10.139.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 71,
+     "indice": 70,
+     "red": "10.140.0.0",
+     "primera": "10.140.0.1",
+     "ultima": "10.141.255.254",
+     "broadcast": "10.141.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 72,
+     "indice": 71,
+     "red": "10.142.0.0",
+     "primera": "10.142.0.1",
+     "ultima": "10.143.255.254",
+     "broadcast": "10.143.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 73,
+     "indice": 72,
+     "red": "10.144.0.0",
+     "primera": "10.144.0.1",
+     "ultima": "10.145.255.254",
+     "broadcast": "10.145.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 74,
+     "indice": 73,
+     "red": "10.146.0.0",
+     "primera": "10.146.0.1",
+     "ultima": "10.147.255.254",
+     "broadcast": "10.147.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 75,
+     "indice": 74,
+     "red": "10.148.0.0",
+     "primera": "10.148.0.1",
+     "ultima": "10.149.255.254",
+     "broadcast": "10.149.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 76,
+     "indice": 75,
+     "red": "10.150.0.0",
+     "primera": "10.150.0.1",
+     "ultima": "10.151.255.254",
+     "broadcast": "10.151.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 77,
+     "indice": 76,
+     "red": "10.152.0.0",
+     "primera": "10.152.0.1",
+     "ultima": "10.153.255.254",
+     "broadcast": "10.153.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 78,
+     "indice": 77,
+     "red": "10.154.0.0",
+     "primera": "10.154.0.1",
+     "ultima": "10.155.255.254",
+     "broadcast": "10.155.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 79,
+     "indice": 78,
+     "red": "10.156.0.0",
+     "primera": "10.156.0.1",
+     "ultima": "10.157.255.254",
+     "broadcast": "10.157.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 80,
+     "indice": 79,
+     "red": "10.158.0.0",
+     "primera": "10.158.0.1",
+     "ultima": "10.159.255.254",
+     "broadcast": "10.159.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 81,
+     "indice": 80,
+     "red": "10.160.0.0",
+     "primera": "10.160.0.1",
+     "ultima": "10.161.255.254",
+     "broadcast": "10.161.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 82,
+     "indice": 81,
+     "red": "10.162.0.0",
+     "primera": "10.162.0.1",
+     "ultima": "10.163.255.254",
+     "broadcast": "10.163.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 83,
+     "indice": 82,
+     "red": "10.164.0.0",
+     "primera": "10.164.0.1",
+     "ultima": "10.165.255.254",
+     "broadcast": "10.165.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 84,
+     "indice": 83,
+     "red": "10.166.0.0",
+     "primera": "10.166.0.1",
+     "ultima": "10.167.255.254",
+     "broadcast": "10.167.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 85,
+     "indice": 84,
+     "red": "10.168.0.0",
+     "primera": "10.168.0.1",
+     "ultima": "10.169.255.254",
+     "broadcast": "10.169.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 86,
+     "indice": 85,
+     "red": "10.170.0.0",
+     "primera": "10.170.0.1",
+     "ultima": "10.171.255.254",
+     "broadcast": "10.171.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 87,
+     "indice": 86,
+     "red": "10.172.0.0",
+     "primera": "10.172.0.1",
+     "ultima": "10.173.255.254",
+     "broadcast": "10.173.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 88,
+     "indice": 87,
+     "red": "10.174.0.0",
+     "primera": "10.174.0.1",
+     "ultima": "10.175.255.254",
+     "broadcast": "10.175.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 89,
+     "indice": 88,
+     "red": "10.176.0.0",
+     "primera": "10.176.0.1",
+     "ultima": "10.177.255.254",
+     "broadcast": "10.177.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 90,
+     "indice": 89,
+     "red": "10.178.0.0",
+     "primera": "10.178.0.1",
+     "ultima": "10.179.255.254",
+     "broadcast": "10.179.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 91,
+     "indice": 90,
+     "red": "10.180.0.0",
+     "primera": "10.180.0.1",
+     "ultima": "10.181.255.254",
+     "broadcast": "10.181.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 92,
+     "indice": 91,
+     "red": "10.182.0.0",
+     "primera": "10.182.0.1",
+     "ultima": "10.183.255.254",
+     "broadcast": "10.183.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 93,
+     "indice": 92,
+     "red": "10.184.0.0",
+     "primera": "10.184.0.1",
+     "ultima": "10.185.255.254",
+     "broadcast": "10.185.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 94,
+     "indice": 93,
+     "red": "10.186.0.0",
+     "primera": "10.186.0.1",
+     "ultima": "10.187.255.254",
+     "broadcast": "10.187.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 95,
+     "indice": 94,
+     "red": "10.188.0.0",
+     "primera": "10.188.0.1",
+     "ultima": "10.189.255.254",
+     "broadcast": "10.189.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 96,
+     "indice": 95,
+     "red": "10.190.0.0",
+     "primera": "10.190.0.1",
+     "ultima": "10.191.255.254",
+     "broadcast": "10.191.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 97,
+     "indice": 96,
+     "red": "10.192.0.0",
+     "primera": "10.192.0.1",
+     "ultima": "10.193.255.254",
+     "broadcast": "10.193.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 98,
+     "indice": 97,
+     "red": "10.194.0.0",
+     "primera": "10.194.0.1",
+     "ultima": "10.195.255.254",
+     "broadcast": "10.195.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 99,
+     "indice": 98,
+     "red": "10.196.0.0",
+     "primera": "10.196.0.1",
+     "ultima": "10.197.255.254",
+     "broadcast": "10.197.255.255",
+     "mascara": "255.254.0.0"
+    },
+    {
+     "ordinal": 100,
+     "indice": 99,
+     "red": "10.198.0.0",
+     "primera": "10.198.0.1",
+     "ultima": "10.199.255.254",
+     "broadcast": "10.199.255.255",
+     "mascara": "255.254.0.0"
+    }
+   ]
+  }
+ },
+ {
+  "n": "D1",
+  "tipo": "numeroHost",
+  "entrada": [
+   "172.16.48.101",
+   "/16"
+  ],
+  "esperado": {
+   "numero": 12389
+  }
+ },
+ {
+  "n": "D2",
+  "tipo": "ipHost",
+  "entrada": [
+   "10.0.0.0",
+   "/8",
+   330108
+  ],
+  "esperado": {
+   "ip": "10.5.9.124"
+  }
+ },
+ {
+  "n": "D3",
+  "tipo": "subredHost",
+  "entrada": [
+   "172.16.81.22",
+   "/20"
+  ],
+  "esperado": {
+   "indice": 5,
+   "ordinal": 6
+  }
+ },
+ {
+  "n": "D4",
+  "tipo": "localizar",
+  "entrada": [
+   "192.168.0.0",
+   "/29",
+   15
+  ],
+  "esperado": {
+   "red": "192.168.0.112",
+   "broadcast": "192.168.0.119"
+  }
+ }
+]

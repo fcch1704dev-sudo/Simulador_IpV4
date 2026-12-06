@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="@ChavezFabrizio">
+<title>Simulador IPv4 · FLSM</title>
+<link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+<header class="top" id="topbar"></header>
+<div class="layout">
+  <aside class="side">
+    <div id="sidebar"></div>
+    <div class="sign"><b>@ChavezFabrizio</b>Comunicación de Datos I<br>UPLA · 2026-II</div>
+  </aside>
+  <main><div class="col">
+    <section id="form" aria-label="Datos de entrada"></section>
+    <section id="step" aria-live="polite" aria-label="Procedimiento"></section>
+  </div></main>
+  <aside class="rail" id="rail" aria-label="Resultado"></aside>
+</div>
+<noscript><p class="empty">Este simulador necesita JavaScript activado.</p></noscript>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

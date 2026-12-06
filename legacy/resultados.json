@@ -1,0 +1,2057 @@
+[
+ {
+  "n": 1,
+  "tipo": "dec2bin",
+  "entrada": [
+   "192.168.1.10"
+  ],
+  "esperado": {
+   "binario": "11000000.10101000.00000001.00001010"
+  },
+  "obtenido": {
+   "binario": "11000000.10101000.00000001.00001010"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 2,
+  "tipo": "dec2bin",
+  "entrada": [
+   "192.168.100.254"
+  ],
+  "esperado": {
+   "binario": "11000000.10101000.01100100.11111110"
+  },
+  "obtenido": {
+   "binario": "11000000.10101000.01100100.11111110"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 3,
+  "tipo": "dec2bin",
+  "entrada": [
+   "172.16.25.130"
+  ],
+  "esperado": {
+   "binario": "10101100.00010000.00011001.10000010"
+  },
+  "obtenido": {
+   "binario": "10101100.00010000.00011001.10000010"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 4,
+  "tipo": "dec2bin",
+  "entrada": [
+   "172.31.200.75"
+  ],
+  "esperado": {
+   "binario": "10101100.00011111.11001000.01001011"
+  },
+  "obtenido": {
+   "binario": "10101100.00011111.11001000.01001011"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 5,
+  "tipo": "dec2bin",
+  "entrada": [
+   "10.20.30.40"
+  ],
+  "esperado": {
+   "binario": "00001010.00010100.00011110.00101000"
+  },
+  "obtenido": {
+   "binario": "00001010.00010100.00011110.00101000"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 6,
+  "tipo": "dec2bin",
+  "entrada": [
+   "10.128.64.32"
+  ],
+  "esperado": {
+   "binario": "00001010.10000000.01000000.00100000"
+  },
+  "obtenido": {
+   "binario": "00001010.10000000.01000000.00100000"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 7,
+  "tipo": "dec2bin",
+  "entrada": [
+   "8.8.4.4"
+  ],
+  "esperado": {
+   "binario": "00001000.00001000.00000100.00000100"
+  },
+  "obtenido": {
+   "binario": "00001000.00001000.00000100.00000100"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 8,
+  "tipo": "dec2bin",
+  "entrada": [
+   "200.45.150.225"
+  ],
+  "esperado": {
+   "binario": "11001000.00101101.10010110.11100001"
+  },
+  "obtenido": {
+   "binario": "11001000.00101101.10010110.11100001"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 9,
+  "tipo": "dec2bin",
+  "entrada": [
+   "150.100.50.25"
+  ],
+  "esperado": {
+   "binario": "10010110.01100100.00110010.00011001"
+  },
+  "obtenido": {
+   "binario": "10010110.01100100.00110010.00011001"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 10,
+  "tipo": "dec2bin",
+  "entrada": [
+   "223.255.128.127"
+  ],
+  "esperado": {
+   "binario": "11011111.11111111.10000000.01111111"
+  },
+  "obtenido": {
+   "binario": "11011111.11111111.10000000.01111111"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 11,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11000000.10101000.00000001.00010100"
+  ],
+  "esperado": {
+   "decimal": "192.168.1.20"
+  },
+  "obtenido": {
+   "decimal": "192.168.1.20"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 12,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10101100.00010000.00100000.01100100"
+  ],
+  "esperado": {
+   "decimal": "172.16.32.100"
+  },
+  "obtenido": {
+   "decimal": "172.16.32.100"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 13,
+  "tipo": "bin2dec",
+  "entrada": [
+   "00001010.00000001.00000010.00000011"
+  ],
+  "esperado": {
+   "decimal": "10.1.2.3"
+  },
+  "obtenido": {
+   "decimal": "10.1.2.3"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 14,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11001000.01100100.00110010.00011001"
+  ],
+  "esperado": {
+   "decimal": "200.100.50.25"
+  },
+  "obtenido": {
+   "decimal": "200.100.50.25"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 15,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10010110.00110010.01100100.11001000"
+  ],
+  "esperado": {
+   "decimal": "150.50.100.200"
+  },
+  "obtenido": {
+   "decimal": "150.50.100.200"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 16,
+  "tipo": "bin2dec",
+  "entrada": [
+   "00001000.00001000.00001000.00001000"
+  ],
+  "esperado": {
+   "decimal": "8.8.8.8"
+  },
+  "obtenido": {
+   "decimal": "8.8.8.8"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 17,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11000000.10101000.11111111.11111110"
+  ],
+  "esperado": {
+   "decimal": "192.168.255.254"
+  },
+  "obtenido": {
+   "decimal": "192.168.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 18,
+  "tipo": "bin2dec",
+  "entrada": [
+   "10101100.00011111.10000000.01000000"
+  ],
+  "esperado": {
+   "decimal": "172.31.128.64"
+  },
+  "obtenido": {
+   "decimal": "172.31.128.64"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 19,
+  "tipo": "bin2dec",
+  "entrada": [
+   "01100100.00101000.00010100.00001010"
+  ],
+  "esperado": {
+   "decimal": "100.40.20.10"
+  },
+  "obtenido": {
+   "decimal": "100.40.20.10"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 20,
+  "tipo": "bin2dec",
+  "entrada": [
+   "11011111.11001000.01100100.00110010"
+  ],
+  "esperado": {
+   "decimal": "223.200.100.50"
+  },
+  "obtenido": {
+   "decimal": "223.200.100.50"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 21,
+  "tipo": "clase",
+  "entrada": [
+   "10.25.30.45"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Privada",
+   "red": "10.0.0.0"
+  },
+  "obtenido": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Privada",
+   "red": "10.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 22,
+  "tipo": "clase",
+  "entrada": [
+   "11.20.50.100"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "11.0.0.0"
+  },
+  "obtenido": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "11.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 23,
+  "tipo": "clase",
+  "entrada": [
+   "172.16.50.25"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.16.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.16.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 24,
+  "tipo": "clase",
+  "entrada": [
+   "172.31.100.200"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.31.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Privada",
+   "red": "172.31.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 25,
+  "tipo": "clase",
+  "entrada": [
+   "172.32.10.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "172.32.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "172.32.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 26,
+  "tipo": "clase",
+  "entrada": [
+   "192.168.25.150"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Privada",
+   "red": "192.168.25.0"
+  },
+  "obtenido": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Privada",
+   "red": "192.168.25.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 27,
+  "tipo": "clase",
+  "entrada": [
+   "192.169.10.100"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.169.10.0"
+  },
+  "obtenido": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.169.10.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 28,
+  "tipo": "clase",
+  "entrada": [
+   "8.8.8.8"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "8.0.0.0"
+  },
+  "obtenido": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "8.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 29,
+  "tipo": "clase",
+  "entrada": [
+   "150.25.100.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "150.25.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "150.25.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 30,
+  "tipo": "clase",
+  "entrada": [
+   "200.100.50.25"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "200.100.50.0"
+  },
+  "obtenido": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "200.100.50.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 31,
+  "tipo": "clase",
+  "entrada": [
+   "126.200.150.100"
+  ],
+  "esperado": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "126.0.0.0"
+  },
+  "obtenido": {
+   "clase": "A",
+   "prefijo": 8,
+   "tipo": "Pública",
+   "red": "126.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 32,
+  "tipo": "clase",
+  "entrada": [
+   "128.15.20.30"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "128.15.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "128.15.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 33,
+  "tipo": "clase",
+  "entrada": [
+   "191.200.100.50"
+  ],
+  "esperado": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "191.200.0.0"
+  },
+  "obtenido": {
+   "clase": "B",
+   "prefijo": 16,
+   "tipo": "Pública",
+   "red": "191.200.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 34,
+  "tipo": "clase",
+  "entrada": [
+   "192.167.50.20"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.167.50.0"
+  },
+  "obtenido": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "192.167.50.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 35,
+  "tipo": "clase",
+  "entrada": [
+   "223.100.200.150"
+  ],
+  "esperado": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "223.100.200.0"
+  },
+  "obtenido": {
+   "clase": "C",
+   "prefijo": 24,
+   "tipo": "Pública",
+   "red": "223.100.200.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 36,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.10.0",
+   "/25"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.128",
+   "prefijo": 25,
+   "subredes": 2,
+   "utilizables": 126,
+   "salto": 128,
+   "octeto": 4
+  },
+  "obtenido": {
+   "mascara": "255.255.255.128",
+   "prefijo": 25,
+   "subredes": 2,
+   "utilizables": 126,
+   "salto": 128,
+   "octeto": 4
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 37,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.20.0",
+   "/26"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.192",
+   "prefijo": 26,
+   "subredes": 4,
+   "utilizables": 62,
+   "salto": 64,
+   "octeto": 4
+  },
+  "obtenido": {
+   "mascara": "255.255.255.192",
+   "prefijo": 26,
+   "subredes": 4,
+   "utilizables": 62,
+   "salto": 64,
+   "octeto": 4
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 38,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.30.0",
+   "/27"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.224",
+   "prefijo": 27,
+   "subredes": 8,
+   "utilizables": 30,
+   "salto": 32,
+   "octeto": 4
+  },
+  "obtenido": {
+   "mascara": "255.255.255.224",
+   "prefijo": 27,
+   "subredes": 8,
+   "utilizables": 30,
+   "salto": 32,
+   "octeto": 4
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 39,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.40.0",
+   "255.255.255.240"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.240",
+   "prefijo": 28,
+   "subredes": 16,
+   "utilizables": 14,
+   "salto": 16,
+   "octeto": 4
+  },
+  "obtenido": {
+   "mascara": "255.255.255.240",
+   "prefijo": 28,
+   "subredes": 16,
+   "utilizables": 14,
+   "salto": 16,
+   "octeto": 4
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 40,
+  "tipo": "mascara",
+  "entrada": [
+   "192.168.50.0",
+   "255.255.255.248"
+  ],
+  "esperado": {
+   "mascara": "255.255.255.248",
+   "prefijo": 29,
+   "subredes": 32,
+   "utilizables": 6,
+   "salto": 8,
+   "octeto": 4
+  },
+  "obtenido": {
+   "mascara": "255.255.255.248",
+   "prefijo": 29,
+   "subredes": 32,
+   "utilizables": 6,
+   "salto": 8,
+   "octeto": 4
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 41,
+  "tipo": "mascara",
+  "entrada": [
+   "172.16.0.0",
+   "/17"
+  ],
+  "esperado": {
+   "mascara": "255.255.128.0",
+   "prefijo": 17,
+   "subredes": 2,
+   "utilizables": 32766,
+   "salto": 128,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.128.0",
+   "prefijo": 17,
+   "subredes": 2,
+   "utilizables": 32766,
+   "salto": 128,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 42,
+  "tipo": "mascara",
+  "entrada": [
+   "172.20.0.0",
+   "/19"
+  ],
+  "esperado": {
+   "mascara": "255.255.224.0",
+   "prefijo": 19,
+   "subredes": 8,
+   "utilizables": 8190,
+   "salto": 32,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.224.0",
+   "prefijo": 19,
+   "subredes": 8,
+   "utilizables": 8190,
+   "salto": 32,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 43,
+  "tipo": "mascara",
+  "entrada": [
+   "172.25.0.0",
+   "255.255.240.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 16,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 16,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 44,
+  "tipo": "mascara",
+  "entrada": [
+   "150.50.0.0",
+   "255.255.252.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.252.0",
+   "prefijo": 22,
+   "subredes": 64,
+   "utilizables": 1022,
+   "salto": 4,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.252.0",
+   "prefijo": 22,
+   "subredes": 64,
+   "utilizables": 1022,
+   "salto": 4,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 45,
+  "tipo": "mascara",
+  "entrada": [
+   "180.100.0.0",
+   "/23"
+  ],
+  "esperado": {
+   "mascara": "255.255.254.0",
+   "prefijo": 23,
+   "subredes": 128,
+   "utilizables": 510,
+   "salto": 2,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.254.0",
+   "prefijo": 23,
+   "subredes": 128,
+   "utilizables": 510,
+   "salto": 2,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 46,
+  "tipo": "mascara",
+  "entrada": [
+   "10.0.0.0",
+   "/10"
+  ],
+  "esperado": {
+   "mascara": "255.192.0.0",
+   "prefijo": 10,
+   "subredes": 4,
+   "utilizables": 4194302,
+   "salto": 64,
+   "octeto": 2
+  },
+  "obtenido": {
+   "mascara": "255.192.0.0",
+   "prefijo": 10,
+   "subredes": 4,
+   "utilizables": 4194302,
+   "salto": 64,
+   "octeto": 2
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 47,
+  "tipo": "mascara",
+  "entrada": [
+   "20.0.0.0",
+   "/12"
+  ],
+  "esperado": {
+   "mascara": "255.240.0.0",
+   "prefijo": 12,
+   "subredes": 16,
+   "utilizables": 1048574,
+   "salto": 16,
+   "octeto": 2
+  },
+  "obtenido": {
+   "mascara": "255.240.0.0",
+   "prefijo": 12,
+   "subredes": 16,
+   "utilizables": 1048574,
+   "salto": 16,
+   "octeto": 2
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 48,
+  "tipo": "mascara",
+  "entrada": [
+   "30.0.0.0",
+   "255.248.0.0"
+  ],
+  "esperado": {
+   "mascara": "255.248.0.0",
+   "prefijo": 13,
+   "subredes": 32,
+   "utilizables": 524286,
+   "salto": 8,
+   "octeto": 2
+  },
+  "obtenido": {
+   "mascara": "255.248.0.0",
+   "prefijo": 13,
+   "subredes": 32,
+   "utilizables": 524286,
+   "salto": 8,
+   "octeto": 2
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 49,
+  "tipo": "mascara",
+  "entrada": [
+   "40.0.0.0",
+   "255.255.0.0"
+  ],
+  "esperado": {
+   "mascara": "255.255.0.0",
+   "prefijo": 16,
+   "subredes": 256,
+   "utilizables": 65534,
+   "salto": 1,
+   "octeto": 2
+  },
+  "obtenido": {
+   "mascara": "255.255.0.0",
+   "prefijo": 16,
+   "subredes": 256,
+   "utilizables": 65534,
+   "salto": 1,
+   "octeto": 2
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 50,
+  "tipo": "mascara",
+  "entrada": [
+   "50.0.0.0",
+   "/20"
+  ],
+  "esperado": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 4096,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  },
+  "obtenido": {
+   "mascara": "255.255.240.0",
+   "prefijo": 20,
+   "subredes": 4096,
+   "utilizables": 4094,
+   "salto": 16,
+   "octeto": 3
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 51,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.1.75",
+   "/26"
+  ],
+  "esperado": {
+   "red": "192.168.1.64",
+   "broadcast": "192.168.1.127",
+   "primera": "192.168.1.65",
+   "ultima": "192.168.1.126"
+  },
+  "obtenido": {
+   "red": "192.168.1.64",
+   "broadcast": "192.168.1.127",
+   "primera": "192.168.1.65",
+   "ultima": "192.168.1.126"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 52,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.10.145",
+   "/27"
+  ],
+  "esperado": {
+   "red": "192.168.10.128",
+   "broadcast": "192.168.10.159",
+   "primera": "192.168.10.129",
+   "ultima": "192.168.10.158"
+  },
+  "obtenido": {
+   "red": "192.168.10.128",
+   "broadcast": "192.168.10.159",
+   "primera": "192.168.10.129",
+   "ultima": "192.168.10.158"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 53,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.20.190",
+   "/28"
+  ],
+  "esperado": {
+   "red": "192.168.20.176",
+   "broadcast": "192.168.20.191",
+   "primera": "192.168.20.177",
+   "ultima": "192.168.20.190"
+  },
+  "obtenido": {
+   "red": "192.168.20.176",
+   "broadcast": "192.168.20.191",
+   "primera": "192.168.20.177",
+   "ultima": "192.168.20.190"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 54,
+  "tipo": "analizar",
+  "entrada": [
+   "192.168.30.220",
+   "/29"
+  ],
+  "esperado": {
+   "red": "192.168.30.216",
+   "broadcast": "192.168.30.223",
+   "primera": "192.168.30.217",
+   "ultima": "192.168.30.222"
+  },
+  "obtenido": {
+   "red": "192.168.30.216",
+   "broadcast": "192.168.30.223",
+   "primera": "192.168.30.217",
+   "ultima": "192.168.30.222"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 55,
+  "tipo": "analizar",
+  "entrada": [
+   "200.50.100.110",
+   "/25"
+  ],
+  "esperado": {
+   "red": "200.50.100.0",
+   "broadcast": "200.50.100.127",
+   "primera": "200.50.100.1",
+   "ultima": "200.50.100.126"
+  },
+  "obtenido": {
+   "red": "200.50.100.0",
+   "broadcast": "200.50.100.127",
+   "primera": "200.50.100.1",
+   "ultima": "200.50.100.126"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 56,
+  "tipo": "analizar",
+  "entrada": [
+   "172.16.150.25",
+   "/17"
+  ],
+  "esperado": {
+   "red": "172.16.128.0",
+   "broadcast": "172.16.255.255",
+   "primera": "172.16.128.1",
+   "ultima": "172.16.255.254"
+  },
+  "obtenido": {
+   "red": "172.16.128.0",
+   "broadcast": "172.16.255.255",
+   "primera": "172.16.128.1",
+   "ultima": "172.16.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 57,
+  "tipo": "analizar",
+  "entrada": [
+   "172.20.75.130",
+   "/18"
+  ],
+  "esperado": {
+   "red": "172.20.64.0",
+   "broadcast": "172.20.127.255",
+   "primera": "172.20.64.1",
+   "ultima": "172.20.127.254"
+  },
+  "obtenido": {
+   "red": "172.20.64.0",
+   "broadcast": "172.20.127.255",
+   "primera": "172.20.64.1",
+   "ultima": "172.20.127.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 58,
+  "tipo": "analizar",
+  "entrada": [
+   "172.25.100.200",
+   "/20"
+  ],
+  "esperado": {
+   "red": "172.25.96.0",
+   "broadcast": "172.25.111.255",
+   "primera": "172.25.96.1",
+   "ultima": "172.25.111.254"
+  },
+  "obtenido": {
+   "red": "172.25.96.0",
+   "broadcast": "172.25.111.255",
+   "primera": "172.25.96.1",
+   "ultima": "172.25.111.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 59,
+  "tipo": "analizar",
+  "entrada": [
+   "150.50.45.180",
+   "/22"
+  ],
+  "esperado": {
+   "red": "150.50.44.0",
+   "broadcast": "150.50.47.255",
+   "primera": "150.50.44.1",
+   "ultima": "150.50.47.254"
+  },
+  "obtenido": {
+   "red": "150.50.44.0",
+   "broadcast": "150.50.47.255",
+   "primera": "150.50.44.1",
+   "ultima": "150.50.47.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 60,
+  "tipo": "analizar",
+  "entrada": [
+   "180.100.125.150",
+   "/23"
+  ],
+  "esperado": {
+   "red": "180.100.124.0",
+   "broadcast": "180.100.125.255",
+   "primera": "180.100.124.1",
+   "ultima": "180.100.125.254"
+  },
+  "obtenido": {
+   "red": "180.100.124.0",
+   "broadcast": "180.100.125.255",
+   "primera": "180.100.124.1",
+   "ultima": "180.100.125.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 61,
+  "tipo": "analizar",
+  "entrada": [
+   "10.150.25.100",
+   "/10"
+  ],
+  "esperado": {
+   "red": "10.128.0.0",
+   "broadcast": "10.191.255.255",
+   "primera": "10.128.0.1",
+   "ultima": "10.191.255.254"
+  },
+  "obtenido": {
+   "red": "10.128.0.0",
+   "broadcast": "10.191.255.255",
+   "primera": "10.128.0.1",
+   "ultima": "10.191.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 62,
+  "tipo": "analizar",
+  "entrada": [
+   "10.75.150.200",
+   "/12"
+  ],
+  "esperado": {
+   "red": "10.64.0.0",
+   "broadcast": "10.79.255.255",
+   "primera": "10.64.0.1",
+   "ultima": "10.79.255.254"
+  },
+  "obtenido": {
+   "red": "10.64.0.0",
+   "broadcast": "10.79.255.255",
+   "primera": "10.64.0.1",
+   "ultima": "10.79.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 63,
+  "tipo": "analizar",
+  "entrada": [
+   "20.45.200.150",
+   "/13"
+  ],
+  "esperado": {
+   "red": "20.40.0.0",
+   "broadcast": "20.47.255.255",
+   "primera": "20.40.0.1",
+   "ultima": "20.47.255.254"
+  },
+  "obtenido": {
+   "red": "20.40.0.0",
+   "broadcast": "20.47.255.255",
+   "primera": "20.40.0.1",
+   "ultima": "20.47.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 64,
+  "tipo": "analizar",
+  "entrada": [
+   "50.125.200.175",
+   "/18"
+  ],
+  "esperado": {
+   "red": "50.125.192.0",
+   "broadcast": "50.125.255.255",
+   "primera": "50.125.192.1",
+   "ultima": "50.125.255.254"
+  },
+  "obtenido": {
+   "red": "50.125.192.0",
+   "broadcast": "50.125.255.255",
+   "primera": "50.125.192.1",
+   "ultima": "50.125.255.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 65,
+  "tipo": "analizar",
+  "entrada": [
+   "100.50.125.200",
+   "/21"
+  ],
+  "esperado": {
+   "red": "100.50.120.0",
+   "broadcast": "100.50.127.255",
+   "primera": "100.50.120.1",
+   "ultima": "100.50.127.254"
+  },
+  "obtenido": {
+   "red": "100.50.120.0",
+   "broadcast": "100.50.127.255",
+   "primera": "100.50.120.1",
+   "ultima": "100.50.127.254"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 66,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.1.0",
+   2
+  ],
+  "esperado": "2 filas",
+  "obtenido": {
+   "tabla": "2 filas; 1.ª 192.168.1.0 … últ. 192.168.1.255",
+   "mascara": "255.255.255.128"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 67,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.10.0",
+   4
+  ],
+  "esperado": "4 filas",
+  "obtenido": {
+   "tabla": "4 filas; 1.ª 192.168.10.0 … últ. 192.168.10.255",
+   "mascara": "255.255.255.192"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 68,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.20.0",
+   6
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 192.168.20.0 … últ. 192.168.20.255",
+   "mascara": "255.255.255.224"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 69,
+  "tipo": "subredes",
+  "entrada": [
+   "192.168.30.0",
+   12
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 192.168.30.0 … últ. 192.168.30.255",
+   "mascara": "255.255.255.240"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 70,
+  "tipo": "subredes",
+  "entrada": [
+   "200.100.50.0",
+   25
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 200.100.50.0 … últ. 200.100.50.255",
+   "mascara": "255.255.255.248"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 71,
+  "tipo": "subredes",
+  "entrada": [
+   "172.16.0.0",
+   5
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 172.16.0.0 … últ. 172.16.255.255",
+   "mascara": "255.255.224.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 72,
+  "tipo": "subredes",
+  "entrada": [
+   "172.20.0.0",
+   12
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 172.20.0.0 … últ. 172.20.255.255",
+   "mascara": "255.255.240.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 73,
+  "tipo": "subredes",
+  "entrada": [
+   "172.25.0.0",
+   30
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 172.25.0.0 … últ. 172.25.255.255",
+   "mascara": "255.255.248.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 74,
+  "tipo": "subredes",
+  "entrada": [
+   "150.100.0.0",
+   60
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 150.100.0.0 … últ. 150.100.255.255",
+   "mascara": "255.255.252.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 75,
+  "tipo": "subredes",
+  "entrada": [
+   "180.50.0.0",
+   120
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 180.50.0.0 … últ. 180.50.255.255",
+   "mascara": "255.255.254.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 76,
+  "tipo": "subredes",
+  "entrada": [
+   "10.0.0.0",
+   10
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 10.0.0.0 … últ. 10.255.255.255",
+   "mascara": "255.240.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 77,
+  "tipo": "subredes",
+  "entrada": [
+   "20.0.0.0",
+   25
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 20.0.0.0 … últ. 20.255.255.255",
+   "mascara": "255.248.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 78,
+  "tipo": "subredes",
+  "entrada": [
+   "30.0.0.0",
+   100
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 30.0.0.0 … últ. 30.255.255.255",
+   "mascara": "255.254.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 79,
+  "tipo": "subredes",
+  "entrada": [
+   "40.0.0.0",
+   250
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 40.0.0.0 … últ. 40.255.255.255",
+   "mascara": "255.255.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 80,
+  "tipo": "subredes",
+  "entrada": [
+   "50.0.0.0",
+   500
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 50.0.0.0 … últ. 50.255.255.255",
+   "mascara": "255.255.128.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 81,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.10.0",
+   14
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 192.168.10.0 … últ. 192.168.10.255",
+   "mascara": "255.255.255.240"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 82,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.20.0",
+   25
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 192.168.20.0 … últ. 192.168.20.255",
+   "mascara": "255.255.255.224"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 83,
+  "tipo": "hosts",
+  "entrada": [
+   "192.168.30.0",
+   50
+  ],
+  "esperado": "4 filas",
+  "obtenido": {
+   "tabla": "4 filas; 1.ª 192.168.30.0 … últ. 192.168.30.255",
+   "mascara": "255.255.255.192"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 84,
+  "tipo": "hosts",
+  "entrada": [
+   "200.50.100.0",
+   100
+  ],
+  "esperado": "2 filas",
+  "obtenido": {
+   "tabla": "2 filas; 1.ª 200.50.100.0 … últ. 200.50.100.255",
+   "mascara": "255.255.255.128"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 85,
+  "tipo": "hosts",
+  "entrada": [
+   "172.16.0.0",
+   200
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 172.16.0.0 … últ. 172.16.255.255",
+   "mascara": "255.255.255.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 86,
+  "tipo": "hosts",
+  "entrada": [
+   "172.20.0.0",
+   500
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 172.20.0.0 … últ. 172.20.255.255",
+   "mascara": "255.255.254.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 87,
+  "tipo": "hosts",
+  "entrada": [
+   "150.100.0.0",
+   1000
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 150.100.0.0 … últ. 150.100.255.255",
+   "mascara": "255.255.252.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 88,
+  "tipo": "hosts",
+  "entrada": [
+   "10.0.0.0",
+   2000
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 10.0.0.0 … últ. 10.255.255.255",
+   "mascara": "255.255.248.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 89,
+  "tipo": "hosts",
+  "entrada": [
+   "20.0.0.0",
+   5000
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 20.0.0.0 … últ. 20.255.255.255",
+   "mascara": "255.255.224.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 90,
+  "tipo": "hosts",
+  "entrada": [
+   "30.0.0.0",
+   10000
+  ],
+  "esperado": "7 filas",
+  "obtenido": {
+   "tabla": "7 filas; 1.ª 30.0.0.0 … últ. 30.255.255.255",
+   "mascara": "255.255.192.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 91,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.10.0",
+   6,
+   25
+  ],
+  "esperado": "6 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "6 filas; 1.ª 192.168.10.0 … últ. 192.168.10.191",
+   "red": "192.168.10.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 92,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.20.0",
+   8,
+   30
+  ],
+  "esperado": "8 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "8 filas; 1.ª 192.168.20.0 … últ. 192.168.20.255",
+   "red": "192.168.20.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 93,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.30.0",
+   12,
+   14
+  ],
+  "esperado": "12 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "12 filas; 1.ª 192.168.30.0 … últ. 192.168.30.191",
+   "red": "192.168.30.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 94,
+  "tipo": "combinado",
+  "entrada": [
+   "192.168.40.0",
+   10,
+   25
+  ],
+  "esperado": "10 filas",
+  "obtenido": {
+   "viable": false,
+   "tabla": "10 filas; 1.ª 172.16.0.0 … últ. 172.16.159.255",
+   "red": "172.16.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 95,
+  "tipo": "combinado",
+  "entrada": [
+   "200.50.100.0",
+   20,
+   6
+  ],
+  "esperado": "20 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "20 filas; 1.ª 200.50.100.0 … últ. 200.50.100.159",
+   "red": "200.50.100.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 96,
+  "tipo": "combinado",
+  "entrada": [
+   "172.16.0.0",
+   25,
+   1000
+  ],
+  "esperado": "25 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "25 filas; 1.ª 172.16.0.0 … últ. 172.16.199.255",
+   "red": "172.16.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 97,
+  "tipo": "combinado",
+  "entrada": [
+   "150.100.0.0",
+   40,
+   500
+  ],
+  "esperado": "40 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "40 filas; 1.ª 150.100.0.0 … últ. 150.100.159.255",
+   "red": "150.100.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 98,
+  "tipo": "combinado",
+  "entrada": [
+   "10.0.0.0",
+   100,
+   10000
+  ],
+  "esperado": "100 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "100 filas; 1.ª 10.0.0.0 … últ. 10.199.255.255",
+   "red": "10.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 99,
+  "tipo": "combinado",
+  "entrada": [
+   "50.0.0.0",
+   250,
+   5000
+  ],
+  "esperado": "250 filas",
+  "obtenido": {
+   "viable": true,
+   "tabla": "250 filas; 1.ª 50.0.0.0 … últ. 50.249.255.255",
+   "red": "50.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": 100,
+  "tipo": "combinado",
+  "entrada": [
+   "172.30.0.0",
+   100,
+   1000
+  ],
+  "esperado": "100 filas",
+  "obtenido": {
+   "viable": false,
+   "tabla": "100 filas; 1.ª 10.0.0.0 … últ. 10.199.255.255",
+   "red": "10.0.0.0"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": "D1",
+  "tipo": "numeroHost",
+  "entrada": [
+   "172.16.48.101",
+   "/16"
+  ],
+  "esperado": {
+   "numero": 12389
+  },
+  "obtenido": {
+   "numero": 12389
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": "D2",
+  "tipo": "ipHost",
+  "entrada": [
+   "10.0.0.0",
+   "/8",
+   330108
+  ],
+  "esperado": {
+   "ip": "10.5.9.124"
+  },
+  "obtenido": {
+   "ip": "10.5.9.124"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": "D3",
+  "tipo": "subredHost",
+  "entrada": [
+   "172.16.81.22",
+   "/20"
+  ],
+  "esperado": {
+   "indice": 5,
+   "ordinal": 6
+  },
+  "obtenido": {
+   "indice": 5,
+   "ordinal": 6
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": "D4",
+  "tipo": "localizar",
+  "entrada": [
+   "192.168.0.0",
+   "/29",
+   15
+  ],
+  "esperado": {
+   "red": "192.168.0.112",
+   "broadcast": "192.168.0.119"
+  },
+  "obtenido": {
+   "red": "192.168.0.112",
+   "broadcast": "192.168.0.119"
+  },
+  "ok": true,
+  "detalle": null
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "IP con octeto > 255",
+  "ok": true,
+  "detalle": "El octeto 4 (300) es mayor que 255."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "IP incompleta",
+  "ok": true,
+  "detalle": "\"192.168.1\" no tiene el formato de una IPv4 (cuatro números separados por puntos)."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "IP con letras",
+  "ok": true,
+  "detalle": "\"192.abc.1.1\" no tiene el formato de una IPv4 (cuatro números separados por puntos)."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Máscara no contigua",
+  "ok": true,
+  "detalle": "La máscara 255.255.0.255 no es válida: los unos deben ser contiguos (11111111.11111111.00000000.11111111)."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Prefijo /31 sin hosts",
+  "ok": true,
+  "detalle": "El prefijo /31 no es válido para subnetting (use /1 a /30)."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Prefijo menor que la clase",
+  "ok": true,
+  "detalle": "El prefijo /20 es menor que la máscara original /24 de la clase C; eso sería superneteo, no subnetting."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Binario con 7 bits",
+  "ok": true,
+  "detalle": "Ingrese 32 bits en cuatro grupos de 8 separados por puntos (ej. 11000000.10101000.00000001.00010100)."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Clase D en subnetting",
+  "ok": true,
+  "detalle": "224.0.0.0 es clase D; el subnetting clásico solo usa clases A, B y C."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Subredes imposibles en clase C",
+  "ok": true,
+  "detalle": "La cantidad de subredes no puede ser mayor que 64."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Hosts fuera de rango en clase C",
+  "ok": true,
+  "detalle": "La cantidad de hosts no puede ser mayor que 126."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Número de host fuera de rango",
+  "ok": true,
+  "detalle": "El número de host no puede ser mayor que 254."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Subred N fuera de rango",
+  "ok": true,
+  "detalle": "El número de subred no puede ser mayor que 4."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "IP de red como host",
+  "ok": true,
+  "detalle": "192.168.1.64 /26 es la dirección de red (porción de host en ceros), no un host."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Cantidad negativa",
+  "ok": true,
+  "detalle": "La cantidad de hosts debe ser un número entero positivo."
+ },
+ {
+  "n": "INV",
+  "tipo": "invalido",
+  "entrada": "Requerimiento imposible (Ej. 94) detectado",
+  "ok": true,
+  "detalle": "NO VIABLE: 4+5 > 8; propuesta 172.16.0.0 /20"
+ }
+]

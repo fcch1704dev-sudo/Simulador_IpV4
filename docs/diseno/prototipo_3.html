@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<title>Prototipo 3 · Simulador IPv4 FLSM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Tokens de diseño ===== */
+:root { --font: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+  --board: #1E1611; --R: #8B5E3C; --S: #E0A04A; --H: #3A2C22; --R-ink: #F6EBDA; --S-ink: #24180F; --H-ink: #E7D6BE; }
+[data-theme="light"] { --bg: #DCCBB0; --side: #D2BFA1; --line: #C2AC8A; --text: #2B1E15; --muted: #6A5442;
+  --accent: #8B5E3C; --accent-ink: #F3E9D8; --soft: #E3D4BC; --err: #9B3B2A; }
+[data-theme="dark"]  { --bg: #1B140F; --side: #16100C; --line: #3A2C22; --text: #EEE2CF; --muted: #A8927A;
+  --accent: #D49A55; --accent-ink: #1B140F; --soft: #251B14; --err: #F08E74; }
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; font-family: var(--font); background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.6; }
+button { font-family: inherit; }
+
+/* ===== Barra superior: solo lo esencial ===== */
+.top { height: 60px; display: flex; align-items: center; gap: 14px; padding: 0 24px; border-bottom: 1px solid var(--line); }
+.logo { width: 30px; height: 30px; border-radius: 8px; background: var(--S); color: var(--S-ink); display: grid; place-items: center; font-weight: 700; font-size: 12px; }
+.top b { font-size: 15px; letter-spacing: .4px; }
+.top .sp { flex: 1; }
+.link { background: none; border: 0; color: var(--muted); font-size: 13px; cursor: pointer; padding: 6px 8px; border-radius: 8px; }
+.link:hover { color: var(--text); background: var(--soft); }
+
+/* ===== Layout tipo curso: lateral · contenido · resultado ===== */
+.layout { display: grid; grid-template-columns: 290px minmax(0,1fr) 250px; min-height: calc(100% - 60px); }
+
+/* Barra lateral: módulos (requerimientos) y sus pasos */
+aside.side { background: var(--side); border-right: 1px solid var(--line); padding: 22px 18px; }
+.side h2 { font-size: 16px; margin: 0 0 10px; }
+.bar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--accent); transition: width .3s; }
+.pct { font-size: 11px; color: var(--muted); margin: 6px 0 18px; }
+.mod { border-bottom: 1px solid var(--line); }
+.mod > button { width: 100%; display: flex; justify-content: space-between; align-items: center; background: none; border: 0; color: var(--text); padding: 12px 4px; font-size: 13px; font-weight: 600; cursor: pointer; text-align: left; }
+.mod > button span { color: var(--muted); font-weight: 400; }
+.mod ul { list-style: none; margin: 0 0 10px; padding: 0; }
+.mod li { display: flex; align-items: center; gap: 10px; padding: 7px 10px; border-radius: 8px; font-size: 13px; color: var(--muted); cursor: pointer; }
+.mod li:hover { color: var(--text); }
+.mod li.on { background: var(--soft); color: var(--text); font-weight: 600; }
+.mod li .ck { margin-left: auto; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--line); display: grid; place-items: center; font-size: 10px; flex: none; }
+.mod li.done .ck { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+
+/* Contenido central: un paso a la vez */
+main { padding: 36px 48px 60px; }
+.col { max-width: 780px; margin: 0 auto; }
+.eyebrow { font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); }
+main h1 { font-size: 24px; margin: 4px 0 22px; }
+.form { display: flex; gap: 10px; align-items: center; padding-bottom: 22px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.form input { font-family: inherit; font-size: 15px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--soft); color: var(--text); }
+.form input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+#ip { width: 200px; } #mask { width: 80px; }
+.btn { border: 0; border-radius: 999px; padding: 9px 18px; font-size: 13px; font-weight: 600; cursor: pointer; background: var(--accent); color: var(--accent-ink); }
+.btn.ghost { background: none; color: var(--text); border: 1px solid var(--line); }
+.btn:disabled { opacity: .35; cursor: default; }
+.err { width: 100%; color: var(--err); font-size: 12px; margin: 2px 0 0; }
+
+.stephead { margin-top: 28px; display: flex; align-items: baseline; gap: 12px; }
+.stephead .n { font-size: 12px; color: var(--muted); }
+.stephead h3 { font-size: 18px; margin: 0; }
+.why { color: var(--muted); margin: 8px 0 20px; }
+
+/* Tablero: el único bloque oscuro, para que los bits resalten */
+.board { background: var(--board); border-radius: 14px; padding: 16px 18px; }
+[data-theme="dark"] .board { background: #261C15; box-shadow: inset 0 0 0 1px #3A2C22; }
+.brow { display: grid; grid-template-columns: 66px repeat(4, minmax(0,1fr)) 118px; gap: 8px; align-items: center; margin: 6px 0; }
+.brow .l { font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: #A8927A; }
+.brow .d { text-align: right; color: #F6EBDA; font-size: 13px; font-weight: 600; }
+.oct { display: grid; grid-template-columns: repeat(8, minmax(0,1fr)); gap: 2px; }
+.bit { height: 30px; border-radius: 5px; display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+.bit.R { background: var(--R); color: var(--R-ink); } .bit.S { background: var(--S); color: var(--S-ink); }
+.bit.H { background: var(--H); color: var(--H-ink); box-shadow: inset 0 0 0 1px #5A4535; }
+.brow.new .oct { animation: pop .35s ease; } @keyframes pop { from { opacity: 0; transform: translateY(-4px); } }
+.legend { display: flex; gap: 16px; font-size: 11px; color: #CDB89A; margin-top: 10px; }
+.legend span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+.lR::before { background: var(--R); } .lS::before { background: var(--S); } .lH::before { background: var(--H); box-shadow: inset 0 0 0 1px #5A4535; }
+
+.calc { margin-top: 18px; padding-left: 16px; border-left: 3px solid var(--accent); white-space: pre; font-size: 13px; }
+.calc .k { color: var(--accent); font-weight: 700; } .calc .m { color: var(--muted); }
+
+.nav { display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); }
+.nav small { color: var(--muted); }
+
+/* Resumen final */
+.sum .srow { display: grid; grid-template-columns: 100px 1fr; gap: 0 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.sum .a { color: var(--muted); } .sum .b { font-weight: 600; }
+.sum .c { grid-column: 2; font-size: 12px; color: var(--muted); letter-spacing: .3px; }
+.sum .c .s { color: var(--accent); font-weight: 700; }
+
+/* Riel derecho: resultado acumulado, como el índice de una lección */
+aside.rail { padding: 36px 24px; }
+.rail h4 { font-size: 13px; margin: 0 0 14px; font-weight: 600; }
+.rail dl { margin: 0; border-left: 2px solid var(--line); padding-left: 16px; }
+.rail dt { font-size: 11px; color: var(--muted); }
+.rail dd { margin: 0 0 14px; font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+.rail dd.pending { color: var(--line); font-weight: 400; }
+.rail dd.fresh { color: var(--accent); }
+.rail .cp { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 12px; padding: 0; }
+.rail .cp:hover { color: var(--text); }
+.rail .chips { margin-top: 18px; font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">IP</div><b>Simulador IPv4 · FLSM</b>
+  <div class="sp"></div>
+  <button class="link" id="example">Cargar ejemplo del banco</button>
+  <button class="link" id="theme">◐ Oscuro</button>
+</div>
+
+<div class="layout">
+  <aside class="side">
+    <h2>Máscara y red</h2>
+    <div class="bar"><i id="barFill"></i></div>
+    <div class="pct" id="pct"></div>
+    <div id="modules"></div>
+  </aside>
+
+  <main><div class="col">
+    <div class="eyebrow">Módulo 3 · Requerimientos 6, 7 y 11–17</div>
+    <h1>Red, broadcast y hosts de una IP</h1>
+    <form class="form" id="form">
+      <input id="ip" value="192.168.1.75" aria-label="Dirección IP">
+      <input id="mask" value="/26" aria-label="Máscara">
+      <button class="btn" type="submit">Calcular</button>
+      <p class="err" id="err" hidden></p>
+    </form>
+    <div id="content"></div>
+    <div class="nav">
+      <button class="btn ghost" id="prev">← Anterior</button>
+      <small id="count"></small>
+      <button class="btn" id="next">Siguiente →</button>
+    </div>
+  </div></main>
+
+  <aside class="rail">
+    <h4>Resultado</h4>
+    <dl id="result"></dl>
+    <div class="chips">Clase C · Privada</div>
+  </aside>
+</div>
+
+<script>
+/* Prototipo: datos fijos de 192.168.1.75 /26. En el producto los entrega el dominio ya probado. */
+const V = { ip: [192,168,1,75], mask: [255,255,255,192], net: [192,168,1,64], wild: [0,0,0,63], bc: [192,168,1,127] };
+const CLASS_BITS = 24, PREFIX = 26;
+const bin = (o) => o.map((n) => n.toString(2).padStart(8, '0'));
+const zone = (i) => (i < CLASS_BITS ? 'R' : i < PREFIX ? 'S' : 'H');
+
+const MODULES = [
+  { name: 'Conversión', reqs: '1–2' }, { name: 'Clases', reqs: '3–5' },
+  { name: 'Máscara y red', reqs: '6–7, 11–17', active: true },
+  { name: 'Subnetting', reqs: '8–10, 22' }, { name: 'Localizar', reqs: '18–21' },
+];
+
+/* Cada paso declara qué filas del tablero necesita: se muestra solo lo que se explica (revelación progresiva). */
+const STEPS = [
+  { t: 'IP en binario', rows: [['IP', 'ip']], why: 'Las operaciones de red se hacen bit a bit; primero cada octeto se escribe en 8 bits.',
+    calc: '75 = 64 + 8 + 2 + 1  →  <span class="k">01001011</span>', reveals: [] },
+  { t: 'Máscara /26', rows: [['IP', 'ip'], ['Máscara', 'mask']], why: '/26 son 26 unos seguidos de ceros. Los unos marcan la parte de red.',
+    calc: '255.255.255.<span class="k">192</span>   <span class="m">salto = 256 − 192 = 64</span>', reveals: ['mask'] },
+  { t: 'AND → red', rows: [['IP', 'ip'], ['Máscara', 'mask'], ['Red', 'net']], why: 'El AND conserva los bits de red y apaga los de host.',
+    calc: '01001011 AND 11000000 = <span class="k">01000000</span> → 64', reveals: ['net'] },
+  { t: 'OR → broadcast', rows: [['Red', 'net'], ['Wildcard', 'wild'], ['Broadcast', 'bc']], why: 'La wildcard es la máscara invertida; el OR enciende todos los bits de host.',
+    calc: '01000000 OR 00111111 = <span class="k">01111111</span> → 127', reveals: ['bc'] },
+  { t: 'Rango y hosts', rows: null, why: 'La red y el broadcast no se asignan a equipos; lo utilizable queda entre ambos.',
+    calc: 'Primera = red + 1       = <span class="k">192.168.1.65</span>\nÚltima  = broadcast − 1 = <span class="k">192.168.1.126</span>\nHosts   = 2⁶ − 2       = <span class="k">62</span>', reveals: ['range', 'hosts'] },
+  { t: 'Resumen', summary: true, why: 'Todos los datos juntos, con sus bits. La parte de subred (S) va resaltada.', reveals: [] },
+];
+
+const RESULT = [
+  { k: 'mask', t: 'Máscara', v: '255.255.255.192' }, { k: 'net', t: 'Red', v: '192.168.1.64' },
+  { k: 'bc', t: 'Broadcast', v: '192.168.1.127' }, { k: 'range', t: 'Rango', v: '.65 – .126' }, { k: 'hosts', t: 'Hosts', v: '62' },
+];
+
+let current = 0;
+const $ = (id) => document.getElementById(id);
+
+function boardRow([label, key], isNew) {
+  const cells = bin(V[key]).map((b, o) => `<div class="oct">${[...b].map((x, j) => `<div class="bit ${zone(o * 8 + j)}">${x}</div>`).join('')}</div>`).join('');
+  return `<div class="brow${isNew ? ' new' : ''}"><span class="l">${label}</span>${cells}<span class="d">${V[key].join('.')}</span></div>`;
+}
+
+function summaryHtml() {
+  const bits = (o) => bin(o).map((b, k) => [...b].map((x, j) => zone(k * 8 + j) === 'S' ? `<span class="s">${x}</span>` : x).join('')).join('.');
+  const row = (a, b, o) => `<div class="srow"><span class="a">${a}</span><span class="b">${b}</span>${o ? `<span class="c">${bits(o)}</span>` : ''}</div>`;
+  return `<div class="sum">${row('Dirección', '192.168.1.75', V.ip)}${row('Máscara', '255.255.255.192 /26', V.mask)}${row('Wildcard', '0.0.0.63', V.wild)}
+    ${row('Red', '192.168.1.64', V.net)}${row('Primera', '192.168.1.65', [192,168,1,65])}${row('Última', '192.168.1.126', [192,168,1,126])}
+    ${row('Broadcast', '192.168.1.127', V.bc)}${row('Hosts', '62')}${row('Tipo', 'Clase C · Privada')}</div>`;
+}
+
+function render() {
+  const s = STEPS[current], prevRows = current > 0 && STEPS[current - 1].rows ? STEPS[current - 1].rows.map((r) => r[1]) : [];
+  let body = `<div class="stephead"><span class="n">${s.summary ? 'Final' : `Paso ${current + 1}`}</span><h3>${s.t}</h3></div><p class="why">${s.why}</p>`;
+  if (s.summary) body += summaryHtml();
+  if (s.rows) body += `<div class="board">${s.rows.map((r) => boardRow(r, !prevRows.includes(r[1]))).join('')}
+    <div class="legend"><span class="lR">R red (24)</span><span class="lS">S subred (2)</span><span class="lH">H host (6)</span></div></div>`;
+  if (s.calc) body += `<div class="calc">${s.calc}</div>`;
+  $('content').innerHTML = body;
+
+  // Lateral: módulos con sus pasos; solo el módulo activo se despliega
+  $('modules').innerHTML = MODULES.map((m, i) => `<div class="mod"><button>${i + 1}. ${m.name} <span>${m.active ? '⌃' : '⌄'}</span></button>${m.active ? `<ul>${STEPS.map((st, j) =>
+    `<li data-j="${j}" class="${j === current ? 'on' : ''} ${j < current ? 'done' : ''}">${st.summary ? '★' : j + 1}&nbsp; ${st.t}<span class="ck">${j < current ? '✓' : ''}</span></li>`).join('')}</ul>` : ''}</div>`).join('');
+  document.querySelectorAll('.mod li').forEach((li) => (li.onclick = () => { current = +li.dataset.j; render(); }));
+
+  const pct = Math.round((current / (STEPS.length - 1)) * 100);
+  $('barFill').style.width = pct + '%'; $('pct').textContent = `${pct}% completado`;
+
+  // Riel: cada dato aparece cuando el paso que lo calcula ya se mostró
+  const seen = STEPS.slice(0, current + 1).flatMap((x) => x.reveals);
+  $('result').innerHTML = RESULT.map((r) => seen.includes(r.k)
+    ? `<dt>${r.t}</dt><dd class="${s.reveals.includes(r.k) ? 'fresh' : ''}">${r.v}<button class="cp" title="Copiar">⧉</button></dd>`
+    : `<dt>${r.t}</dt><dd class="pending">—</dd>`).join('');
+
+  $('prev').disabled = current === 0;
+  $('next').disabled = current === STEPS.length - 1;
+  $('next').textContent = current === STEPS.length - 2 ? 'Ver resumen →' : 'Siguiente →';
+  $('count').textContent = `${current + 1} / ${STEPS.length}`;
+}
+
+$('prev').onclick = () => { current--; render(); };
+$('next').onclick = () => { current++; render(); };
+$('form').onsubmit = (e) => {        // validación de muestra para ver el aviso de error
+  e.preventDefault();
+  const ok = /^\d{1,3}(\.\d{1,3}){3}$/.test($('ip').value.trim()) && $('ip').value.split('.').every((o) => +o <= 255);
+  $('err').hidden = ok;
+  $('err').textContent = ok ? '' : `«${$('ip').value}» no es una IP válida: use 4 números de 0 a 255 separados por puntos.`;
+};
+const setTheme = (t) => { document.documentElement.dataset.theme = t; $('theme').textContent = t === 'dark' ? '◑ Claro' : '◐ Oscuro'; };
+$('theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+
+/* Para capturas: #dark, #p3 (abre en el paso 3), #fin (resumen), #error */
+const h = location.hash;
+if (h.includes('dark')) setTheme('dark');
+const m = h.match(/p(\d)/); if (m) current = +m[1] - 1;
+if (h.includes('fin')) current = STEPS.length - 1;
+render();
+if (h.includes('error')) { $('ip').value = '192.168.1.300'; $('form').requestSubmit(); }
+</script>
+</body>
+</html>
