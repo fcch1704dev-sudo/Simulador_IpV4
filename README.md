@@ -5,7 +5,7 @@ Comunicación de Datos I · UPLA · 2026-II · **@ChavezFabrizio**
 Aplicación web que resuelve y **enseña paso a paso** el direccionamiento IPv4 y el subnetting FLSM: tablero de 32 bits con colores R/S/H, el porqué de cada dato, resumen final y modo práctica.
 
 ## Uso
-- **Versión web:** _[enlace de Cloudflare Pages]_
+- **Versión web:** https://simulador-ipv4.fcch1704dev.workers.dev/
 - **Sin instalar:** doble clic en `index.html` (funciona sin internet).
 
 ## Módulos (24 requerimientos)
@@ -26,7 +26,7 @@ Patrones: Value Object, Strategy, Factory, Observer, inyección de dependencias.
 ```bash
 npm test             # 33 pruebas: 100 ejercicios del banco, 4 ejemplos del documento, casos inválidos
 npm run test:legacy  # motor de la Fase 1 (119/119)
-npm run build        # genera index.html y dist/index.html (carpeta que se publica)
+npm run build        # genera index.html y dist/index.html (carpeta que publica Cloudflare)
 ```
 
 Desarrollo asistido por IA (Claude), declarado en el Registro de Prompts y en `docs/bitacora_decisiones.md`.

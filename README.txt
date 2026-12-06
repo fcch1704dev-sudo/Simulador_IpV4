@@ -10,7 +10,7 @@ Doble clic en  index.html.  No necesita instalar nada ni servidor.
 Funciona en Chrome, Edge y Firefox actuales.
 Funciona sin internet: la fuente IBM Plex Mono va incluida (licencia OFL,
 src/styles/fonts/OFL.txt).
-Versión web: [enlace de Cloudflare Pages]
+Versión web: https://simulador-ipv4.fcch1704dev.workers.dev/
 
 ------------------------------------------------------------------
 2. QUÉ HACE  (5 módulos · 24 requerimientos)
